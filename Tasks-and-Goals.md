@@ -37,4 +37,4 @@ YOUR REVIEW (1-2 paragraphs)
 ## ew2493: Eugene Wu
 
 
-The paper was great.
+This review is too short.
