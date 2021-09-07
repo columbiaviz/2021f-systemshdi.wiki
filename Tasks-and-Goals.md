@@ -12,9 +12,13 @@ Use the following template and add your review at the bottom of the page.
 ```
 ## YOUR UNI: YOUR NAME
 
-Q1: YOUR RESPONSE
+Q1
 
-Q2: YOUR RESPONSE
+* YOUR RESPONSE
+
+Q2
+
+* YOUR RESPONSE
 
 Q3: 
 
@@ -27,9 +31,13 @@ Q3:
 
 ## ew2493: Eugene Wu (example)
 
-Q1: a task model should be able to do X, and help a developer do Y and Z.  Before reading the paper, I thought of tasks as XYZ.  For instance, ...
+Q1
 
-Q2: previous classifications were limited in such and such ways.   Brehmer's model succeeds in X because Y, and ...
+* a task model should be able to do X, and help a developer do Y and Z.  Before reading the paper, I thought of tasks as XYZ.  For instance, ...
+
+Q2
+
+* previous classifications were limited in such and such ways.   Brehmer's model succeeds in X because Y, and ...
 
 Q3
 
