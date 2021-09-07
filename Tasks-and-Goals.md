@@ -4,7 +4,7 @@ Answer the three questions below.
 
 1. Task models are still an active area of research.  In your opinion, what are important characteristics of a task model?  Contrast with what you thought "task" meant before reading the paper.  (1-3 sentences)
 2. IN what ways does the paper's Multi-level Task Typology embody those characteristics?  As compared to prior task classifications?
-3. Pick an interesting visualization that you like (or [final project from the 2021 Spring Intro to Data Vis course](https://columbiaviz.github.io/2021s_w4995/)).   Describe its main visualizations in terms of the reading's task typology.  Upload a diagram if needed.  (1 paragraph)
+3. Pick an interesting visualization that you like (or [final project from the 2021S Intro to Vis course](https://columbiaviz.github.io/2021s_w4995/)).   Describe its main visualizations in terms of the reading's task typology.  Upload a diagram if needed.  (1 paragraph)
 
 
 Use the following template and add your review at the bottom of the page.
