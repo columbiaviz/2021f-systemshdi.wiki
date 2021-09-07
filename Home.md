@@ -25,7 +25,6 @@ Ask the following questions while readings
 
 ### Topic List 
 
-* [[Intro]]
 * [[Tasks and Goals]]
 * [[Languages]]
 * [[Interaction Design]]
