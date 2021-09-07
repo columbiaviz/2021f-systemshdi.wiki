@@ -26,9 +26,8 @@ strengths, weaknesses, and areas of improvement. (1-3 paragraphs)
 Use the following template, click "edit" in the upper right, and add your review at the bottom of the page.
 
 ```
-## YOUR UNI
+## YOUR UNI: YOUR NAME
 
-YOUR NAME
 
 YOUR REVIEW (1-2 paragraphs)
 ```
