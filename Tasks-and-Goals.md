@@ -2,8 +2,8 @@
 
 Answer the three questions below.
 
-1. Task models are still an active area of research.  In your opinion, what are important characteristics of a task model?  Contrast with what you thought "task" meant before reading the paper.  (1-3 sentences)
-2. In terms of the characteristics above, in what ways does the paper's Multi-level Task Typology embody these characteristics as compared to prior task classifications?
+1. Task models are still an active area of research.  In your opinion, what are important characteristics of a task model?  Contrast with what you thought "task" meant before reading the paper.  (1-2 sentences)
+2. In terms of the characteristics above, in what ways does the paper's Multi-level Task Typology embody these characteristics as compared to prior task classifications? (1-2 sentences)
 3. The paper implies that any interface is designed for a specific task.  Is this true?  If not, what might a "task-less" interface be? (1-2 sentences)
 4. Pick an interesting visualization that you like (or a [final project from the 2021S Intro to Vis course](https://columbiaviz.github.io/2021s_w4995/)).   Describe its main visualizations in terms of the reading's task typology.  Upload a diagram if needed.  (1 paragraph)
 
