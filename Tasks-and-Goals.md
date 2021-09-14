@@ -130,7 +130,9 @@ This visualization gets the population pyramid of China (or any particular count
 Given our dataset, we are not producing (transforming) the given data. Furthermore, we are not discovering new data or enjoying the data, we simply want to present a succint visualization of some population demographics. Next, assuming that we have all the census data on hand, we simply need to lookup our data. If we did not have this data on hand, we would have to locate it. Browse and explore do not apply here, since we know the target (i.e. population demographics). Lastly, since we aim to aggregate census data, we are summarizing it.
 
 - How: Encode + Filter + Aggregate + Annotate + (Record)
+
 The main "how" here is Aggregate. This is because we have census data on the individual level, but we would like to aggregate it across a multitude of age ranges. Filter would also apply here, since we would need to repeat the task for both males and females. This aggregate data would then need to be encoded so that each "person" represents a sliver of the bar presented in the population pyramid. Furthermore, if you hover over the bars in the pyramid, we get small results about the exact number of individuals represented by the bar - this is annotation. Finally, the visualization might be "recorded" so that the pyramid need not be updated heavily after the addition of new census data.
 
 - What: [Census Data] -> [Bar Graph]
+
 As mentioned before, our census data is our input (which again, is an assumption), and we output the population pyramid as a visualization.
