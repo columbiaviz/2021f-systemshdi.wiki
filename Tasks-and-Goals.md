@@ -92,28 +92,28 @@ When considering a situation where a ‘task-less’ interface might arise, we w
 
 The purpose of this project is to present a visualization of the current most played/top performing decks in the Vintage format of the card game Magic: the Gathering. It’s main visualizations are a set of bar charts detailing both the event metagame breakdown (on top, showing the number of players playing each deck at a recent event), as well as bar charts on bottom, which show the win-rates of each deck. This entire task would be one task according to Brehmer’s model, similar to the example given of a chloropleth map. 
 
-Task 1: Gathering Data. The first operation Joe would have needed to perform would have been to extract the raw won-loss records and decklists from the tournament reports. 
-
-Why: Produce. Intermediate step for generating data for use in later steps
-How: Derive (From raw tournament data, derive categorical archetype labels for each deck) 
-What: Input: List of winning decklists and win-loss records 
-          Output: Categories of decklists and associated won-loss records for each category
+Task 1: Gathering Data. The first operation Joe would have needed to perform would have been to extract the raw won-loss records and decklists from the tournament reports. <br>
+<br>
+Why: Produce. Intermediate step for generating data for use in later steps <br>
+How: Derive (From raw tournament data, derive categorical archetype labels for each deck) <br> 
+What: Input: List of winning decklists and win-loss records <br>
+      Output: Categories of decklists and associated won-loss records for each category <br> 
 
 
 Task 2: Visualization Creation. After extracting won-loss records and deriving categorizations by decklists, create visualizations as seen above. 
 
 Context: The writer of this article is Joe Dyer, who is well-known within the Magic community. These visualizations are a regular feature in his columns, so he would know the target of his search a priori, and he would also know the location of these tournament results a priori, so we can safely assume any searches conducted for this visualization would be a lookup operation. 
 
-Why: 
-Consume: Present (He wants to present this data to inform his readers about the state of the Vintage Metagame) 
-Search: Lookup. As noted above, Joe Dyer is experienced in the field and would know both what data he is looking for and where to find it a priori 
-Query: Compare. In this example, he’s looking to compare the relative performances of each deck relative to one another similar to how the choropleth map compares the performances of presidential candidates. 
+Why: <br>
+Consume: Present (He wants to present this data to inform his readers about the state of the Vintage Metagame) <br>
+Search: Lookup. As noted above, Joe Dyer is experienced in the field and would know both what data he is looking for and where to find it a priori <br>
+Query: Compare. In this example, he’s looking to compare the relative performances of each deck relative to one another similar to how the choropleth map compares the performances of presidential candidates. <br>
 
-How:  
-Encode: From the processed data from task 1, Joe creates these metagame analysis charts
+How:  <br>
+Encode: From the processed data from task 1, Joe creates these metagame analysis charts <br>
 
-What: 
-Input: Output of task (1), summarized categorical data with win-loss records
-Output: Visualization graphs of metagame performance as shown above
+What: <br>
+Input: Output of task (1), summarized categorical data with win-loss records <br>
+Output: Visualization graphs of metagame performance as shown above <br>
 
 
