@@ -71,4 +71,4 @@ Use the following template and add your review at the bottom of the page.
 4. Q4
      https://observablehq.com/d/bb382d50701a2bf4
      This project exam the existence of the positive correlation between Spotify steam and the TikTok trend of songs. The main visualization is a curve plot where Spotify stream is the Y-axis and Time is X-axis. The data are classified as Trending on TikTok, not Trending on TikTok, and No TikTok. There are two separate tasks. First, users pick a range of time at their interest(default from Jan/2019 to Jan/2020). The output of this task will then feed into the visualization task which displays data in two methods. 1. a curve plot where the user can see the correlation directly 2. after selecting a specific time, Top 20 Spotify Songs and TikTok Audio data is displayed as a spreadsheet.
-
+![](https://github.com/CC613/HDI-Images/blob/main/review1.png)
