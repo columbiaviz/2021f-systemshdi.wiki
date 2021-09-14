@@ -64,3 +64,11 @@ Use the following template and add your review at the bottom of the page.
 4. Q4
   * [uncertainty-looms-as-student-jobs-are-disappearing-during-the-great-lockdown](https://www.columbiaspectator.com/eye-lead/2020/05/15/uncertainty-looms-as-student-jobs-are-disappearing-during-the-great-lockdown/)
   * The purpose of this project is to examine the impact of COVID-19 on internships offered by companies of varying sizes in different industry. Its main visualization is the lede interactive bubble chart. The visualization has possibilities for many different kinds of tasks, but I will discuss how the different steps of the scrolly-telling informs several different tasks motivated by _present_. 
+## cc4651: Chuhui Chen
+1. User’s intention and methodology are crucial in a task model. Before reading this paper, the task is merely an instrument that leads the user toward the final goal. I never thought a task has such complex characteristics where can be described so differently such as low-level characterization and high-level characterization. 
+2. Authors introduce an architecture that demonstrates both “how”, and “why” at the same time whereas prior works often represent only either one of them. They also argue that local dependency is more useful than a sequential or cynical model which assumes global dependency where it might be inapplicable.
+3. a task-less interface might exist depending on the degree of specificity. We may say a general visualization tool such as Matplotlib to be an interface without a specific task since it merely plots any given input without background knowledge.
+4.Q4
+     https://observablehq.com/d/bb382d50701a2bf4
+     This project exam the existence of the positive correlation between Spotify steam and the TikTok trend of songs. The main visualization is a curve plot where Spotify stream is the Y-axis and Time is X-axis. The data are classified as Trending on TikTok, not Trending on TikTok, and No TikTok. There are two separate tasks. First, users pick a range of time at their interest(default from Jan/2019 to Jan/2020). The output of this task will then feed into the visualization task which displays data in two methods. 1. a curve plot where the user can see the correlation directly 2. after selecting a specific time, Top 20 Spotify Songs and TikTok Audio data is displayed as a spreadsheet.
+
