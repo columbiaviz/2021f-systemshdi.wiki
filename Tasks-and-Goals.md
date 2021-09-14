@@ -72,3 +72,48 @@ Use the following template and add your review at the bottom of the page.
      https://observablehq.com/d/bb382d50701a2bf4
      This project exam the existence of the positive correlation between Spotify steam and the TikTok trend of songs. The main visualization is a curve plot where Spotify stream is the Y-axis and Time is X-axis. The data are classified as Trending on TikTok, not Trending on TikTok, and No TikTok. There are two separate tasks. First, users pick a range of time at their interest(default from Jan/2019 to Jan/2020). The output of this task will then feed into the visualization task which displays data in two methods. 1. a curve plot where the user can see the correlation directly 2. after selecting a specific time, Top 20 Spotify Songs and TikTok Audio data is displayed as a spreadsheet.
 ![](https://github.com/CC613/HDI-Images/blob/main/review1.png)
+
+## kg2949: Kevin Gao
+
+1. After reading the paper, I believe that a task model needs to be able to model the process of accomplishing a task, although each individual task model may vary in its own definition of what constitutes a task and where/when each individual task begins and ends. A task model should help the developer analyze each component of a larger ‘task’ and identify niches to improve upon.
+Before reading this paper, I took the definition of a ‘task’ to be a goal to be accomplished or ‘something’ that needs to be done but as one combined (one large step) instead as a functional combination of smaller tasks- I think the formal analysis and breakdown that this paper assigns to the ‘task’ of data visualization allows for a structured analysis into how larger meta-tasks are accomplished and can allow for more narrow applications and optimizations to be made when designing new data-visualization systems. 
+
+2. Previous models were limited in that they would either consider only low-level tasks or high-level tasks and failed to consider how a user’s motivation and background might affect their experience of a task. In that the Multi-Level Task Typology offers a framework for considering each component of the data visualization process, and that the framework considers the motivation of the user (why) and a measure of the user’s knowledge (search) in creating a visualization, it accomplishes the goal of a task framework.
+The offered improvement is that the Multi-Level Task Typology offers especial attention to the user’s motivation, which is a characteristic that previous frameworks do not consider or overlook. 
+I would however posit that the Multi-Level Task Typology is not a perfect framework, as it has components which rely heavily on hand-waving and abstraction, most notably when considering the lack of support given to the production task (which curiously does not consider the motivation of the user when producing a visualization), as well as its lack of elucidation regarding what constitutes the ‘what’ in the task model and the encode section of How. 
+
+3.	I would argue that owing to practical and economic realities, any interface deliberately designed by an intelligent agent would be designed for a specific task or a set of tasks. An interface designed for use in a commercial product would seek to fit or address an unmet market niche/task otherwise such a product would not be profitable and thus no motivation would exist to create such an interface. If we were to consider the argument for seemingly pointless interfaces made by a human/intelligent agent, said interface would be motivated by the task of enjoyment (which we could also extend to cover art projects and the ilk). 
+When considering a situation where a ‘task-less’ interface might arise, we would likely need to consider ‘interfaces’ in the context of the organic world, such as by considering a forest as a ‘designed’ ‘interface’ with the task being to gather food - a forest isn’t really made to make it easy to gather food. Even in the natural world however, evolutionary theory posits that any feature of an organism is likely ‘designed’ for some task, be it camouflage to hide from predators, shells for protection, etc.
+
+4: Analysis of Task Model when applied to extant visualization task: 
+
+![](https://images1.mtggoldfish.com/uploads/ckeditor/pictures/2790/content_vchallenge-9-4-archetypes.png)
+![](https://images1.mtggoldfish.com/uploads/ckeditor/pictures/2791/content_vchallenge-9-4-subarchetypes.png)
+
+The purpose of this project is to present a visualization of the current most played/top performing decks in the Vintage format of the card game Magic: the Gathering. It’s main visualizations are a set of bar charts detailing both the event metagame breakdown (on top, showing the number of players playing each deck at a recent event), as well as bar charts on bottom, which show the win-rates of each deck. This entire task would be one task according to Brehmer’s model, similar to the example given of a chloropleth map. 
+
+Task 1: Gathering Data. The first operation Joe would have needed to perform would have been to extract the raw won-loss records and decklists from the tournament reports. 
+
+Why: Produce. Intermediate step for generating data for use in later steps
+How: Derive (From raw tournament data, derive categorical archetype labels for each deck) 
+What: Input: List of winning decklists and win-loss records 
+          Output: Categories of decklists and associated won-loss records for each category
+
+
+Task 2: Visualization Creation. After extracting won-loss records and deriving categorizations by decklists, create visualizations as seen above. 
+
+Context: The writer of this article is Joe Dyer, who is well-known within the Magic community. These visualizations are a regular feature in his columns, so he would know the target of his search a priori, and he would also know the location of these tournament results a priori, so we can safely assume any searches conducted for this visualization would be a lookup operation. 
+
+Why: 
+Consume: Present (He wants to present this data to inform his readers about the state of the Vintage Metagame) 
+Search: Lookup. As noted above, Joe Dyer is experienced in the field and would know both what data he is looking for and where to find it a priori 
+Query: Compare. In this example, he’s looking to compare the relative performances of each deck relative to one another similar to how the choropleth map compares the performances of presidential candidates. 
+
+How:  
+Encode: From the processed data from task 1, Joe creates these metagame analysis charts
+
+What: 
+Input: Output of task (1), summarized categorical data with win-loss records
+Output: Visualization graphs of metagame performance as shown above
+
+
