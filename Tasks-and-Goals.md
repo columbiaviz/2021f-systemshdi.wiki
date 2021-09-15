@@ -186,3 +186,22 @@ At the first glance, I did believe there exists a “task-less” interface. As 
 4.
 I’m currently using a website https://www.nowinstock.net/videogaming/consoles/sonyps5/ to track PS5 restock information. The interface design consists of two main sections where the first one repeatedly tracks and displays the restock information on different retailers’ websites, and the second section to have all the interface users get involved in the discussion board where they can share their ideas and rumors on PS5 restock info. I have attached the detail explanation to the graph.
 ![Diagram](https://github.com/lyz9518/6998_sys_for_hdi/blob/main/ps5%20restock%20task.png)
+
+## hz2653: Hazel Zhu
+
+1. Before reading the paper, I thought of a task as constitutive of its goal and its means of attaining the goal. After reading the paper, I find Brehmer and Munzner’s construction of a task model more appealing, with task model having three critical parts: the goal and intention of the task (“why” it is performed), the methodology of completing the task (“how” to perform it), and the data used for the task (“what” is inputted and outputted). It is also important for a task model to disentangle from domain-specific languages so that practitioners can focus on the questions of data visualization design and evaluation.
+
+2. Most task classifications have two major problems: 
+*  There is a gap between classification systems for the low level and the high level of abstraction 
+*  Most systems don’t have a way to express sequences or dependencies between stages
+
+The model by Brehmer and Munzner provides a multi-level classification system with “how” describing the low-level and “why” describing the high-level. The explicit highlights of inputs and outputs (“what”) connect different stages and illustrate the dependencies between them. Also, their proposed model is general and all-encompassing, which broadens its applicability to most tasks.
+
+3. I think it depends on the definition of a task.  While I feel that any data visualization process has to have certain methodology and input/output in order to present the data, it is not necessarily that the visualized data is for a specific purpose. For example, a graphing calculator may simply plot the user’s input without the need to present, discover or enjoy (yet one can also argue that in this case, the purpose of visualization is simply to show the graph).
+
+4. https://observablehq.com/@columbiaviz-s21/rap-over-time-april-12
+The purpose of this project is to show how the linguistic elements of rap have evolved for the past 42 years across four different eras: the foundation (1978-1988), the golden (1988-1998), the millennial (1998-2012) and the zoomer (2012-present). There are three main visualizations in this project:
+        1. Show the occurrence distribution of the 100 most popular words used in rap for each era
+        2. With the user entering a word, show its occurrence in each era
+        3. Show the connections of the common themes in each era using a chord diagram
+As I feel that all these three visualizations can be abstracted with the same kind of model, I will be using one diagram to illustrate my breakdown of the tasks.
