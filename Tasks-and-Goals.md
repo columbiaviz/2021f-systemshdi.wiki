@@ -315,3 +315,12 @@ Task Breakdown:
 - Why: discover (as the author had predictions for when people were asleep and predictions of activities done at designated times of the day)->browse (wanted to see granular details for how a single person contributes to these larger behaviors. Location is known as it is confined to the sample)-> summarize [majority frequent activity done at any given time] 
 - How: encode (data points as dots in simulation) / manipulate -> arrange, change, aggregate / introduce -> record 
 - What: Input--- American Time Use dataset Output--- simulation/viz showcasing relationship of population of Americans and time   
+
+## awy2108: Alex Yao
+
+1. A task model should be persona-centric and holistic, and tasks themselves should interconnect if they logically relate to each other. A task should capture sufficient technical detail while also maintaining a general picture on the “personas” (people’s backgrounds + motivations) involved. Prior to reading the paper, I thought of a task as a technical specification with user requirements to be fulfilled.
+2. One incomplete example is Heer’s taxonomy which provides 12 classifications divided into 3 top-level categories around data spec, view manipulation, and analysis+provenance. Brehmer’s typology is a superset, encompassing these types under the “how” branch but also adding the “why” and “what” to capture a user’s specific motivations.
+3. A “task-less” interface might be one that becomes dissociated from its original task. I’m not able to find a good concrete example of this, but one could imagine an interface designed with a task in mind where users find a way to use the interface instead for art or entertainment.
+4. Aaron Koblin is one of my favorite digital artists. He has many interesting pieces dealing with crowdsourced art, sculpture + data interfaces, and visualizations. One of his visualizations is “Flight Patterns.” http://www.aaronkoblin.com/work/flightpatterns/index.html 
+The visualization is presented as “art” with many frame renderings using different encodings. A viewer browses the visualization knowing it refers to the US and mentally juxtaposing a map. There are many interesting conclusions, from the sudden fade in flight densities during nighttime to the influx of flights from over the Atlantic in the morning, but there is no initial intention for the viewer to observe a specific state or find a certain trend.
+
