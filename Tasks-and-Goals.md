@@ -235,4 +235,4 @@ As I feel that all these three visualizations can be abstracted with the same ki
 
 4. Q4
   * https://syntagmatic.github.io/parallel-coordinates/examples/brushing.html
-  * [](https://lucid.app/lucidchart/ee646a46-62d3-414c-90df-8d2b9b921c5a/view)
+  * ![diagram](https://lucid.app/publicSegments/view/cc56da6b-e847-49d9-833b-e0a171136dcf/image.png)
