@@ -156,3 +156,17 @@ For the “why” part, I would label it as “present, browse, summarize”. Th
 For the “how” part, I’m labeling it as “annotate, arrange, aggregate”. The UFO sighting data are aggregated according to year and location. Then the data was arranged by chronicle order and by their locations. The data was then annotated by day/night time difference. 
 
 For the “what” part, I label it as “input: UFO sighting records. Output: bar graph and map graph visualizations of sighting location and time.”
+
+
+## jat2164: Jeff Tao
+
+1. I agree with the authors that one of the most important characteristics of a task model is its portability to different domains and the degree to which it enables descriptive, generative, and evaluative analysis of visualizations. I previously understood a "task" to be defined (in the context of HCI) broadly as the actions that a user needs to perform in order to achieve a "goal", where a "goal" is a desired end state in a system (e.g. a goal is for the lights to be on, the task is to flip the light switch, and the physical design of the switch is the interface), which is a definition that is far too general and abstract to have the analytical properties that the authors seek.
+2. The task model defined by Brehmer and Munzner contributes two major improvements in generality and analysis over previous task models. First, it unifies "why" and "how", which were disjoint in previous models, and introduces a provision for explicitly including "what" is visualized in terms of inputs and outputs. Second, it models complex tasks as sequences of simpler tasks, for which the "what" mode of analysis is important as inputs and outputs of adjacent steps may be interdependent.
+3. Brehmer and Munzner's model of visualization tasks is broad enough that it even encompasses those interfaces that we might not typically consider as goal-oriented, especially through its inclusion of the "enjoy" mode of consumption and the "browse" and "explore" modes of search. I find this convincing and don't believe that it is possible to design a "taskless" interface.
+4.
+  * https://paidtoplay.fun/
+  * Task 1 of this visualization allows the viewer to select an individual streamer and view their profile, as well as a bar chart of data of a particular dimension (selected in Task 2). Technically this bar chart allows the user to `Compare` data points across time for the selected user and dimension, but I consider this to be disconnected from this task, as it's actually a `Change` in visualization for the same data represented in Task 2.
+  
+    Task 2 of this visualization (which comes lower on the page, but technically provides input in terms of filtration to Task 1) allows the user to `Filter` streamers according to a few dimensions (gender, nationality, age), `Select` a data dimension to visualize, and to view a comparative heat map of the filtered/selected results. The output from this task is used to dim the avatars of those streamers who have been filtered out and to select the bar graph dimension in Task 1, though I'm not convinced that this actually qualifies as a sequence of tasks because it's not as if the output of Task 2 aids in comprehension of the bar graph in Task 1. Rather, they merely share the same configuration interface.
+
+    ![paidtoplay.fun typology](https://speculative.s-ul.eu/0pa59Zek)
