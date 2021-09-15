@@ -151,4 +151,8 @@ https://observablehq.com/d/b3373a6bfee613e8
 
 I’m focusing on the first 2 graphs of the webpage. Specifically, “United States UFO Sightings from 2013 to 2014” and the “Time of Sighting” graph that comes right after it. 
 
-For the “why” part, I would label it as “present, browse, summarize”. The visualization is done as part of a class project. The goal is to present to the professor. The location is known (United States), but the target is unknown, so this is a browsing task. In the end, a set of interesting targets are produced, and hence we are summarizing them. For the “how” part, I’m labeling it as “annotate, arrange, aggregate”. The UFO sighting data are aggregated according to year and location. Then the data was arranged by chronicle order and by their locations. The data was then annotated by day/night time difference. For the “what” part, I label it as “input: UFO sighting records. Output: bar graph and map graph visualizations of sighting location and time.”
+For the “why” part, I would label it as “present, browse, summarize”. The visualization is done as part of a class project. The goal is to present to the professor. The location is known (United States), but the target is unknown, so this is a browsing task. In the end, a set of interesting targets are produced, and hence we are summarizing them. 
+
+For the “how” part, I’m labeling it as “annotate, arrange, aggregate”. The UFO sighting data are aggregated according to year and location. Then the data was arranged by chronicle order and by their locations. The data was then annotated by day/night time difference. 
+
+For the “what” part, I label it as “input: UFO sighting records. Output: bar graph and map graph visualizations of sighting location and time.”
