@@ -224,13 +224,14 @@ As I feel that all these three visualizations can be abstracted with the same ki
 ![IMG-4-C632-BD40-F28-1.jpg](https://i.postimg.cc/VLGDShzv/IMG-4-C632-BD40-F28-1.jpg)
 
 
+
 ## sc4294: Shelly Cheng
 
 1. Task model: In user interface design, task models describe “how to perform activities to reach users' goals.” It can be a diagram of steps users need to go through and the decisions they have to make along the way. 
 
-2. The task model above emphasizes on the aspect of how, while Multi-level Task Topology also asked the question of why a task is performed and what the task inputs and outputs are.
+2. The task model above emphasizes the aspect of how, while Multi-level Task Topology also asked the question of why a task is performed and what the task inputs and outputs are.
 
-3.  Given any interface, it will serve a purpose, i.e. why, and if users have interact with it, it will task models. Even interfaces users don’t need to interact with, for example, an art piece in the museum, they are still consumed, i.e. enjoy, based on the paper’s Multi-level Task Typology. Therefore, it’s hard for me to image a “task-less” interface.
+3.  Given any interface, it will serve a purpose, i.e. why, and if users have interacted with it, it will task models. Even interfaces users don’t need to interact with, for example, an art piece in the museum, they are still consumed, i.e. enjoy, based on the paper’s Multi-level Task Typology. Therefore, it’s hard for me to imagine a “task-less” interface.
 
 4. Q4
   * https://syntagmatic.github.io/parallel-coordinates/examples/brushing.html
