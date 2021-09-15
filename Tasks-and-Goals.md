@@ -343,6 +343,11 @@ Let me assume the implication is correct. Then Yes to the first question. Despit
 For this question I am analyzing the data visualization final project: Who Eats the Food We Grow?
 Let’s start with section (a), which is the “why” section. Here we are “consuming” information, and making a “presentation” from existing data to provide informative results to the audience. Then comes the “search” section. In this case, both “target” and “location” are known, so it’s “lookup” here. Next, we look at the “query’ section and found that the visualization summarizes our interested information across the world. Therefore, it’s “summarizing”.
 
+Now, let’s look at section (b), which is the “How” section which addresses some of the techniques used in the task. First, the information is “encoded” in a colorized way. Then, we “select” certain criteria such as import/export and food categories. Next comes “Filter”, “Navigate”, and “Change”, which are very interaction-oriented, such as using a bar to select a year of data (Filter), mouse hovering to change the region highlight color and also display additional info (Navigate and Change). Finally, there’s also an “Arrange” element, since the information is arranged in a spatial way on a world map.
+
+The final part is section (c), “What”. The input is data of years of food import/export record across a range of categories and countries. The main output is a colorized expression of the above info.
+
+
 ## ahd2125, Alan
 1. I would make an analogy to Marr's 3 levels of analysis for
 information processing systems and describe a "task" at 3 different
