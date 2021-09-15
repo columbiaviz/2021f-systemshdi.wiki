@@ -136,3 +136,19 @@ The main "how" here is Aggregate. This is because we have census data on the ind
 - What: [Census Data] -> [Bar Graph]
 
 As mentioned before, our census data is our input (which again, is an assumption), and we output the population pyramid as a visualization.
+
+## sj2670: Shida Jing
+
+1. The most important characteristics of a task model is to answer why is a task performed, how is a task performed, and what does the task produce and take as inputs. It also should establish dependencies between tasks in a sequence. Ultimately, it should help the developers understand both high level and low level details of a task. Before I read the paper, I thought task model simply referred to the output of a task and nothing more.
+
+2. The prior task classifications leaves a gap between the high level and low level details of a task. It also cannot describe relationships between a sequence of tasks. Moreover, it cannot cover as much (such as the “derive and annotate” issue in the paper for the text classification tool example). The typology model discussed in the paper avoid these problems by giving “consistent lexicon for tasks in terms of why, how, and what” (section 6.1). It also makes clear distinctions between ends and means, in the sense that it created a framework for describing a sequence of tasks.
+
+3. I think it is true. Any interface must be able to tackle some sort of tasks to be non-trivial. And whatever that task is, that is the specific task the interface is designed for.
+
+4. The visualization I picked is located here:
+
+https://observablehq.com/d/b3373a6bfee613e8
+
+I’m focusing on the first 2 graphs of the webpage. Specifically, “United States UFO Sightings from 2013 to 2014” and the “Time of Sighting” graph that comes right after it. 
+
+For the “why” part, I would label it as “present, browse, summarize”. The visualization is done as part of a class project. The goal is to present to the professor. The location is known (United States), but the target is unknown, so this is a browsing task. In the end, a set of interesting targets are produced, and hence we are summarizing them. For the “how” part, I’m labeling it as “annotate, arrange, aggregate”. The UFO sighting data are aggregated according to year and location. Then the data was arranged by chronicle order and by their locations. The data was then annotated by day/night time difference. For the “what” part, I label it as “input: UFO sighting records. Output: bar graph and map graph visualizations of sighting location and time.”
