@@ -64,6 +64,9 @@ Use the following template and add your review at the bottom of the page.
 4. Q4
   * [uncertainty-looms-as-student-jobs-are-disappearing-during-the-great-lockdown](https://www.columbiaspectator.com/eye-lead/2020/05/15/uncertainty-looms-as-student-jobs-are-disappearing-during-the-great-lockdown/)
   * The purpose of this project is to examine the impact of COVID-19 on internships offered by companies of varying sizes in different industry. Its main visualization is the lede interactive bubble chart. The visualization has possibilities for many different kinds of tasks, but I will discuss how the different steps of the scrolly-telling informs several different tasks motivated by _present_. 
+
+![images](https://github.com/shallotly/images-for-HDI/blob/main/IMG_1413.jpg)
+
 ## cc4651: Chuhui Chen
 1. User’s intention and methodology are crucial in a task model. Before reading this paper, the task is merely an instrument that leads the user toward the final goal. I never thought a task has such complex characteristics where can be described so differently such as low-level characterization and high-level characterization. 
 2. Authors introduce an architecture that demonstrates both “how”, and “why” at the same time whereas prior works often represent only either one of them. They also argue that local dependency is more useful than a sequential or cynical model which assumes global dependency where it might be inapplicable.
