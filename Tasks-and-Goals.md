@@ -185,4 +185,4 @@ At the first glance, I did believe there exists a “task-less” interface. As 
 
 4. Q4
 I’m currently using a website https://www.nowinstock.net/videogaming/consoles/sonyps5/ to track PS5 restock information. The interface design consists of two main sections where the first one repeatedly tracks and displays the restock information on different retailers’ websites, and the second section to have all the interface users get involved in the discussion board where they can share their ideas and rumors on PS5 restock info. I have attached the detail explanation to the graph.
-![Diagram](https://github.com/lyz9518/6998_sys_for_hdi/blob/main/ps5restock.png)
+![Diagram](https://github.com/lyz9518/6998_sys_for_hdi/blob/main/ps5%20restock%20task.png)
