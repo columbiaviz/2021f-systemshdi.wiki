@@ -250,7 +250,7 @@ As I feel that all these three visualizations can be abstracted with the same ki
 
 ## yt2448: Yuanyang (YY) Teng
 
-1. Before reading the paper, I think about tasks from a perspective taken from human factors in engineering. Tasks are the specific actionable units bridging between users’ goals and the product design. Users’ goals and product design are both subjective and contextual. Task analysis can provide an objective measure on users’ performance and the product’s usefulness. 
+1. Before reading the paper, I think about tasks from a perspective taken from human factors in engineering. Tasks are the specific actionable units bridging between users’ goals and product design. Users’ goals and product design are both subjective and contextual. Task analysis can provide an objective measure on users’ performance and the product’s usefulness. 
 The paper characterizes tasks with “why”, “how” and “what” in a multi-level typology. This contrasts the task’s objective and static characteristics from my prior understanding, and inspires more possibilities on the context and fluidity of what task can be. It aligns closer to my learnings from UCD methodology, where “why” aligns with the outcome from contextual needfinding to define users’ goals with motivations, and “how” aligns with the process to synthesize and ideate for potential solutions (“what”). Further, it reconciles differences between low-level (objective) tasks and high-level (UCD contextual) tasks, and defines the difference as a multi-level continuum.
 I have never thought about data in the same way I learned about UCD and HCI, this is very interesting and mind-opening. 
 
