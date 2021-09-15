@@ -262,7 +262,7 @@ I have never thought about data in the same way I learned about UCD and HCI, thi
    * The visualization affords multi-level tasks. 
 On a high level, the user can (why) enjoy by (how) navigating down the 200 years timeline, looking at the different colors on the timeline and getting a sense of the general pattern of life events, or simply enjoying the colors. (what) Inputs: numberings of the 200 years, nations of great powers, life events of the ministers related to the years and nations.
 On a mid level, the user’s pointer may happen to land on a year and the interface would afford (why) browse the foreign ministers by (how) selecting the year or the circles. (what) inputs: images of foreign minister portraits, texts of the historical event for each year.
-On the low level, the interface affords (why) compare two or more foreign ministers from the same year, same country or same color legend, by (how) filtering the visual features. (what) Inputs: name of the ministers, and texts of their biography.
+On the low level, the interface affords (why) compare two or more foreign ministers from the same year, same country or same color legend, by (how) filtering the visual features. (what) Inputs: names of the ministers, and texts of their biography.
 
 
 ## cy2583: Chenzhi Yu
