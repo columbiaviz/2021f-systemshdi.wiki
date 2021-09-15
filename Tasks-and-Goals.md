@@ -324,5 +324,5 @@ Task Breakdown:
 4. Aaron Koblin is one of my favorite digital artists. He has many interesting pieces dealing with crowdsourced art, sculpture + data interfaces, and visualizations. One of his visualizations is “Flight Patterns.” http://www.aaronkoblin.com/work/flightpatterns/index.html 
 The visualization is presented as “art” with many frame renderings using different encodings. A viewer browses the visualization knowing it refers to the US and mentally juxtaposing a map. There are many interesting conclusions, from the sudden fade in flight densities during nighttime to the influx of flights from over the Atlantic in the morning, but there is no initial intention for the viewer to observe a specific state or find a certain trend.
 
-![](https://ibb.co/6bw1YMm)
+![](https://i.ibb.co/nfmnrGb/Note-Sep-14-2021.jpg)
 
