@@ -235,4 +235,4 @@ As I feel that all these three visualizations can be abstracted with the same ki
 
 4. Q4
   * https://syntagmatic.github.io/parallel-coordinates/examples/brushing.html
-  * ![diagram](https://lucid.app/publicSegments/view/cc56da6b-e847-49d9-833b-e0a171136dcf/image.png)
+  * The link is a parallel coordinates plot based on a car dataset, which allows users to brush different axes to filter the data and drag the axis to arrange the axis. The main task of this visualization is to help users understand the relationships between different attributes through encoding and interaction. ![diagram](https://lucid.app/publicSegments/view/cc56da6b-e847-49d9-833b-e0a171136dcf/image.png)
