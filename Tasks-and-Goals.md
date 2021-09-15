@@ -273,23 +273,26 @@ This visualization project consists of 5 visualization tasks exploring the demog
 
 The main visulization is the first task "Population Density of Same-sex Couples: United States
 ". But if you make selections in the task two, you can see the corresponding update also appear in the first task and vice versa. So I'm just going to describe the two as a whole task (but will still refer the two as task one and two).
-    *  Why part: Enjoy -> lookup, locate, browse(e.g density of counties in certain state), explore -> identify, compare
-    * how: Encode -> select, navigate, change, filter (combining task two) -> Annotate, import (combining task two), derive (combining task two)
-    * what part: 
+
+    -  Why part: Enjoy -> lookup, locate, browse(e.g density of counties in certain state), explore -> identify, compare
+    - how: Encode -> select, navigate, change, filter (combining task two) -> Annotate, import (combining task two), derive (combining task two)
+    - what part: 
         - inputs: location, gender, race
         - outputs: corresponding data of the remaining inputs
         
         
 Task three and five are simple visulization:
-    * why part: Enjoy -> explore -> compare
-    * How part: encode->select, change(both just for task 5)-> Annotate(3), import(5) 
-    * what(for task5): 
+
+    - why part: Enjoy -> explore -> compare
+    - How part: encode->select, change(both just for task 5)-> Annotate(3), import(5) 
+    - what(for task5): 
         - input: Statistic to Compare
         - output: the wanted statistic
         
 Task 4: 
-    * why: produce->explore->compare
-    * how: Encode, record
-    * what:
-        * input: rank criteria
-        * output: corresponding ranking
+
+    - why: produce->explore->compare
+    - how: Encode, record
+    - what:
+        - input: rank criteria
+        - output: corresponding ranking
