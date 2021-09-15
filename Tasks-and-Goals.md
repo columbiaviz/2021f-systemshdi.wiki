@@ -37,7 +37,7 @@ Use the following template and add your review at the bottom of the page.
 
 ## hp2565: Haoran Pu
 
-1. Without prior knowledge, I believed the important characteristics are modeling a pipeline of tasks to minimize executing effort. After reading the paper, I realized that is a completely different topic, and here we are referring categorization of tasks disentangled from specialized background knowledge, as well as specifying those actions in a logical flow.
+1. Without prior knowledge, I believed the important characteristics are modeling a pipeline of tasks to minimize executing effort. After reading the paper, I realized that is a completely different topic, and here we are referring to categorization of tasks based on the purpose of interest "how, why, what, input/output" disentangled from specialized background knowledge, as well as specifying those actions in a logical flow.
 
 2. For tasks disentanglement, this technique applies a set of abstract taxonomy to describe people's interaction with data. And for logical flow, the author embeds the logical sequence "why, how, what" to chain those events.
 
