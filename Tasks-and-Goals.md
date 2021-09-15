@@ -260,3 +260,36 @@ I have never thought about data in the same way I learned about UCD and HCI, thi
 
 4. * Foreign Ministers: World Diplomacy in 200 Years from 2021S Intro to Vis course https://kokedison.github.io/Data-Vis-A5/
    * The visualization affords multi-level tasks. On a high level, the user can (why) enjoy by (how) navigating down the 200 years timeline, looking at the different colors on the timeline and getting a sense of the general pattern, or simply enjoying the colors. On a mid level, the user’s pointer may happen to land on a year and the interface would afford (why) browse the foreign ministers by (how) selecting the year or the circles. On the low level, the interface affords (why) compare two or more foreign ministers from the same year, same country or same color legend, by (how) filtering the visual features. There are potentially more levels of tasks in between. This work demonstrates the Multi-level Task Typology with the complexity in "why"s and "how"s. 
+
+
+## cy2583: Chenzhi Yu
+
+1. Before I read the paper, I thought that a task would just be constituted with: what input will I get, and what expected output should I produce. So basically just the **_what_** part in Brehmer and Munzner's paper. But after reading the paper, I agree with what the authors proposed, that the important characteristics of a task should include descriptions of: **_why_** (want to perform the task), **_how_** (to perform), and **_what_** (are the inputs and outputs constraints of the task). This way, there will be less ambiguity and would make it much clear about what exactly should be implemented for the practitioners.
+2. The typology in this paper is constructed based on lot of prior task classification designs, 5 of which that contributed the most are listed in Section 5 in the paper. Building based on the prior works, with the purpose of task analyzation, what the paper proposed has a hierarchical structure that distinguishes all three **_why, how, what_** clearly without too extensive taxonomy or taxonomy that might cause constraints to **_why_** part.
+3. I believe that's true. The existence of a human created interface means that there are designed steps/tasks it can perform. Even a board serves the task of letting people write on it or telling people there is no updates. Whether it work as designed or not does not influence the fact that it is a "task-intended" interface.
+4. url: https://williamsinstitute.law.ucla.edu/visualization/lgbt-stats/?topic=SS&showCounties=true#density
+
+This visualization project consists of 5 visualization tasks exploring the demographics of same-sex couple population. Since there's five so I will just use the order as the referencing name.
+
+The main visulization is the first task "Population Density of Same-sex Couples: United States
+". But if you make selections in the task two, you can see the corresponding update also appear in the first task and vice versa. So I'm just going to describe the two as a whole task (but will still refer the two as task one and two).
+    - Why part: Enjoy -> lookup, locate, browse(e.g density of counties in certain state), explore -> identify, compare
+    - how: Encode -> select, navigate, change, filter (combining task two) -> Annotate, import (combining task two), derive (combining task two)
+    - what part: 
+        - inputs: location, gender, race
+        - outputs: corresponding data of the remaining inputs
+        
+        
+Task three and five are simple visulization:
+    - why part: Enjoy -> explore -> compare
+    - How part: encode->select, change(both just for task 5)-> Annotate(3), import(5) 
+    - what(for task5): 
+        - input: Statistic to Compare
+        - output: the wanted statistic
+        
+Task 4: 
+    - why: produce->explore->compare
+    - how: Encode, record
+    - what:
+        - input: rank criteria
+        - output: corresponding ranking
