@@ -326,32 +326,20 @@ The visualization is presented as “art” with many frame renderings using dif
 
 ![](https://i.ibb.co/nfmnrGb/Note-Sep-14-2021.jpg)
 
-## ahd2125: Alan Du
-1. I would make an analogy to Marr's 3 levels of analysis for
-information processing systems and describe a "task" at 3 different
-levels: (a) a description of the high-level goal of the task (including
-the available inputs and the desired outputs), (b) a description of the
-intended algorithm for the task, (c) and a description of the
-constraints to consider (e.g. computational constraints, physical
-interaction constraints, time constraints, etc). Level (a) corresopnds
-roughly to the authors' "what" and level (b) corresopnds roughly to the
-"how", although the paper doesn't have a corresopnding level for the
-implementation constraints, while I didn't initialally think about the higher-level "why" of the system.
-2. My sense (without digging into the citations to fact-check things) is
-that the authors' two main innovations are to have a *multi-level*
-typology that defines both the "why", "how", and "what" at the same time
-(unlike previous articles which only tackle a single level) and the
-insistence on precisely defining the inputs/outputs of a task (so you
-can chain subtasks together into larger tasks).
-3. I'm not sure there are "task"-less interfaces (how would you design
-an interface without some kind of use-case in mind?), but I do think
-there are interfaces that are designed to fulfill many different tasks
-at once. A Jupyter Notebook is a really good example -- it's certainly a
-(very common) visualization interface for interactive exploration of
-data, but it's also used heavily for both scripting/automation and for
-publication/presentation of results. An IDE is another example, which is
-used for both authoring of code, navigating + understanding an existing
-codebase, and for metadata manipulation tasks (e.g. git history). OTOH,
-one could argue that each of these interfaces actually has multiple
-"sub-interfaces" that *are* designed for the specific tasks... so I
-guess maybe it's just semantics?
+
+## tl3098: Evan Ting I Lu
+
+1. Before: Task model is an abstract notion or set of notions that is self-evident, it’s a description that defines/contains below info: a goal or purpose (what), and the methods to achieve it (how). And I’m thinking in a lower-level way which loses an important aspect: “why”
+After: A task model should succinctly but comprehensively address three aspects: why, how, and what, using a set of components that can be categorized in several groups, each containing a concept of high-to-low level relationship. And such a task model should be able to be applied to any kind of tasks, regardless of domain and high/low level focus.
+
+
+2. Prior works failed to address all three aspects mentioned by the author simultaneously, i.e., they failed to cover a comprehensive view from high (why/what) to lower level (how). The proposed Multi-level Task Typology succeeded in taking care of all three aspects by using a top-down approach: first defining the three aspects (thus setting a comprehensive range which covers all levels), and then derived a depth concept within each aspect. And then for each level it defines a set of behaviors and elements based on purpose and conditions. Eventually forming a system that is capable of modeling any tasks from simple to complex ones.
+
+3. First of all, I am not sure if this implication is necessarily true. I think the paper provides a framework which can be used to systematically describe most interfaces, but it also says in Sec. 6.1 that future works include a closer examination to check if it covers a full set of abstract tasks, which implies the author acknowledged there might be some cases where the task model may fail to fully describe.
+Let me assume the implication is correct. Then Yes to the first question. Despite that I think the author did not guarantee her task model to be applicable to every case, I think it can, i.e., I cannot devise a “task-less” interface given my understanding of the typology. For the extreme case, even if someone deliberately conceives a “task-less” interface, I can still argue that the task of this interface is “Null”. And it will still fall under the coverage of the three aspects defined by the paper: why, what, and how. Therefore, I think the proposed task model is comprehensive and there’s no “task-less” interface in this regard.
+
+4. URL: https://owlpudding.github.io/GrowThatFood/index.html
+    
+For this question I am analyzing the data visualization final project: Who Eats the Food We Grow?
+Let’s start with section (a), which is the “why” section. Here we are “consuming” information, and making a “presentation” from existing data to provide informative results to the audience. Then comes the “search” section. In this case, both “target” and “location” are known, so it’s “lookup” here. Next, we look at the “query’ section and found that the visualization summarizes our interested information across the world. Therefore, it’s “summarizing”.
+
