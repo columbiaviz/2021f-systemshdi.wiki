@@ -246,4 +246,37 @@ As I feel that all these three visualizations can be abstracted with the same ki
 4. Q4
   * Rap Over Time - A Textual Data Analysis --> https://observablehq.com/@columbiaviz-s21/rap-over-time-april-12
   * The projects aims to visualize the 42 year "evolution of the linguistic (text) elements of rap" music according to 4 predefined eras. One of the main visualization "Zoom by Era" square treemap which showcases the distribution of the top 100 (key) words within a selected era along with each word's usage count. This visualization embodies two tasks which, for the lack of better terms, will be labeled as "Produce Data" and "Visualize Data". In "Produce Data", the designers aimed to _produce_ the distributions for the top 100 keywords within each era by _deriving_ (i.e. calculating) the usage count of each keyword, _arranging_ the words in order within each era, and _filtering_ for the top 100 words in an _inputted_ dataset of rap lyrics pertaining to the 10 most popular artist of each era. In "Visualize Data", the designers aimed to have users _enjoy_ using a tool that allows them to _explore_ popular keywords of each rera and _compare_ which terms were most popular by having users _navigate_ between a between-vs-within view of the eras and _select_ an era to see which words are most used according to their count; _inputted_ data from the previous task to _output_ a square treemap. 
-![Carlos Tasks Diagram](https://raw.githubusercontent.com/ceguiluzrosas/Data-Dump/master/Screen%20Shot%202021-09-14%20at%2010.28.11%20PM.png) 
+![Carlos Tasks Diagram](https://raw.githubusercontent.com/ceguiluzrosas/Data-Dump/master/Screen%20Shot%202021-09-14%20at%2010.28.11%20PM.png)
+
+
+## cy2583: Chenzhi Yu
+
+1. Before I read the paper, I thought that a task would just be constituted with: what input will I get, and what expected output should I produce. So basically just the **_what_** part in Brehmer and Munzner's paper. But after reading the paper, I agree with what the authors proposed, that the important characteristics of a task should include descriptions of: **_why_** (want to perform the task), **_how_** (to perform), and **_what_** (are the inputs and outputs constraints of the task). This way, there will be less ambiguity and would make it much clear about what exactly should be implemented for the practitioners.
+2. The typology in this paper is constructed based on lot of prior task classification designs, 5 of which that contributed the most are listed in Section 5 in the paper. Building based on the prior works, with the purpose of task analyzation, what the paper proposed has a hierarchical structure that distinguishes all three **_why, how, what_** clearly without too extensive taxonomy or taxonomy that might cause constraints to **_why_** part.
+3. I believe that's true. The existence of a human created interface means that there are designed steps/tasks it can perform. Even a board serves the task of letting people write on it or telling people there is no updates. Whether it work as designed or not does not influence the fact that it is a "task-intended" interface.
+4. url: https://williamsinstitute.law.ucla.edu/visualization/lgbt-stats/?topic=SS&showCounties=true#density
+
+This visualization project consists of 5 visualization tasks exploring the demographics of same-sex couple population. Since there's five so I will just use the order as the referencing name.
+
+The main visulization is the first task "Population Density of Same-sex Couples: United States
+". But if you make selections in the task two, you can see the corresponding update also appear in the first task and vice versa. So I'm just going to describe the two as a whole task (but will still refer the two as task one and two).
+    - Why part: Enjoy -> lookup, locate, browse(e.g density of counties in certain state), explore -> identify, compare
+    - how: Encode -> select, navigate, change, filter (combining task two) -> Annotate, import (combining task two), derive (combining task two)
+    - what part: 
+        - inputs: location, gender, race
+        - outputs: corresponding data of the remaining inputs
+        
+        
+Task three and five are simple visulization:
+    - why part: Enjoy -> explore -> compare
+    - How part: encode->select, change(both just for task 5)-> Annotate(3), import(5) 
+    - what(for task5): 
+        - input: Statistic to Compare
+        - output: the wanted statistic
+        
+Task 4: 
+    - why: produce->explore->compare
+    - how: Encode, record
+    - what:
+        - input: rank criteria
+        - output: corresponding ranking 
