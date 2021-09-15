@@ -329,8 +329,8 @@ The visualization is presented as “art” with many frame renderings using dif
 
 ## tl3098: Evan Ting I Lu
 
-1. Before: Task model is an abstract notion or set of notions that is self-evident, it’s a description that defines/contains below info: a goal or purpose (what), and the methods to achieve it (how). And I’m thinking in a lower-level way which loses an important aspect: “why”
-After: A task model should succinctly but comprehensively address three aspects: why, how, and what, using a set of components that can be categorized in several groups, each containing a concept of high-to-low level relationship. And such a task model should be able to be applied to any kind of tasks, regardless of domain and high/low level focus.
+1. Before: Task model is an abstract notion or set of notions that is self-evident, it’s a description that defines/contains below info: a goal or purpose (what), and the methods to achieve it (how). And I was thinking within a limited view such that I lost an important aspect: “why”.
+After reading the paper, I think a task model should succinctly but comprehensively address three aspects: why, how, and what, using a set of components that can be categorized in several groups, each containing a concept of high-to-low level relationship. And such a task model should be able to be applied to any kind of tasks, regardless of domain and high/low level focus.
 
 
 2. Prior works failed to address all three aspects mentioned by the author simultaneously, i.e., they failed to cover a comprehensive view from high (why/what) to lower level (how). The proposed Multi-level Task Typology succeeded in taking care of all three aspects by using a top-down approach: first defining the three aspects (thus setting a comprehensive range which covers all levels), and then derived a depth concept within each aspect. And then for each level it defines a set of behaviors and elements based on purpose and conditions. Eventually forming a system that is capable of modeling any tasks from simple to complex ones.
