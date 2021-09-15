@@ -210,3 +210,15 @@ The purpose of this project is to show how the linguistic elements of rap have e
         3. Show the connections of the common themes in each era using a chord diagram
 As I feel that all these three visualizations can be abstracted with the same kind of model, I will be using one diagram to illustrate my breakdown of the tasks.
 ![](https://ibb.co/9hrY0Ls)
+
+## sl4922: Su Li
+
+1. The important characteristics of a task model is that it should be able to answer the why, how and inputs/outputs of any task abstractly, independent of domain-specific information. My initial understanding of task is that it is a piece of work that once complete will provide some benefit for a bigger project, which can be see as the why aspect of the task model typology in this paper.
+
+2. By adding layers and fitting aspects of tasks into individual layers, this paper classifies tasks by analyzing why/how/what component of a task separately. Layers in why aspect allows this paper to abstract both high level and low level tasks while layers in how aspect allows this paper to fit methods into categories. while prior task classifications span how and why aspects of a task, this typology also support what aspect (input and output), which can be used to describe a sequences of tasks.
+
+3. No, play/enjoy is being considered as a why aspect node in this article. There isn't a task-less interface.
+
+4. Q4 
+  https://paidtoplay.fun/ is a visualization showing the breakdown of top 100 streamers on Twitch. Its visualization can be used for many tasks. For example: 
+![IMG-4-C632-BD40-F28-1.jpg](https://i.postimg.cc/VLGDShzv/IMG-4-C632-BD40-F28-1.jpg)
