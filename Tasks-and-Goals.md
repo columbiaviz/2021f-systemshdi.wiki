@@ -347,7 +347,7 @@ Now, let’s look at section (b), which is the “How” section which addresses
 
 The final part is section (c), “What”. The input is data of years of food import/export record across a range of categories and countries. The main output is a colorized expression of the above info.
 
-![](https://github.com/evantilu/HDI-Fall21/blob/main/HDI_0914.jpg)
+![](https://github.com/evantilu/HDI-Fall21/blob/main/HDI_0915.jpg)
 
 
 
