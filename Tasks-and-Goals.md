@@ -326,3 +326,32 @@ The visualization is presented as “art” with many frame renderings using dif
 
 ![](https://i.ibb.co/nfmnrGb/Note-Sep-14-2021.jpg)
 
+## ahd2125: Alan Du
+1. I would make an analogy to Marr's 3 levels of analysis for
+information processing systems and describe a "task" at 3 different
+levels: (a) a description of the high-level goal of the task (including
+the available inputs and the desired outputs), (b) a description of the
+intended algorithm for the task, (c) and a description of the
+constraints to consider (e.g. computational constraints, physical
+interaction constraints, time constraints, etc). Level (a) corresopnds
+roughly to the authors' "what" and level (b) corresopnds roughly to the
+"how", although the paper doesn't have a corresopnding level for the
+implementation constraints, while I didn't initialally think about the higher-level "why" of the system.
+2. My sense (without digging into the citations to fact-check things) is
+that the authors' two main innovations are to have a *multi-level*
+typology that defines both the "why", "how", and "what" at the same time
+(unlike previous articles which only tackle a single level) and the
+insistence on precisely defining the inputs/outputs of a task (so you
+can chain subtasks together into larger tasks).
+3. I'm not sure there are "task"-less interfaces (how would you design
+an interface without some kind of use-case in mind?), but I do think
+there are interfaces that are designed to fulfill many different tasks
+at once. A Jupyter Notebook is a really good example -- it's certainly a
+(very common) visualization interface for interactive exploration of
+data, but it's also used heavily for both scripting/automation and for
+publication/presentation of results. An IDE is another example, which is
+used for both authoring of code, navigating + understanding an existing
+codebase, and for metadata manipulation tasks (e.g. git history). OTOH,
+one could argue that each of these interfaces actually has multiple
+"sub-interfaces" that *are* designed for the specific tasks... so I
+guess maybe it's just semantics?
