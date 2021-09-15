@@ -205,3 +205,4 @@ The purpose of this project is to show how the linguistic elements of rap have e
         2. With the user entering a word, show its occurrence in each era
         3. Show the connections of the common themes in each era using a chord diagram
 As I feel that all these three visualizations can be abstracted with the same kind of model, I will be using one diagram to illustrate my breakdown of the tasks.
+![](https://ibb.co/9hrY0Ls)
