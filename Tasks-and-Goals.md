@@ -170,3 +170,19 @@ For the “what” part, I label it as “input: UFO sighting records. Output: b
     Task 2 of this visualization (which comes lower on the page, but technically provides input in terms of filtration to Task 1) allows the user to `Filter` streamers according to a few dimensions (gender, nationality, age), `Select` a data dimension to visualize, and to view a comparative heat map of the filtered/selected results. The output from this task is used to dim the avatars of those streamers who have been filtered out and to select the bar graph dimension in Task 1, though I'm not convinced that this actually qualifies as a sequence of tasks because it's not as if the output of Task 2 aids in comprehension of the bar graph in Task 1. Rather, they merely share the same configuration interface.
 
     ![paidtoplay.fun typology](https://speculative.s-ul.eu/0pa59Zek)
+
+
+## yl4897: Yuzhao Liu
+
+1. Q1
+Before reading the article, first of all, I thought a task model needs to be informative to express enough information detail to both users and developers. So that everyone can fully understand the requirement to avoid potential bugs. Secondly, a task model also has to be structural to help developers understand the overall frame and to guide them develop the product in a correct manner
+
+2. Q2
+The paper’s multi-level task typology suggested a new way of interpreting the connection between users and developers. Unlike the prior task models that solely focus on the singular level or aspect of a task, and lacks connection between low-level and high-level tasks, this multi-level task typology introduces the “gap-filling” structure by making connection between “why”, “how”, and “what” aspects of the task to strengthen the reasoning about design alternatives
+
+3. Q3
+At the first glance, I did believe there exists a “task-less” interface. As I read through Brehmer and Munzer’s multi-level task structure, I believe all interfaces can be eventually categorized into either “why”, “what”, ,and ”how”. It is just a matter of time for us to discover the purpose of it. Although some interfaces may not express their structure in a clear way, for instance, an interface may have chaotic structure which guides the users to nowhere, but the users who browse through the whole interface might have an intent of having fun clicking or viewing stuffs here and there. This behavior can be categorized as “enjoy” in the “why” level. This is just one example of obscure-task interfaces, and I believe others can be applied through this way as well.
+
+4. Q4
+I’m currently using a website https://www.nowinstock.net/videogaming/consoles/sonyps5/ to track PS5 restock information. The interface design consists of two main sections where the first one repeatedly tracks and displays the restock information on different retailers’ websites, and the second section to have all the interface users get involved in the discussion board where they can share their ideas and rumors on PS5 restock info. I have attached the detail explanation to the graph.
+![Diagram](https://github.com/lyz9518/6998_sys_for_hdi/blob/main/ps5restock.png)
