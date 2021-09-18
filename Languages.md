@@ -59,6 +59,27 @@ blah blah blah
     - Good to have: For `encoding`, given we cannot program arbitrary selections, the choice of the subset shall be consistent with `why`: for example, when a user's intention is to `browse` the difference (`connection`), the algebra shall recognize this and provide a corresponding visualization to fit the criteria, given the selection of features. (one choice might be to apply color with high contrast to encode different types of products to see the difference of trend.)
 
 
+## sl4922: Su Li
 
+
+* Q1 - The paper present a system to specify the visualization and a tool(Polaris) utilizing the system to support the interactive exploration of multidimensional relational data. It takes in formally specified table configuration, and offers the user options of graphic of individual components, marks(encodings of records) and retinal properties of the mark(color, size, etc.). With the produced graph, it also supports deriving additional fields, sorting, filtering, brushing and tooltips, and undo and redo.
+
+* Q2-1 - The idea of merging nominal and ordinal data and merging qualitative and interval is great. Even though they are different types, they do not differ in terms of visualizing. 
+
+* Q2-2 - Using algebra to formally declare table configurations is an interesting idea since it helps the user communicate and evaluate table configs simply and declaratively.
+
+* Q3-1 - section 6 in the first paper is trying to explain how it handles the data and the figure 5 is confusing the reader. This part can be better illustrated if the author analyze an actual example along with its sql query.
+
+* Q3-2 - result section needs more explanation and information to support.
+
+
+* Q4 - The analyzed scenarios need additional information to support its argument.
+
+  * In both scenarios, there should be metadata provided to help reader understand why certain actions are taken. For example, in the 7.1 scenario, upon knowing the need to cut expense(not limited to marketing cost), the CFO should not start to explore the relationship between marketing costs and profit by product type and market unless the CFO knows the marketing costs is a major cost - either the CFO knows this information beforehand or discovered this after producing a bar chart of costs by category. 
+  * In addition, in 7.2 scenario, the reasoning behind fig. 7a needs additional explanation on why the user will reach the conclusion. 
+
+
+
+* Q5 - They should be atomic, meaning they should support "manipulate" and "introduce" from the "how" functions separately. so that the user can chain them to complete a task. If they are not atomic, for example, in the case of VizQL and its P-entry. Month:January means select all records, and filter on Month==January. If the task is to aggregate sum of profit for all Januaries, then VizQl cannot handle it. 
 
 
