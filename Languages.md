@@ -80,6 +80,6 @@ blah blah blah
 
 
 
-* Q5 - They should be atomic, meaning they should support "manipulate" and "introduce" from the "how" functions separately. so that the user can chain them to complete a task. If they are not atomic, for example, in the case of VizQL and its P-entry. Month:January means select all records, and filter on Month==January. If the task is to aggregate sum of profit for all Januaries, then VizQl cannot handle it. 
+* Q5 - They should be atomic, meaning they should support "manipulate" and "introduce" from the "how" functions separately so that the user can chain them to complete a task. In the case of VizQL and its P-entry(Month:January) means select all records, and filter on Month==January, the query is not atomic and certain feature cannot be accomplished with it. For example, if the task is to aggregate sum of profit for all Januaries, then VizQl cannot handle it. 
 
 
