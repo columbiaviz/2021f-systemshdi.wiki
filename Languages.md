@@ -4,6 +4,8 @@ Over the next several weeks, you will practice writing paper reviews similar to
 reviews written for research paper submissions.  [The readings list page](https://columbiaviz.github.io/2021f_w6998/papers) 
 links to some "how to review" papers.   If in doubt, compare with alternatives/related work.
 
+This review will be based on the Polaris paper as well as the section in Stolte's thesis.  Yea can treat them as a single idea.
+
 
 Use the following template and add your review at the bottom of the page.
 
