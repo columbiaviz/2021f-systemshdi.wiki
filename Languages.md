@@ -118,3 +118,25 @@ I observe that the authors probably based their findings on related works and co
 
 Q5-
 Multi-level Task Typology argues that a good language should simultaneously support multiple levels of tasks in “whys”, “hows” and “whats”. The proposed VizQL language, if evaluated against the criteria, supports search in the mid level “why: explore” and query in the low level “why: compare”. It does a better job in covering multiple “manipulate” and “introduce” tasks categorized in “hows”. However, I would argue that it does not support the high level tasks in the “consume” category, such as “discover”. 
+
+
+## yl4897: Yuzhao Liu
+Q1:
+This paper introduces Polaris, a multidimensional relational database interaction interface, that is able to effectively visualize multidimensional data by transforming and categorizing the pivot table attributes into either ordinal or quantitative. It provides enrich visualization functionalities by utilizing table-based displays.
+
+Q2:
+Strong Points: 
+1. The authors categorize the fields in a database as either nominal, ordinal, quantitative, or interval. Polaris converts transforms all those categories into ordinal and quantitative to reduce the dimensionality. This is the key of visualizing multidimensional data.
+2. Polaris is able to derive additional information or fields based on its original data. It enriches and extends its functionality towards data analyzing and visualization.
+
+Q3:
+Weak Points:
+1. Polairs might be able to effectively construct visualization for databases that have small number of dimensionality. Yet, the authors didn’t point out its visualization ability on high-dimensional database. Sometimes there are more than three or four factors that needed to get involved in the analyzing process. 
+2. The quickness of processing database is not stated. All the examples illustrated in the paper only have small-size chunk of data. For modern dataset with millions or billions data points, it may undergo severe performance issues.
+
+Q4:
+Polaris is a multidimensional data interface that meets the general demands including data-dense display, multiple display types, and exploratory interface. Unlike others, Polaris uses the table structure to effectively display the data. Here, the authors use table algebra to demonstrate the mechanism of Polaris. Upon the structure construction, Polaris enables its users to use retinal display on the data to further enhance the multidimensional data analysis.  
+Although the performance on large-volume data set of such a table-based visualizer is untested, future work on may get involvement of hierarchical structure of data cubes. 
+
+Q5:
+Among the “how” section, manipulation on the data takes quite a mount of time when dealing with data visualization and data analysis. Certain user requirement requires combination of multiple manipulation operation. A good language needs to accommodate these whole sequences of operations to properly perform the following visualization section. It also needs to be easy to understand since users need to “enjoy” the process of exploring the whole coding process or visualizing interface.
