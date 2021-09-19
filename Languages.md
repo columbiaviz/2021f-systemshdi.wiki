@@ -82,4 +82,17 @@ blah blah blah
 
 * Q5 - They should be atomic, meaning they should support "manipulate" and "introduce" from the "how" functions separately so that the user can chain them to complete a task. In the case of VizQL and its P-entry(Month:January) means select all records, and filter on Month==January, the query is not atomic and certain feature cannot be accomplished with it. For example, if the task is to aggregate sum of profit for all Januaries, then VizQl cannot handle it. 
 
+##cc4651: Chuhui Chen
 
+* Q1.In the first paper, the Authors introduce Polaris, an interface based on the Pivot Table interface that creates relational query results through a set of graphical displays in order to analyze multidimensional databases.  In the second paper, the Authors introduce a set of rules (Algebras) to construct tables. 
+
+* Q2.1)Authors show Polaris provides a series of graphic displays on different scales to help users analyze the data in the database.
+
+     2)It is a huge step from a pivot table interface where data is stored in a spreadsheet to a graphical one where correlation can be easily found.
+
+* Q3. 1) One thing I have doubts about Polaris is its performance when dealing with large datasets; This “rich and expressive” set of graphical displays can be very costly for a regular machine. 
+      2) The scenarios used to demonstrate seem too artificial that hurt the authors' credibility.  
+
+* Q4. In the first paper, the authors improve the pivot table interface where trends can be seen through graphs such as bar graphs .etc directly without any statistical analysis. Each visualization can be split into 4 tasks. 1) selected records are gathered from the database.2) Partition the records into layers and panes. 3)combine panes. 4) render and compose layers.  A great drawback of this design is the performance issue when the large, high-dimensional dataset is involved because the current architecture treats each level independently.  In the second paper, the Authors develop a formalism to analyze how visualization can be explained through his algebra. Every table can be classified into sets that contain p-tuples which is an infinite sequence of p-entries - the basic element in his system. 
+
+* Q5. A good language should be able to address all attributes under the manipulation sections listed in the multi-task level typology paper since those are actually part of the query. Without them, many queries can’t be visualized. Encoding is also necessary because it creates mapping and visualizes data.  Everything except derive under the Introduce section is optional. It is essential for users to derive new information. But things, like add a placemark, are welcome but not necessary. 
