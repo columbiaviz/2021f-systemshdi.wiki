@@ -136,6 +136,7 @@ Weak Points:
 
 Q4:
 Polaris is a multidimensional data interface that meets the general demands including data-dense display, multiple display types, and exploratory interface. Unlike others, Polaris uses the table structure to effectively display the data. Here, the authors use table algebra to demonstrate the mechanism of Polaris. Upon the structure construction, Polaris enables its users to use retinal display on the data to further enhance the multidimensional data analysis.  
+
 Although the performance on large-volume data set of such a table-based visualizer is untested, future work on may get involvement of hierarchical structure of data cubes. 
 
 Q5:
