@@ -96,3 +96,25 @@ blah blah blah
 * Q4. In the first paper, the authors improve the pivot table interface where trends can be seen through graphs such as bar graphs .etc directly without any statistical analysis. Each visualization can be split into 4 tasks. 1) selected records are gathered from the database.2) Partition the records into layers and panes. 3)combine panes. 4) render and compose layers.  A great drawback of this design is the performance issue when the large, high-dimensional dataset is involved because the current architecture treats each level independently.  In the second paper, the Authors develop a formalism to analyze how visualization can be explained through his algebra. Every table can be classified into sets that contain p-tuples which is an infinite sequence of p-entries - the basic element in his system. 
 
 * Q5. A good language should be able to address all attributes under the manipulation sections listed in the multi-task level typology paper since those are actually part of the query. Without them, many queries can’t be visualized. Encoding is also necessary because it creates mapping and visualizes data.  Everything except derive under the Introduce section is optional. It is essential for users to derive new information. But things, like add a placemark, are welcome but not necessary. 
+
+
+## yt2448: YY Teng
+
+Q1-
+Hypothesis: Exploration of large multidimensional datasets needs to support rapid interactive change in both what and how data is displayed. 
+Technical Contributions: An interface system, Polaris, that “generates a rich expressive set of graphical displays” through three components: “Table Algebra”, “Types of Graphics” and “Visual Mapping”.  In a higher and more general level, the paper also identifies what a system should have to support large data exploration: demands for display, characteristics of tables and a set of operations.
+
+Q2-Two strong points.
+1. The paper not only built a system but also introduced a framework of thinking that is inspiring and generalizable for other researchers considering data languages topics.
+2. The paper does a good job in introducing related works and prior concepts before diving deep with them. As a reader without a strong data background, I was able to learn the foundational terminologies (retinal, relational, ordinal vs. quantitative, dimensions vs. measures) and become interested in the train of logic building up to the authors’ contributions. 
+
+Q3-Two weak points.
+1. Although the authors identify “multiple display types” as one of the demands, the proposed system focuses only on table-based display characterized by x and y table axes. The illustrated displays show some diversities, however, leave room for future works to cover more of other display types that do not fall into x,y axes. 
+2. The paper does not establish a measure of success for data exploration. The “Results” section is not a rigorous user testing that evaluates how well Polaris works, but some examples of use cases. 
+
+Q4-Detailed review: 
+The “Overview” section presents a set of system framework guidelines that are insightful and impactful beyond the proposed system and contribute to future revenues of research in the field. I become really interested in those sub-points because they inspire me to think about the compositions of data visualizations and the purposes of languages. This is strong point #1, yet also related to weak point #2. In order to propose a robust set of guidelines, the authors should expand more on them to answer the following questions: (1) Where do the demands, characteristics and operations come from? (2) Why are they important to a successful data exploration? (3) Are they comprehensive or could there be more to be discovered? 
+I observe that the authors probably based their findings on related works and commonsense. I think one of the possibilities to better answer these questions is to introduce a user-centered design approach. Since large dataset exploration is an existing challenge, there is an opportunity to observe, inquire and draw insights from real-world user practice. This method would provide a solid evidence base for the guidelines, and help establish a measure of success for data exploration interface systems. It could also inform a rigorous study design and user testing for the “Results” section.
+
+Q5-
+Multi-level Task Typology argues that a good language should simultaneously support multiple levels of tasks in “whys”, “hows” and “whats”. The proposed VizQL language, if evaluated against the criteria, supports search in the mid level “why: explore” and query in the low level “why: compare”. It does a better job in covering multiple “manipulate” and “introduce” tasks categorized in “hows”. However, I would argue that it does not support the high level tasks in the “consume” category, such as “discover”. 
