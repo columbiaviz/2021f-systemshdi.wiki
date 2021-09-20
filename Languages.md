@@ -271,3 +271,31 @@ Around the time of its publication, the authors of this paper present an innovat
 **Criteria for a good language**
 
 I would argue that a visualization language is considered good if it can breakdown complex operations into basic operands (e.g. small tasks like select and input) such that when coupled and nested with other operands, the sequence forms an expression equal to that of the complex operation, and vice-versa. At the same time, I feel like such a language must also expressible and understandable with common words such that anyone can talk or write it.
+
+## jat2164: Jeff Tao
+
+**Hypothesis & Technical Contributions**
+
+The implicit hypothesis of the Polaris paper is that the Polaris interface and the algebraic formalism underlying it effectively enable data analysts to conduct complex, interactive data analysis. Stolte et al. contribute a novel formalism for visual specifications called VizQL, construct a drag-and-drop interface that constructs VizQL expressions, automatically map fields in VizQL expressions to graphics, and finally map VizQL expressions to SQL statements for query execution.
+
+**Strong Points**
+
+1. The categorization of how types of graphics correspond to field type (ordinal-ordinal, ordinal-quantitative, quantitative-quantitative) and variable independence seems useful and generalizable beyond Polaris.
+2. The VizQL formalism is well-defined and clearly explained. I especially like the visual demonstration of the nest operator, as it was not immediately clear from the description what it was useful for.
+
+**Weak Points**
+
+1. The results section of Polaris looks at two case studies of exploratory data analysis with Polaris, but does not have any data to establish that Polaris is actually effective at this task besides that the two case studies were completed successfully.
+2. The Polaris paper does not directly explicate how different shelves in the Polaris interface map to the generation of VizQL expressions. This seems like a crucial point of connection in the paper and its absence greatly diminishes the value of introducing the VizQL formalism in the paper.
+
+**Detailed Review**
+
+The best part of the paper is probably sections 4.2 and 4.3. 4.2 presents a useful and transferrable categorization of visualizations and their relationship to the variables that compose them. I especially like how each category of graphic is classified in terms of the typical task that a viewer is performing when looking at such a visualization (e.g. for ordinal-ordinal graphics, the viewer is trying to understand trends in function f(O_x, O_y) → R by looking for visual patterns in the result marks). Section 4.3's survey of different visual mappings for marks and what type of data each mapping is good for also seems to be generalizable to contexts beyond Polaris.
+
+I have many criticisms of the presentation of this paper. I feel that it does not devote enough attention to the problem that it purports to solve (interactive analysis of data), instead laboring for over half of its length merely to describe a system that was built. What makes Polaris more effective at enabling interactive data analysis compared to its contemporaries? What is the benefit of the VizQL formalism, how are its expressions constructed from the Polaris interface, and how is it used to construct SQL queries? Is issuing a separate SQL query for each row/column/layer index really the best that we can do? If someone were looking to reproduce Polaris from this paper, it doesn't seem to me that they could easily do so. Furthermore, there is no study of the effectiveness of the Polaris system besides the two case studies, and no data to substantiate that this system is better.
+
+Section 8 contains much of what I'd hoped the rest of the paper would expand upon. In needing to distinguish Polaris from Wilkinson's work, this section motivates what makes Polaris an interesting research project. I especially like the comparison of VizQL to Wilkinson's table algebra. Ultimately, the authors admit that they do not know whether their system is better than Wilkinson's, which is in line with my most major criticism of this paper.
+
+**What makes a language good?**
+
+We talked in class about other works using classification systems such as Brehmer and Munzner's typology as "completeness tests": if a system can express all of the parts of a given typology, that's evidence that it is at least as powerful as preceding systems. In the case of Brehmer and Munzner's typology, a visualization language ought to be able to express the full range of "how" types, as these correspond directly to queries. However, in the same way that not all programming languages are equally "good" despite all being Turing complete, visualization languages might be further distinguished by what affordances they provide, what sorts of use cases they make easy to express, how they can be optimized, or what additional tooling can be written on top of them.
