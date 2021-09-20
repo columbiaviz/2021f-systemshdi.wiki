@@ -322,5 +322,7 @@ Stepping back, VizQL is not the only visualization language.
 So what criteria makes a language good?   Consider the concepts from
 the multi-level task typology when answering.  (1-3 sentences)
 
-```
+
 ## awy2108: Alex Yao
+
+```
