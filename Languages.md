@@ -302,7 +302,7 @@ We talked in class about other works using classification systems such as Brehme
 
 ## sc4294: Shelly Cheng
 
-State the hypothesis, and technical contributions. (1-3 sentences)
+**hypothesis and technical contributions**: Polaris is an interface for exploring multidimensional databases that extends the Pivot Table interface to generate a rich, expressive set of graphic displays directly. It uses an algebraic formalism involving the fields of the database to build tables. 
 
 State two strong points.  (1 sentence each) 
 
