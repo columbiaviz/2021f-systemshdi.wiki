@@ -303,6 +303,7 @@ We talked in class about other works using classification systems such as Brehme
 ## sc4294: Shelly Cheng
 
 **Hypothesis and technical contributions**
+
 Polaris is an interface for exploring multidimensional databases that extends the Pivot Table interface to generate a rich, expressive set of graphic displays directly. It uses an algebraic formalism involving the fields of the database to build tables. 
 
 **Two strong points**
@@ -313,8 +314,8 @@ Polaris is an interface for exploring multidimensional databases that extends th
 
 **Two weak points**
 
-1. a specific aspect of the argument, technique, experiment, etc
-1. a specific aspect of the argument, technique, experiment, etc
+1. The paper lacks user research study
+1. The paper also lacks performance evaluation since the researchers valued effectiveness over efficiency when design the interface
 
 Detailed review: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
