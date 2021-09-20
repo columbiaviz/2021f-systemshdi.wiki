@@ -321,15 +321,13 @@ Polaris is an interface for exploring multidimensional databases that extends th
 
 The paper improves on the traditional Pivot Table approach and lays out an innovative approach to express data visually. In Polaris, users can drag-and-drop fields from schema onto shelves and explore the large multi-dimensional relational database. The product has a promising future, but more user and performance research need to be conducted.
 
-Also, during my research process, I found out Tableau is actually evolved from Polaris. From the publishing of the paper in 2002 to $15.7 deal Salesforce offered to acquire Tableau in 2019, it's amazing to see how an academic data viz paper has transformed into one of the best commerial analystics platform. 
-
-the the Polaris system at Stanford University and is based on the VizQL™ framework (a formal language for data base query and visualisation).
-
-
+Also, during my research process, I found out Tableau is actually evolved from Polaris. From the publishing of the paper in 2002 to $15.7 deal Salesforce offered to acquire Tableau in 2019, it's amazing to see how an academic data viz paper has transformed into one of the best commercial analytics platforms. 
 
 Stepping back, VizQL is not the only visualization language.
-So what criteria makes a language good?   Consider the concepts from
-the multi-level task typology when answering.  (1-3 sentences)
+So 
+**What criteria makes a language good?** Consider the concepts from the multi-level task typology when answering.
+
+VizQL helps faciliate three important goals that underlie Polaris's design principles: expressiveness, incremental constrcution, and altenatives.
 
 
 ## awy2108: Alex Yao
