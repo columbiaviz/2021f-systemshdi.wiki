@@ -299,3 +299,26 @@ Section 8 contains much of what I'd hoped the rest of the paper would expand upo
 **What makes a language good?**
 
 We talked in class about other works using classification systems such as Brehmer and Munzner's typology as "completeness tests": if a system can express all of the parts of a given typology, that's evidence that it is at least as powerful as preceding systems. In the case of Brehmer and Munzner's typology, a visualization language ought to be able to express the full range of "how" types, as these correspond directly to queries. However, in the same way that not all programming languages are equally "good" despite all being Turing complete, visualization languages might be further distinguished by what affordances they provide, what sorts of use cases they make easy to express, how they can be optimized, or what additional tooling can be written on top of them.
+
+## sc4294: Shelly Cheng
+
+State the hypothesis, and technical contributions. (1-3 sentences)
+
+State two strong points.  (1 sentence each) 
+
+1. a specific technique, experimental design, writing style, etc
+2. a specific technique, experimental design, writing style, etc
+
+State 2 weak points.  (1 sentence each)
+
+1. a specific aspect of the argument, technique, experiment, etc
+1. a specific aspect of the argument, technique, experiment, etc
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+Stepping back, VizQL is not the only visualization language.
+So what criteria makes a language good?   Consider the concepts from
+the multi-level task typology when answering.  (1-3 sentences)
+
+```
