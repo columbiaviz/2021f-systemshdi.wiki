@@ -325,9 +325,9 @@ Also, during my research process, I found out Tableau is actually evolved from P
 
 Stepping back, VizQL is not the only visualization language.
 So 
-**What criteria makes a language good?** Consider the concepts from the multi-level task typology when answering.
+**What criteria make a language good?** Consider the concepts from the multi-level task typology when answering.
 
-VizQL helps faciliate three important goals that underlie Polaris's design principles: expressiveness, incremental constrcution, and altenatives.
+VizQL helps facilitate three important goals that underlie Polaris's design principles: expressiveness, incremental construction, and alternatives. As a declarative language, VizQL allows users to describe "what" picture should be created, but not necessarily "how" to create it. Therefore, any users without prior knowledge of query languages can use Polaris to explore their data.
 
 
 ## awy2108: Alex Yao
