@@ -323,9 +323,7 @@ The paper improves on the traditional Pivot Table approach and lays out an innov
 
 Also, during my research process, I found out Tableau is actually evolved from Polaris. From the publishing of the paper in 2002 to $15.7 deal Salesforce offered to acquire Tableau in 2019, it's amazing to see how an academic data viz paper has transformed into one of the best commercial analytics platforms. 
 
-Stepping back, VizQL is not the only visualization language.
-So 
-**What criteria make a language good?** Consider the concepts from the multi-level task typology when answering.
+**What criteria make a VizQL good?** (consider multi-level task typology)
 
 VizQL helps facilitate three important goals that underlie Polaris's design principles: expressiveness, incremental construction, and alternatives. As a declarative language, VizQL allows users to describe "what" picture should be created, but not necessarily "how" to create it. Therefore, any users without prior knowledge of query languages can use Polaris to explore their data.
 
