@@ -317,8 +317,11 @@ Polaris is an interface for exploring multidimensional databases that extends th
 1. The paper lacks user research study
 1. The paper also lacks performance evaluation (researchers valued effectiveness over efficiency when designing the interface)
 
-Detailed review: go into more detail about the ideas, techniques,
+**Detailed review**: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+The paper improves on the traditional Pivot Table approach and lays out an innovative approach to express data visually. In Polaris, users can drag-and-drop fields from schema onto shelves and explore the large multidimensional relational database. The product has a promising future, but more user and performance research needs to be conducted.
+
 
 Stepping back, VizQL is not the only visualization language.
 So what criteria makes a language good?   Consider the concepts from
