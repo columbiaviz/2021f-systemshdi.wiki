@@ -329,6 +329,27 @@ VizQL helps facilitate three important goals that underlie Polaris's design prin
 
 
 ## awy2108: Alex Yao
+Polaris investigates an extension to the pivot table concept to develop dense graphical displays for multidimensional databases. They hypothesize that their categorization of data into specific categories combined with an interface algebra can effectively visualize a sufficient set of queries to make their system useful in commercial applications. 
+
+Strong points:
+1. Clearly specifies demands of system in the overview section before addressing system design (Data-dense displays, multiple display types, exploratory interface)
+2. Presentation of the system paints a clear picture of the design. The sections start from Table Algebra and progress to possible chart types/categories and finally generating database SQL queries.
+
+Areas for improvement:
+1. Would like to see a more comprehensive experiments section on the paper. They only list two sample scenarios. However, as we saw using Tableau in HW1, the system clearly has a large target audience and effective use case.
+2. The brushing application specified actually seems like an interesting use case of lineage that could be quite computationally expensive. It would have been nice to see more explanation on this feature.
+
+Review
+
+Polaris sets out to 1) display many dimensions of data simultaneously, 2) generate multiple different display types, and 3) quickly change displays. Polaris meets these goals by quickly and automatically generating table based displays. Each table based display has column and row dimensions, and each entry is a generated graphic.
+
+The first step Polaris needs is a table configuration. They introduce an algebra defining a closed set of operators and operands. The operands in this case are the fields, which are further divided into ordinal and quantitative fields. Each operand is represented by a set. The three operators introduced are concatenation (set union), cross (Cartesian product of set elements), and nest. Nest is a Cartesian product with an additional filter operation for the pairs that actually exist in the table. Using these configurations for the axes, individual panes are formed containing some filtered sets of data. Polaris specifies graph types based on the types of these data (ordinal-ordinal, ordinal-quantitative, quantitative-quantitative). Polaris additionally manages the generation of SQL queries at each of these stages, from selecting the data to splitting the data into panes to the aggregate queries needed to generate the plots.
+
+One of the key strengths of this paper is that it is a complete and implemented system. The theory presented in the algebra provides strong theoretical foundations, but importantly there is a working prototype which is used to generate a large number of figures shown throughout the paper. While the evaluation is mostly hypothetical, it would not be difficult for them to test their system on real users.
+
+Vis Languages
+
+Query visualization languages exist to abstract away the underlying details of querying a database, often by non-technical users. A good language should encompass the functionality of the “how” section in the MTT but reduce the detail a user needs to implement each type.
 
 
 ## ahd2125: Alan Du
