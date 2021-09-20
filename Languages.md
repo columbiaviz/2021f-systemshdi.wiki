@@ -247,3 +247,27 @@ Weaknesses:
 2. A weakness of this technique is that it can’t necessarily be used with all databases with some limits to the size. In section 8, it details that there have been use cases where queries can take several tens of seconds for large databases [but still functional within that constraint]. 
 -Detailed Review: feels weakens the intent of showcasing the contributions that Polaris offers as a multidimensional relational databases tool. I think this argument could have been strengthened in set up of related work. It delves briefly into specifications of related systems like Mckinlay and Livny, but it doesn’t delve deeper into the advantages and disadvantages of each system and what findings Polaris uses for its own techniques beyond expanding upon differences from Wilkinson’s in Section 8. This decision may have been done to keep the paper more readable with greater brevity to focus on explaining the graphics, data transformations and visual queries. 
 - Languages: It’s crucial for a "good" language to fulfill the manipulate functionality of “how” a task if executed to enable the users to fulfill the “why” with the “what” encoded data. Ultimately, the language must be intuitive, thus functional, in order for users to create their needed visualizations and powerful enough to conduct necessary data analysis. 
+
+## cee2130: Carlos Eguiluz Rosas
+
+**Hypothesis + Technical Contribution(s)**: 
+
+An effective system for querying, analyzing, and visualizing multidimensional relational databases is one founded on relational table algebra that extends pivot tables to offer "rich [and] expressive" graphical displays that afford the user with a seamless and interactive data exploration. Using the aforementioned table algebra, such system can allow user to build complex relational queries, and coupled with an exploratory interface, the system can visually describe multidimensional data in several types and graphical displays. 
+
+**Strong points**
+
+1. Walking through every key component of the interface (e.g. axis shelves, layer shelf) in different examples and explaining the practical reasoning behind their design. [Section 3]
+2. Given that this is a system/artifact paper, it's great to have visualizations that complement mathematical concepts which the paper does in relating each set/transformation operation to Figure 5 step-by-step. [Section 6]
+
+**Weak points**
+
+1. While the paper does mention some real-life use cases (e.g. Stanford lab study), it fails to mention any user-study or concrete data to backup the claim of Polaris being a useful tool for addressing the needs of it's intended audience. [Section 7]
+2. Even though the authors mention wanting to research the system's database performance in future studies, this system-paper would've benefited from that inclusion to give it's readers an idea of how it's performance ties with being able to render multitudes of graphical displays for big data. [Section 9]
+
+**Detailed Review**
+
+Around the time of its publication, the authors of this paper present an innovative tool that allows users to explore and describe multidimensional datasets using rich and expressive graphical displays to aid their analysis as they transition from one (graphical) operation to another. Built upon relational table algebra that one of the authors describes in his doctoral thesis, the tool presents us with a user-friendly interface that extends traditional pivot tables into insightful visualizations. The authors dedicate a large component of the paper to the interface's description where they breakdown how each component supports all kinds of multidimensional data (e.g. comparative and multivariate), and desired data-interaction (e.g.  brushing over a select number of points in a scatterplot) thanks to their table algebra. As someone who's mathematics background is a bit rusty, their step-by-step walkthrough of set operations and visualizations allow for someone like me to understand how Polaris graphically interprets operations (e.g. show quarterly sales for list of products). While there's no limit to how imaginative/expressive these graphs could be, the authors showcase a select number of visually-appealing graphs whilst reminding us of how all this is plausible by extending the pivot table. Although the paper argues for the tool's practical applications, the paper lacks references to any prior user-study to validate its acceptability and the limitations it might have. While the paper does well at highlighting the tool's novel technical contributions to the field of HDI, this system's paper's lack of additional reading material (e.g. performance, user-study) hinder's what could've been a great paper. 
+
+**Criteria for a good language**
+
+I would argue that a visualization language is considered good if it can breakdown complex operations into basic operands (e.g. small tasks like select and input) such that when coupled and nested with other operands, the sequence forms an expression equal to that of the complex operation, and vice-versa. At the same time, I feel like such a language must also expressible and understandable with common words such that anyone can talk or write it.
