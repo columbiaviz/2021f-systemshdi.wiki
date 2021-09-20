@@ -315,7 +315,7 @@ Polaris is an interface for exploring multidimensional databases that extends th
 **Two weak points**
 
 1. The paper lacks user research study
-1. The paper also lacks performance evaluation since the researchers valued effectiveness over efficiency when design the interface
+1. The paper also lacks performance evaluation (researchers valued effectiveness over efficiency when designing the interface)
 
 Detailed review: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
