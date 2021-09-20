@@ -310,7 +310,8 @@ Polaris is an interface for exploring multidimensional databases that extends th
 1. built upon a formalism for constructing graphs and building data transformations
 2. incrementally construct complex queries, receiving visual feedback as they assemble and alter the specifications
 
-State 2 weak points.  (1 sentence each)
+
+**Two weak points**
 
 1. a specific aspect of the argument, technique, experiment, etc
 1. a specific aspect of the argument, technique, experiment, etc
