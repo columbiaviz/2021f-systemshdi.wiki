@@ -335,3 +335,123 @@ the multi-level task typology when answering.  (1-3 sentences)
 ## awy2108: Alex Yao
 
 ```
+
+## ahd2125: Alan Du
+
+The key idea behind Polaris/VizQL is a well-defined declarative language for
+describing statistical plots for pivot tables. This has both a well-defined
+semantics for specifying queries of multi-dimensional datas (the table algebra
+to produce "generalized pivot tables") and a set of options for plotting the
+entries of the pivot table. The authors argue that this interface is uniquely
+good for exploratory data analysis of high-dimensional data.
+
+Strengths:
+- The table algebra was quite elegant in being able to define a very common set
+  of filtering operations that you'd want to do with multi-dimensional data (I
+  especially appreciated the "nest" operator which I think is really the
+  non-obvious one).
+- 
+
+Weaknesses:
+- I found the evaluation a little unconvincing -- the authors demonstrated 2
+  sample scenarios of interactions that you *could* express using this
+  abstraction (demonstrating the some amount of expressivity of the
+  system), but I don't think they properly demonstrated that this system
+  actually helped people explore multi-dimensional data. I think some
+  kind of experience report from real-world users would've been really
+  great here (or at least a lab experiment of how the system does for
+  some artificial tasks).
+- This might be an aesthetic judgement, but I I think the system would
+  be stronger if it separated out (1) the query DSL/language/library,
+  (2) the visualization specification, and (3) the GUI +
+  selection/interaction interface. That way, each component could be
+  extended separately in future work (e.g. you could add user-defined
+  functions in the query language, or custom visualizations in the
+  plotting component). As it is, some of the features don't seem fully
+  general (e.g. users can define "ad-hoc groups", where
+  arguably this is just a type of user-defined function) and it's not
+  clear how to implement all of them (e.g. thye mention their tool
+  supports "brushing" to select a subset of points that are cross-linked
+  across plots, but how does this actually work? Do they just store the
+  row IDs of the selected points or something?).
+
+#### Detailed Summary/Analysis
+
+Polaris / VizQL focuses on a subset of visualization tasks: the analysis
+of dense relational data with many columns (fields). For this type of
+data, they argue that a "table" of plots is the a good way of
+visualizing this data. FWIW, I found the physical analogies of tables,
+shelves, panes, and layers to be confusing, but as I understand it a
+layer is a 2D array of plots, where each row / column of the large plot
+corresponds to a different variable that you filter on. Different layers
+correspond to different variables that you want to plot within each
+(row, col) cell.
+
+The paper didn't really justify the table-interface (other than to cite
+Trellis displays and scatterplot matrices as existing interface), but it
+does seem self-evident to me that this is a valuable way of structuring
+your visualization (although maybe because htis idea of "facet
+columns/rows" is deeply embedded in a lot of plotting software I use
+today and I'm just used to this way of thinking).
+
+From there, the paper defines a table algebra that let you specify both
+the (1) faceting criteria (e.g. which row/column something is in) and
+the (2) plotting axis of the subplots. This has four main operaotrs:
+concatenation, cross, nest, and dot (although I didn't quite understand
+dot -- is this just `nest`, but with a faster implementation? If so, why
+can't the system infer the "right" implementation for `nest`?), which
+form an algebra in the obvious way. This seems to be a pretty elegant
+system, but I did have a couple comments/questions:
+- The paper deliberatley mixes the faceting criteria with the plotting
+  axis, but I actually think it makes more sense to keep these separate,
+  since faceting can only happen with categorical data while plotting
+  axes can be quantiative too. I would have done a system where you
+  speicfy `row, col, x, y` separately.
+- Cross, nest, and dot seem redundant to me (instead of A/B, why can't
+  we specify A x B and infer when there's a hierarchy?). Dot also just
+  seems to be an "efficient nest implementation", but I don't see why it
+  couldn't automatically be inferred.
+
+Implementationally, this compiles down a set of SQL queries (1
+query per row/column). This seems like a good "obvious" approach to the
+problem, although (1) for some reason they don't do a projections (all
+the queries are SELECT *?) and (2) I suspect for some plots you could
+probably do a single `GROUP BY (row, col, layer)` query instead (e.g.
+for box plots, where you only need summary statistics). The paper admits
+that the existing solution has poor performance on large aounts of data
+(10s of seconds per query), so clearly this is not the foucs.
+
+The paper also describes a description, but TBH I find the mapping onto
+visual elements not super unique (I htink that the `ggplot2` has
+probably a better breakdown of how to specify the actual visualization)
+and I kind of glossed over this section (I assume Polaris is older than,
+say, `ggplot2` or `altair` which are the plotting libraries I'm familiar
+with and so it's probably unfair to judge Polaris by my standards now).
+
+The paper also describes the GUI interface (e.g. sorting data, deriving
+new data, and selecting data). They did a good job covering a lot of the
+common manipulations one might want, although they didn't really explain
+how the data selection (brushing + tooltips) were actually implemented
+(e.g. do you issue more DB queries on every user interaction or do you
+cache them somewhere? Is this why we always do a `SELECT *` for each
+(row, col, layer) pair instead of having a projection?)
+
+#### What criteria makes a visualization language good?
+
+I think there are a number of key criteria you could judge such a
+language on, but a lot of it would depend on the specific use-case:
+- Sufficient expressivity -- the language needs to be able to express
+  "enough" different types of plots that users don't feel constricted by
+  it. Ideally, the system would be "extendable" and support user-defined
+  data transform + plotting functions, but I don't htink that's strictly
+  necessary.
+- Consistency/composeability -- there should be a clear intenral logic
+  to how the language works (otherwise it's not much better than just
+  memorizing a bunch of ad-hoc visualization code for each use-case)
+- "compileable" -- ideally, the language would be efficiently
+  implementable into actual running code, but depending on the system
+  this might be more/less necessary.
+- Human useability -- I would group in things here like teachability,
+  amenability to automation (e.g. automated code formatting,
+  typo-tolernace for good error messages), and succinctness.
+ 
