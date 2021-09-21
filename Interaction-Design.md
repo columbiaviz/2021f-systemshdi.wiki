@@ -89,4 +89,35 @@ Q5. There are two components for the human data interface:
 1) interaction between user and data. Users need to be able to process data like writing query or drag wanted attributes to the panel. Performance and usability are the key aspects. We want to generate the desired table in a reasonable time later to be demonstrated. 
 2) interaction between user and views.  Users should easily adjust the views, like zoom in or select a desired range to display. 
 
+## kg2949: Kevin Gao
+
+State the hypothesis, and technical contributions:
+
+The technical contribution for the first paper (Beaudoin-Lafon) offers is the Instrumental Interaction model, an extension of the WIMP interface interaction models.  
+
+The technical contribution that the second paper offers (Heer et al) is a taxonomy of tasks that can be used to categorize actions and tasks in visual analysis. 
+
+State two strong points:
+
+1. The Instrumental Interaction model is able to account for the (at the time) standard WIMP models while setting up a framework that encapsulates future human interaction possibilities, such as augmented reality and gesture-based controls (which were not widely used and were highly experimental at the time of writing). 
+2. I found the strongest arguments in Heer’s paper to be in the organization of the taxonomy and the fact that he used examples to illustrate real-life uses for each aspect of his taxonomy. 
+
+State 2 weak points:
+
+1. The instrumental interaction model claims to be able to account for new advancements in interactable objects (specifically, that it could potentially be applied to augmented-reality systems). However, the explanation of how the instrumental interaction model could be applied into an AR system is lacking, the author only states ‘the domain objects in addition to the components, have a strong physical component’. This argument could be greatly strengthened if the author were to apply a similar analysis of how augmented-reality data systems and their unique components fit within the instrumental interaction model, similar to their analysis of ToolGlasses in the preceding paragraph. 
+2. One weakness of the Heer paper lies in its emphasis on the current industry standard of static visualizations. The typology framework as listed emphasizes data analysis of constant data to make fixed visualizations, whereas in the modern day and age one might want to view varied data across multiple dimensions (for example, visualizing how changing a hyperparameter in a neural network might affect its loss functions and other 2-d metrics). While the visualizations discussed in the Heer taxonomy are sufficient for static analysis, he doesn’t go very far into how such a model could be adapted for dynamic visualizations or analysis. 
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement
+
+Beaudoin-Lafon’s paper presents a unique view into the state of data visualization at the unique moment in time that it was written (circa ~2000). I believe the historical context is that ~2000 (the same time this paper was written) was during the dot-com boom and the proliferation of computers into both the business and home life. As computers and the internet became more accessible to consumers, there was a movement towards democratizing technology such that it could be used with a lower learning curve, products that we take for granted today (such as Google sheets and Excel) were far less mature than they are today. It’s through this historical context that we must analyze the paper and the suggestions it makes for post-WIMP (Windows-Icons-Menus-Pointing) human-data interactions. I personally found it very interesting that they singled out augmented reality as a frontier of new modalities of data interaction (I believe that at the time augmented reality systems literally weighed 100 pounds and had to be carried as a backpack), in addition to what were new (but to us are now everyday) modalities of interaction, such as mouse-wheels and trackpads. I consider it a strength that the paper considers how their model might be applied towards a system (augmented reality data analysis) that is still not commonplace today. It’s notable that it was intended to be as forward thinking and expansive as possible. However, in what I feel was the biggest weakness of the paper (although this view may purely be a result of my own experience having grown up in a era ten years after the publication of this paper), I feel like the paper might be too strict in its reading of WIMP in that it only looks at opening a window-clicking an icon- using a window and pointing out the action (in that specific order). It’s only natural today that we could resize graphs by dragging along the corner, scroll pages of text or data by using a mousewheel, or else use some other forms of movement. I feel like those existed and may have been in common use at the time but were ignored for a strict reading of WIMP interaction. Perhaps there could be an analysis of ‘WIMP-Plus’ where interfaces that supported some of these taken-for-granted features (such as scrolling) might have been accounted for and the analysis taken into more experimental forms of data analysis, such as a deeper dive into augmented reality or other modalities. However, I also accept that such fields may not have even been germinated at the time and would not have been possible or considered given the technology in its historical context.  
+
+
+
+You've now read today's and the task taxonomy papers.  You have also USED many 
+visualizations with different interactions, including Tableau.    
+What characterizes interaction in Human Data Interfaces?
+I believe interaction with human-data interfaces is characterized as a sort of dialogue between the human trying to accomplish a goal in the data interface. The dialogue can be short (imagine pulling up Excel to check a value), akin to asking another individual the time of day, or it could be more involved, such as a deep dive into the dataset with summary measures and statistics. In that each data system offers an interface with the user (a ‘language’) and the user attempts to communicate with and accomplish a goal in a data interaction system, human-data interactions are nothing less than conversations using a mediating language to exchange information and accomplish goals. 
+
+
 
