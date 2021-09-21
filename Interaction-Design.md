@@ -68,7 +68,7 @@ Reading these articles and using data visualization tools and interfaces myself,
  - Question 4: It is quite interesting that the first paper is so generic (Any human-computer interaction) that the model also fits for data visualization. My intuition/hypothesis is the there might be something consistent for effective data visualizations once we analyze based on the model and corresponding quantitative measurements.
 
 - Question 5: I would say at least HDI can be expressed by the following property (however the last one is a little tricky, as we are missing the measurement)
-    - Definitive: when a user is intended to perform an action, the interface shall generate the expecting result.
     - Expressive: when a user is intended to perform an action, there exists an approach for the interface to do so.
+    - Definitive: when a user is performing an action, the interface shall generate the expecting result.
     - Generic: the interface shall fit users under the assumption that they have a wild range and scope of related expertise.
-    - Intuitive: For a pipeline of actions, the interface shall be designed so that the overall effort is low. (E.g. allocate the most frequent and most used action to the area with low effort or using an oracle machine to predict user's desired output)
+    - Intuitive: For a pipeline of actions, the interface shall be designed so that the overall effort is low. (E.g. allocate the most frequent and most used action to the area with low effort or using an oracle machine to predict user's desired output, or simple error-checking redo-undo operations)
