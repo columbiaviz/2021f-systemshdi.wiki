@@ -54,5 +54,21 @@ Reading these articles and using data visualization tools and interfaces myself,
 ## Haoran Pu: hp2565
 
  - Question 1
-    - a
+    - For the first paper, the authors identify the situation where HDI designers have a preference for sticking to a small set of techniques, while the existing models can be improved in terms of expressiveness. Based on the situation, they address it by introducing a novel interaction model via defining the core properties of the core instruments and users actions so that the new model is both 1) can be easily extended from the traditional approach and 2) enhance the expressiveness as well as a metrics of quantitative measurements for cross-comparison.
+    - For the second paper, the authors recognize that during data visualization developing cycles, the effectiveness of interactive tools is hard to analyze without proper standardization, which leads to a solution of introducing a set of taxonomy to describe the diversity of data interaction for assisting the designers during development.
 
+ - Question 2: Strong Points
+    - Paper 1: The recognition of `Degree of indirection`, `Degree of integration`, and `Degree of compatibility is quite interesting, as such quantitative measurement of the interaction system can provide a meta-analysis about `what makes an effective/ineffective interaction system given a domain` by examining the distribution of the measurement across different tools, which can be validified if there is an observation of a consistent pattern.
+    - Paper 2: When I compare this paper with the Polaris paper, one strong point that comes to my mind is its examples of demonstration: it has examples across different data types (both relation and un-relational such as matrix or text graph), which gives me a strong sense that this categorization is indeed expressive enough for various types of visualization.
+
+ - Question 3: Weak Points
+   - One of the key selling points is expressiveness while I believe the user study case (text editor) might not be supportive: this is not a complicated domain of tasks and interaction, and so not difficult enough to demonstrate the model's expressiveness. A complicated case (such as 3D creation) might be more helpful for readers to understand how this novel model works on a complex system.
+   - If we categorize this paper by task taxonomy, it mainly focuses on the what (what is the technique) and how (example of the implementation of the interaction). However, as a designer, I also want to see why to use a visualization technique against another, given there are plenty of choices already.
+
+ - Question 4: It is quite interesting that the first paper is so generic (Any human-computer interaction) that the model also fits for data visualization. My intuition/hypothesis is the there might be something consistent for effective data visualizations once we analyze based on the model and corresponding quantitative measurements.
+
+- Question 5: I would say at least HDI shall have the following property (while the last one is a little tricky, as we are missing the measurement)
+    - Definitive: when a user is intended to perform an action, the interface shall generate the expecting result.
+    - Expressive: when a user is intended to perform an action, there exists an approach for the interface to do so.
+    - Generic: the interface shall fit users under the assumption that have a wild range of expertise.
+    - Intuitive: For a pipeline of actions, the interface shall be designed so that the overall effort is low. (E.g. allocate the most frequent and most used action to the area with low effort.)
