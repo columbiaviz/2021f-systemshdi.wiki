@@ -70,5 +70,5 @@ Reading these articles and using data visualization tools and interfaces myself,
 - Question 5: I would say at least HDI shall have the following property (while the last one is a little tricky, as we are missing the measurement)
     - Definitive: when a user is intended to perform an action, the interface shall generate the expecting result.
     - Expressive: when a user is intended to perform an action, there exists an approach for the interface to do so.
-    - Generic: the interface shall fit users under the assumption that have a wild range of expertise.
+    - Generic: the interface shall fit users under the assumption that have a wild range and scope of related expertise.
     - Intuitive: For a pipeline of actions, the interface shall be designed so that the overall effort is low. (E.g. allocate the most frequent and most used action to the area with low effort or using an oracle machine to predict user's desired output)
