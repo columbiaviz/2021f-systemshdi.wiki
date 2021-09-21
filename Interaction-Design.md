@@ -117,6 +117,7 @@ Beaudoin-Lafon’s paper presents a unique view into the state of data visualiza
 You've now read today's and the task taxonomy papers.  You have also USED many 
 visualizations with different interactions, including Tableau.    
 What characterizes interaction in Human Data Interfaces?
+
 I believe interaction with human-data interfaces is characterized as a sort of dialogue between the human trying to accomplish a goal in the data interface. The dialogue can be short (imagine pulling up Excel to check a value), akin to asking another individual the time of day, or it could be more involved, such as a deep dive into the dataset with summary measures and statistics. In that each data system offers an interface with the user (a ‘language’) and the user attempts to communicate with and accomplish a goal in a data interaction system, human-data interactions are nothing less than conversations using a mediating language to exchange information and accomplish goals. 
 
 
