@@ -51,3 +51,8 @@ Heer and Schneiderman give a high-level overview of the aspects that contribute 
 
 Reading these articles and using data visualization tools and interfaces myself, I believe interaction in human data interfaces should be defined by the ability to intuitively encode, filter, and present data. 
 
+## Haoran Pu: hp2565
+
+ - Question 1
+    - a
+
