@@ -58,7 +58,7 @@ Reading these articles and using data visualization tools and interfaces myself,
     - For the second paper, the authors recognize that during data visualization developing cycles, the effectiveness of interactive tools is hard to analyze without proper standardization, which leads to a solution of introducing a set of taxonomy to describe the diversity of data interaction for assisting the designers during development.
 
  - Question 2: Strong Points
-    - Paper 1: The recognition of `Degree of indirection`, `Degree of integration`, and `Degree of compatibility is quite interesting, as such quantitative measurement of the interaction system can provide a meta-analysis about `what makes an effective/ineffective interaction system given a domain` by examining the distribution of the measurement across different tools, which can be validified if there is an observation of a consistent pattern.
+    - Paper 1: The recognition of `Degree of indirection`, `Degree of integration`, and `Degree of compatibility` are quite interesting, as such quantitative measurement of the interaction system can provide a meta-analysis about `what makes an effective/ineffective interaction system given a domain` by examining the distribution of the measurement across different tools, which can be validified if there is an observation of a consistent pattern.
     - Paper 2: When I compare this paper with the Polaris paper, one strong point that comes to my mind is its examples of demonstration: it has examples across different data types (both relation and un-relational such as matrix or text graph), which gives me a strong sense that this categorization is indeed expressive enough for various types of visualization.
 
  - Question 3: Weak Points
