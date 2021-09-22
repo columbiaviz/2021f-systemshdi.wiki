@@ -376,3 +376,24 @@ To improve this weakness, the paper should provide more convincing evidence or r
 2. Data representation (How data is displayed) - A set of user actions classified by changing expression of data, such as labels, colors, size, location, etc. 
 
 3. Data relationships (How data is correlated / interacted with other data) - A set of user actions classified by changing data entity relationships, comparison, axes, etc. 
+
+## awy2108: Alex Yao
+
+This paper introduces a new interaction model called Instrumental Interaction which better follows the principles of Schneiderman’s Direct Manipulation. The hypothesis is that this model is 1) more encompassing of new interfaces, and 2) provides better ways of comparing interfaces.
+
+Strengths
+1. Good example in the “application of model” section to Search and Replace, considered a post-WIMP interface, to demonstrate a use case of the model.
+2. Interesting discussion on the weaknesses of WIMP, especially in regards to Direct Manipulation, which motivates the rest of the paper.
+
+Weaknesses
+1. Overuse of definitions - every other word is italicized, symbolizing an important definition, to where it becomes difficult to keep track of all of them.
+2. I feel that the design attempts to be far too general, resulting in many very specific sub-definitions to properly characterize instruments.
+
+This paper reads like a philosophical text. I am reminded of my days in CC trying to parse out meaning from pages of definitions built on definitions. Reification? Meta-instruments? Meta-physics of morals?
+
+The motivation for this paper seems to be the following: WIMP interfaces are no longer the only relevant interfaces as more interaction methods are developed (post-WIMP). Michel develops a model which better adheres to the principles of Schneiderman’s Direct Manipulation. In particular, Michel’s model emphasizes high coverage of different types of graphical interfaces and provides criteria for designers to compare/contrast interface choices. The two core components of “Instrumental Interaction” are domain objects (e.g. text in an editor) and interaction instruments (e.g. scroll bar on side). Each instrument has different axes from which they can be evaluated. For example, we can evaluate Menus against Keyboard shortcuts in terms of their degree of Indirection, Integration, and Compatibility. This gives designers a good basis to compare their choices and decide upon the best interface.
+
+What characterizes interaction in human data interfaces?
+I will try to address some characteristics of 
+Learning curve - 
+
