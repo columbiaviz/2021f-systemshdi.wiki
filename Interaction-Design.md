@@ -292,3 +292,25 @@ strengths, weaknesses, and areas of improvement. (1-2 paragraphs)
 You've now read today's and the task taxonomy papers.  You have also USED many 
 visualizations with different interactions, including Tableau.    
 What characterizes interaction in Human Data Interfaces? (1-3 sentences)
+
+## tc2963: Tiffeny Chen
+
+Paper proposes that there is a strong need for innovation with interaction techniques among commercial systems due to stagnation associated with familiarity in existing systems. It proposes that Instrumental Interaction will be a significant contribution as it is an improvement from WIMP interfaces in how it achieves its goals highlighting how it encompasses a wider range of graphical interaction techniques. 
+
+State two strong points.  
+
+1. Writing Style – Ensuring that the reader gets an understanding of the higher level context that these interaction models, interfaces [seen in the form of definitions through the paper i.e. WIMP interaction model, interaction instruments] and going further to give analogies and examples before giving a more generalized usage point that applies to the use case of this paper. This is evident in Domain objects: first, giving an analogy of domain objects with text documents before a more generalized definition of domain objects as ‘set of potential objects of interest’ and supplementing this with an example of a 3D modeler. In case, the message is still not clear, they ensure that the ultimate desired takeaway with relation to the paper itself (this occurs primarily in background/related works before the model itself). 
+2. Argument was strengthened with its structure of the paper. From past papers, especially with Polaris, there was a greater emphasis on describing the functionality of the new system. As this is more of describing a new interaction model, Instrumental Interaction, there was more space and rationale dedicated in paper to giving context about issues with WIMP interfaces, transitioning into shortcoming they described in introduction related to lack of innovation being incorporated into commercial systems. 
+
+State 2 weak points.  (1 sentence each)
+
+1. Related work doesn’t fulfill the expectation that is described in the summary that there will be a review of related work. The most thorough breakdown of previous literature is in the From WIMP to POST-WIMP Interfaces article with using Shneiderman’s (1983) principles but otherwise the section before doesn’t critically evaluate the different models it brings up but gives brief description 
+2. In its criticism of WIMP models based on Shneiderman’s principles, it doesn’t describe why direct manipulation is the gold standard being used to evaluate WIMP. Additionally, it makes claims regarding the issues that users have without necessarily quantifying with user studies. [Perhaps these principles of direct manipulation are the standard of how these interfaces are typically assessed]. 
+
+Detailed review:
+This paper grounded its argument in how it compares to existing WIMP interfaces, showcasing the issues with various instruments such as menus and toolbars. The argument up to this point has been well structured in the value add that Instrumental Interaction brings while providing a framework in evaluating against rationale of direct manipulation. However, it’s interesting that this paper serves as such a direct authority in the claims that its making especially for the analysis section as these interactions in terms of quality is evaluating in a more descriptive sense, but in terms of efficacy, this like past articles we’ve seen isn’t necessarily validated against a user base in how for example ‘low degree of interaction’ is affecting usage of scrollbars.
+
+You've now read today's and the task taxonomy papers.  You have also USED many 
+visualizations with different interactions, including Tableau.    
+Figure 1 showcases the primary components associated with human data interfaces consists of; user, instrument, and domain object. 
+There is always an intermediary instrument that enables user to conduct necessary action (using Typology the manipulation such as selecting) . The interface/instrument itself will then execute command (such as in Tableau how GUI functionality is obfuscated with SQL done now known to user). This then produces response reflected in instrument which serves as reaction/feedback to user themselves.
