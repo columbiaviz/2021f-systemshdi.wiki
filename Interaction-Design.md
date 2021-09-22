@@ -163,3 +163,24 @@ To tie subsections together, here's several approaches:
 
 In the meantime, since interactions chain visualizations together(change the filter on existing visualization can let to a new visualization) and visualization is a product of task(regardless of high or low level), interactions chains tasks together for a higher level task/purpose/why. Therefore, all interaction should not diverge from the high-level goal. For example, if the high level goal is to identify a patten, then the available interactions should not include "Share views and annotations to enable collaboration". 
 
+
+## sc4294: Shelly Cheng
+
+State the hypothesis, and technical contributions. (1-3 sentences)
+
+State two strong points.  (1 sentence each) 
+
+1. a specific technique, experimental design, writing style, etc
+2. a specific technique, experimental design, writing style, etc
+
+State 2 weak points.  (1 sentence each)
+
+1. a specific aspect of the argument, technique, experiment, etc
+1. a specific aspect of the argument, technique, experiment, etc
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+You've now read today's and the task taxonomy papers.  You have also USED many 
+visualizations with different interactions, including Tableau.    
+What characterizes interaction in Human Data Interfaces? (1-3 sentences)
