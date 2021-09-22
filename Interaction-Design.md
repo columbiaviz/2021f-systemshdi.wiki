@@ -288,7 +288,9 @@ The paper introduced a new interaction model called Instrumental Interaction, wh
 
 **Detailed review**
    
-**HDI Characterizes interaction**
+**HDI Characterizes**
+
+The main characteristic of an HDI is that humans attempt to explore or synthesize information provided via data. The interface normally allows users to process data and draw some meaningful observations.
 
 
 ## tc2963: Tiffeny Chen
