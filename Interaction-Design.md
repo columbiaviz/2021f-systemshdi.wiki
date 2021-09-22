@@ -286,12 +286,10 @@ The paper introduced a new interaction model called Instrumental Interaction, wh
 1. Lacks analysis on how this model can be helpful for user interface developers
 2. Lack analysis on the limit of this model
 
-Detailed review: go into more detail about the ideas, techniques,
-strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+**Detailed review**
+   
+**HDI Characterizes interaction**
 
-You've now read today's and the task taxonomy papers.  You have also USED many 
-visualizations with different interactions, including Tableau.    
-What characterizes interaction in Human Data Interfaces? (1-3 sentences)
 
 ## tc2963: Tiffeny Chen
 
