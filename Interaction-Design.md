@@ -401,3 +401,111 @@ What characterizes interaction in human data interfaces?
  - Intuitiveness/skill/familiarity - This is not brought up as much in the papers, but it’s interesting to think about the tradeoff between expressivity and ease of use. Tableau is particularly powerful because it supports higher degrees of skill. While parts are hidden in menus (perhaps not the best in terms of Direct Manipulation), an experienced user can generate very powerful figures very quickly. An analogy might be a violin, which is very unintuitive and difficult to use, but produces incredible music.
 
 
+## ahd2125, Alan Du
+
+The "Instrumental Interaction" introduces a new interaction model which
+argues that user interactions with "domain objects" of interest are
+always mediated by some kind of "instrument" (rather than thinking of
+the the user "directly" manipulating these objects). The authors then
+define a set of criteria to classify/categorize these instruments and
+then use these to analyze other interaction techniques.
+
+
+Strengths:
+- The overall explanation of the instrumental anaysis section was very
+  well argued. They walked through a number of different key concepts
+  (action vs reaction, command vs response) in a really clear way with
+  lots of concrete examples thrown in (e.g. scrollbars vs rectangle
+  creation as spatial vs temporal activation).
+- I particularly liked the conceptual idea of meta-instruments -- the
+  authors rightly point out many common UI parts that are not directy
+  related to core domain objects (e.g. menus and toolbars), and
+  conceptualizing these as instruemnts that act on other instruments is
+  a nice conceptual model for evaluating their efficacy.
+
+Weaknesses:
+- Although the authors presented a compelling critique of WIMP
+  interfaces based on the principles of direct manipulation, it's not
+  clear how Instrumental Interactions address these critiques. For
+  instance, one of the critiques is that a complicated set of
+  menus/dialogues is effectively recreating a slower and clunkier CLI
+  interface, but it's not explicitly shown how Instrumental Interactions
+  solves this. I assume this is supposed to be solved by "reifying"
+  commands into new instruments, but this (1) wasn't made very explicit
+  in the text and (2) isn't clear how this wouldn't juts replicate the
+  problem (for genuinely complicated interactions with many orthogonal
+  components, wouldn't having to interact many different instruments
+  also just reinvent a clunky CLI?)
+- I found the practical applicatoin of this framework (desigining the
+  search interface) to be a little lacking. It wasn't super clear to me
+  *how* using the Instrumental Interface led to this new
+  search-and-replace design. Was it "just" that by explicitly
+  identifying some of the instruments, they thought about modifing the
+  scrollbar to have more feedback? I think more explicitly going over
+  the design process (and not just analyzing the result based off of
+  these framework) would be more illuminating.
+
+#### Detailed Review
+
+They begin with a quick overview of common WIMP interfaces and argues
+that they often do not satisfy the "principles of direct
+manipulation". This section was well-argued -- I particularly found the
+argument that complex GUI tasks are "conceptually no different" from a
+CLI (albeit slower and clunkier) to be quite compelling.
+
+The key idea behind their model is to think of each user interaction as
+being mediated by an instrument. This instrument decomposes the each
+interaction into (1) the interaction between the user and the instrument
+(and the reaction/feedback) along with the (2) the command that the
+instrument then sends to the object (and the response sent back).
+
+They then listed several axes to analyze instruments with:
+- Amount of spatial indirection
+- Amount of temporal indirection, arguing that lower temporal
+  indirections are usually better. (I would've liked either an example
+  where higher temporal indirection is better, or a more whole-hearted
+  argument about lower temporal indirection being *always* better).
+- The Degree of Integration. Unlike the rest of the paper, this wasn't
+  really well explained (all of their examples only involved a 2D mouse,
+  but didn't talk about how to think about discrete controls like the
+  mouse buttons or a keyboard -- this is especially jarring since hte
+  keyboard is arguably the highest DOF controller available to most
+  people).
+- The degree of compatibiltiy, which seems to be a subjective sense of
+  how "physically intuitive" people think the instrument's control
+  scheme is. I also found this to be poorly explained (e.g. they argue
+  that scrolling with a scollbar has a "low degree of compatibility" for
+  easons that are not clear to me -- their example about text sizes is
+  much better).
+
+I think these were decent criteria, but they seem to be missing several
+other crucial properties of instruments: (1) how precisely can you
+control it (typing in a precise numbe rmight be better than a slider
+because it has much higher precision while giving up the degree of
+compatibility) and (2) the overall bandwidth of the instrument
+(potentially even measured in bits per second?).
+
+The article then applies these criteria to sort through some standard
+WIMP instruments (which was a generally good way of demonstrating the
+concepts in action, although I question their characteriztaion of
+keyboard shortcuts as "meta-instruments" -- things like CTRL-C for copy
+don't really seem to match the definition of "meta-instrument"), along
+with some "post-WIMP" interactions (which I glossed over, since I didn't
+have the time to look at the cited literature to fully understand).
+
+The paper finishes with an example of a search-and-replace interaction
+tha I found unsatisfying (for easons mentioned above).
+
+#### What Characterizes Human Data Interaction?
+
+I'm not sure! Arguably I think almost all human interactions with the
+computer are about interacting with data, so it's hard for me to come up
+with unique properties about HDI that aren't true about general
+computing. If pressed, I might posit:
+
+- Scale -- HDI typically involves interacting with *lots* of data that
+  needs to be summarized efficiently.
+- Real-time processing -- HDI typically involves a human-in-the-loop,
+  and so needs to (1) provide the appropriate controls, (2) provide the
+  appropriate feedback, and (3) react quickly enough to not impede the
+  user.
