@@ -1,6 +1,6 @@
 ### Instructions
 
-This review will be for the required **Instrumental Interaction** paper.
+This review will focus on the writing and evaluation technique.
 
 Use the following template and add your review at the bottom of the page.
 
