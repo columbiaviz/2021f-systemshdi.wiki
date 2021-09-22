@@ -278,10 +278,10 @@ The paper introduced a new interaction model called Instrumental Interaction, wh
 
 **Two strong points**
 
-1. a specific technique, experimental design, writing style, etc
-2. a specific technique, experimental design, writing style, etc
+1. The model has been used to analyze WIMP interfaces as well as more recent interaction techniques and to design a new interface for searching and replacing text.
+2. The model has been used both as a design guide and an evaluation tool to integrate existing interaction techniques and create new ones.
 
-State 2 weak points.  (1 sentence each)
+**Two weak points**
 
 1. a specific aspect of the argument, technique, experiment, etc
 1. a specific aspect of the argument, technique, experiment, etc
