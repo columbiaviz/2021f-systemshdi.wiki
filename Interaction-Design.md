@@ -377,6 +377,8 @@ To improve this weakness, the paper should provide more convincing evidence or r
 
 3. Data relationships (How data is correlated / interacted with other data) - A set of user actions classified by changing data entity relationships, comparison, axes, etc. 
 
+In each of the three criteria above, there is a level of agency (control and automation) between user and system that further characterize interaction. 
+
 ## awy2108: Alex Yao
 
 This paper introduces a new interaction model called Instrumental Interaction which better follows the principles of Schneiderman’s Direct Manipulation. The hypothesis is that this model is 1) more encompassing of new interfaces, and 2) provides better ways of comparing interfaces.
