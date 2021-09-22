@@ -371,8 +371,8 @@ To improve this weakness, the paper should provide more convincing evidence or r
    
 **What characterizes interaction in Human Data Interfaces?**
 
-Data of interests (What data is displayed) - A set of user actions classified by change of the data, such as select, filter, transform, etc.
+1. Data of interests (What data is displayed) - A set of user actions classified by change of the data, such as select, filter, transform, etc.
 
-Data representation (How data is displayed) - A set of user actions classified by changing expression of data, such as labels, colors, size, location, etc. 
+2. Data representation (How data is displayed) - A set of user actions classified by changing expression of data, such as labels, colors, size, location, etc. 
 
-Data relationships (How data is correlated / interacted with other data) - A set of user actions classified by changing data entity relationships, comparison, axes, etc. 
+3. Data relationships (How data is correlated / interacted with other data) - A set of user actions classified by changing data entity relationships, comparison, axes, etc. 
