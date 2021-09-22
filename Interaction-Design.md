@@ -283,8 +283,8 @@ The paper introduced a new interaction model called Instrumental Interaction, wh
 
 **Two weak points**
 
-1. a specific aspect of the argument, technique, experiment, etc
-1. a specific aspect of the argument, technique, experiment, etc
+1. Lacks analysis on how this model can be helpful for user interface developers
+2. Lack analysis on the limit of this model
 
 Detailed review: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
