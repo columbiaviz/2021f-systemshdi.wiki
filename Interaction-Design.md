@@ -135,3 +135,31 @@ The taxonomy paper was very well written and had many good examples. The paper w
 
 I feel that good interactions with HDIs are characterized by manipulating the visualizations through gestures that are representative of common human hand gestures. Similar to how we find smartphone touch gestures to be fast and efficient, visualizations platforms that contain the same types of easy-to-understand hand gestures are overall better than other platforms.
 
+## sl4922: Su Li
+
+1. Beaudouin-Lafon proves that the existing principles cannot be used to evaluate new applications and to fill in the gap, he presents Instrumental Interaction, an interaction Model which can fit in both existing and new applications, provide metrics for comparing alternative designs and facilitate creation of new interaction techniques. Beaudouin-Lafon defined interaction instrument as the intermediate between user and object of interest and then proposed several attributes of interaction instrument. These attributes are used to evaluate the effectiveness of interaction instrument.
+
+2. two strong points:
+* Beaudouin-Lafon deliberately uses Shneiderman's principles of direct manipulation to evaluate WIMP interfaces the Post-WIMP interaction techniques. By doing so, he proves that the existing principles (in this case, principles of direct manipulation) is no longer effective to newer applications since 1. objects of interest are not always present because they might be objects of different classes. (eg. Word's style) 2. Command line and WIMP interfaces are complex instead of physical actions. 3.  Interactions are not incremental. (user need to click on dialog box before seeing the result) 4. shortcuts cannot be learned fast. 
+
+* Beaudouin-Lafon further explains the attributes of Instrumental Interaction model by analyzing WIMP interface and Post-WIMP interaction techniques. These analysis helps the reader comprehend the attributes.
+
+3. two weak points
+
+* In related work section, style guides, surface interaction and direct combination are listed without explaining how and why are they related to Instrumental Interaction. It would be better if the similarities/differences among them are discussed briefly after their introduction.
+
+* The table 2 is not straight forward in displaying the comparison of interaction techniques. The degrees of indirection, integration and compatibility can be expressed in numeric number and would be more direct.
+
+4. The subsections under Instrumental Interaction section are not working together to support Instrumental Interaction. In Domain objects subsection, the whole subsection is talking about how different things like material and styles can be domain objects in their respective interfaces, without any sentence relating the conclusion to Instrumental Interaction. Meanwhile, reification and Meta-instruments subsection mentions that instrumental interaction introduces a second type of reification.
+To tie subsections together, here's several approaches:
+ * brief summary of them before the beginning of subsections, so that the readers understand the purpose of these subsections.
+ * more informative subtitles, along with the first sentences explaining how it linked to Instrumental Interaction.
+
+5. To analyze it by the layers we discussed in class along with Beaudouin-Lafon's properties of instruments:
+ * Interactions on the data layer are direct. In expressive examples like Vega-like, you can switch data source directly by changing the url. In examples like Tableau, you can add/remove field by drag and drop.
+
+ * Interactions on the layout layer are of high degree of freedom. Through different interactions(code, dialog-box, select from dropdown, select in a span),every attribute of the layout can be modified.
+
+
+In the meantime, since interactions chain visualizations together(change the filter on existing visualization can let to a new visualization) and visualization is a product of task(regardless of high or low level), interactions chains tasks together for a higher level task/purpose/why. Therefore, all interaction should not diverge from the high-level goal. For example, if the high level goal is to identify a patten, then the available interactions should not include "Share views and annotations to enable collaboration". 
+
