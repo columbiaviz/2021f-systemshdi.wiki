@@ -342,6 +342,7 @@ The transition from WIMP to post-WIMP interfaces required a need to define a new
 ## yt2448: YY Teng
 
 **State the hypothesis, and technical contributions**
+
 Hypothesis: To make designing and implementing new interaction techniques more accessible to designers and developers, there needs to be a model-based framework that bridges interaction design and application with a set of principles. 
 
 Technical Contributions: A new model (Instrumental Interaction Mode) that aims to set principles for analyzing interaction techniques, generate design space for new techniques and integrate for applications. (Note: this is what the author aims to do, yet I would argue unsuccessfully in later paragraphs) 
