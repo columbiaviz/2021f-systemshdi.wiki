@@ -208,7 +208,7 @@ Interaction in Human Data Interfaces is characterized by the ability of the user
 ## jat2164: Jeff Tao
 **Hypothesis & Technical Contributions**
 
-Beaudouin-Lafon seeks to address the slow adoption of post-WIMP interfaces by presenting a new (in 2000) interaction model that generalizes the principles of direct manipulation such that they can be applied to both existing and upcoming interaction techniques. The Instrumental Interaction model consists of domain objects (objects of interest that represent data) and interaction instruments (a mediator of actions between the user and domain objects, separated into physical and logical layers). Instruments are said to have three properties that evaluate 
+Beaudouin-Lafon seeks to address the slow adoption of post-WIMP interfaces by presenting a new (in 2000) interaction model that generalizes the principles of direct manipulation such that they can be applied to both existing and upcoming interaction techniques. The Instrumental Interaction model consists of domain objects (objects of interest that represent data) and interaction instruments (a mediator of actions between the user and domain objects, separated into physical and logical layers).  Instruments are said to have three properties that can be evaluated: degree of indirection ("distance" in both space and time between the instrument and domain object), degree of integration (DOFs between the physical input method and the instrument), and degree of compatibility (skeuomorphism).
 
 **Two Strong Points**
 
