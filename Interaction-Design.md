@@ -351,7 +351,7 @@ Technical Contributions: A new model (Instrumental Interaction Mode) that aims t
 1. The Instrumental Interaction Model offers a step forward to bridge the gap between interaction design and tools. Shneiderman’s 1983 principles derive from users’ needs, centers on users’ actions and interactions; while the new model proposed in this paper is more system centered, addressing the components of interaction with physical or logical instruments. It makes sense to have this new model that brings interaction design closer to system integration, responding to the hypothesis effectively.
 2. The paper is clearly communicating to an audience who is familiar with the classic interaction models, most notably the Shneiderman’s 1983 model. It is rather bold to criticize direction manipulation as actually “indirect”, by creatively introducing the notion of using tools / instruments. The real-world tool usage analog is quite creative and persuasive. 
 
-** Two weak points.**
+**Two weak points.**
 
 1. If the Instrumental Interaction Model is to “define a design space...for unexplored...new interaction techniques”, I question if there are limitations to its coverage. I suspect there are interaction design spaces that lie outside of instrumental interaction, such as interaction techniques (e.g. gestures) that are not instrument-based, or such as the design of physical instruments beyond logical parts only. 
 2. The “descriptive, comparative and generative” criteria of a successful model, introduced on page 3, is not well supported in the body of the paper when detailing the model or analyzing using the model. It was only brought up again in conclusion, making this criteria sound quite empty. 
@@ -369,6 +369,9 @@ To improve this weakness, the paper should provide more convincing evidence or r
 
    
 **What characterizes interaction in Human Data Interfaces?**
+
 Data of interests (What data is displayed) - A set of user actions classified by change of the data, such as select, filter, transform, etc.
+
 Data representation (How data is displayed) - A set of user actions classified by changing expression of data, such as labels, colors, size, location, etc. 
+
 Data relationships (How data is correlated / interacted with other data) - A set of user actions classified by changing data entity relationships, comparison, axes, etc. 
