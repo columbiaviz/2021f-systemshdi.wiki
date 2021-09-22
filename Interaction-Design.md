@@ -273,3 +273,21 @@ For both stages, I believe that are some characteristics that a good mode of int
 - Flexibility: whether the interface accommodates people with varying degree of technical background
 - Performance: whether search, queries are executed effectively when instructed by the users and whether visualizations are rendered timely for the audience 
 
+## zl2891: Charlotte Li
+Q1. 
+This paper proposes an interaction model, which is called Instrumental Interaction, that can be applied in understanding, evaluating, and operationalizing interaction interfaces from the past as well as the recent. It also provides a basis for conceptualizing new interaction interfaces as new hardware technologies emerge.  
+
+Q2.
+1. I think the part where reification and meta-instruments is defined for the Instrument Interaction model is successful. In defining Reification, this model not only connects the current typology of interactions with command based systems from the past, but I can also imagine this being a convenient tool for interface developers to conceptualize the implementation of particular tools. At the same time, defining meta-instruments makes the concept of instruments more fluid. 
+2. I think the explanation for properties of instruments is very clear with the particular examples given about components of user interfaces that are familiar to the readers of the paper. It is especially effective in explaining degree of indirection with the text-point plot in Figure 2, which plots the relative offsets for different types of instruments. 
+
+Q3.
+1. In order to be able to generalize to old techniques of user interface (such as WIMP) and newer hardware developments and technology of user interface (such as AR), the model refrains from giving specific categorizations of both the domain object and interaction instruments. I think having more granularity of the entities in the model would provide more insights on development of UI systems.
+2. While the paper gives examples of applying the evaluative part of the model to both WIMP techniques and Post-WIMP techniques, and distinguishes in terms of basic properties of these techniques, it seems that newer systems supported by more diverse hardware is evaluating to similar results, and it benefit from differentiation in them.
+
+Q4. I think this paper does a really good job in devising an interaction model that extends from interaction ideologies from the past and encapsulates newer technologies such as several different interactive visualization systems. From the example shown in the paper about developing a text search instrument, we can see that this system does really well in codifying a more traditional type of user interface on computers. As hardwares for HCI develop, however, a more granular view of the instruments in the system might aid with evaluating newer systems for HCI as well as implementation of new UI systems. 
+
+Q5. I think Figure 1 in the Interaction instrument paper actually characterizes interaction in HDI very well. In words, these characteristics can be
+* Input: input in this case can be thought of as the user, specifically pertaining to the WHY part of the task typology, which encapsulates the motivation and definition for a task.
+* Medium: medium can be the immediately available actions available to the user in the interaction, such as the HOW part of the task typology paper, where specific actions needs to be done through specific instruments 
+* Response: this would encapsulate the output from the computer and the performance of producing such an output that might allow iterations of inputs and outputs. 
