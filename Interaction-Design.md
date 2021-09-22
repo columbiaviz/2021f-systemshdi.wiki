@@ -244,3 +244,32 @@ Synthesizing aspects of both Heer & Shneiderman and Brehmer & Munzner, as well a
     - Annotate
     - Record
     - Share
+
+
+## hz2653: Hazel Zhu
+Q1: hypothesis and technical contributions 
+
+Paper 1: The transition from WIMP to “post-WIMP” graphical interfaces require new interaction models and new development tools. This paper seek to introduce a new interaction model, Instrumental Interaction, to extend the principles of direct manipulation and include new graphical interaction techniques into the model. 
+
+Paper 2:  Effective data visualization requires visual analytic tools with powerful, flexible functionalities and user-friendly interfaces. This paper presents a taxonomy, which breaks down visualization tasks into different categories, to help users and developers evaluate and create visual analytic tools. 
+
+
+Q2: strong points
+1. Beaudouin-Lafon’s paper proposes metrics in evaluating the effectiveness of interface, namely the degree of indirection (spatial & temporal offset), the degree of integration and the degree of compatibility. These metrics attempt to quantify the subjective and qualitative user experiences in interacting with various tools, which provides a possibility for generalization of users’ preferences when there are sufficient empirical data to support its validity. 
+2. Heer and Shneiderman’s paper substantiates its analysis with lots of examples from different applications, scenarios and types of graphs, which not only makes their analysis concrete and clear but also adds credibility to the completeness of their analysis. 
+
+Q3: weak points
+1. Although Beaudouin-Lafon mentions in the Properties of Instruments section that “a large spatial offset is not necessarily undesirable”, he incorporates the spatial offset into degree of indirection, and suggests that a lower degree of indirection is more desirable when analyzing WIMP and post-WIMP techniques. Although he separates the analysis into spatial and temporal offset, he does not address the spatial offset with sufficient care in his examples to validate why smaller spatial offset is preferred in those cases.
+2. Heer and Shneiderman’s paper highlights its contribution in the conclusion section by addressing three groups of people: the newcomers, the developers and the researchers. However, I feel that it can be more specific in terms of how this paper can act as a guideline for them. For example, when it says that “the taxonomy can function as a checklist of items to consider”, it could have been clearer whether the developers should cover the taxonomy as completely as possible or target different audience with different functionalities. 
+
+
+Q4: After reading the two papers, I feel that I’m slightly confused by the way of evaluating interface in general. It seems that both papers bases their model and taxonomy largely on analyzing existing tools and techniques. For Beaudouin-Lafon’s paper, it uses the fact that “over the past few years, interaction techniques such as inspectors, property boxes, … have become more common in commercial applications” to justify the validity of the interaction model; in Heer and Shneiderman’s paper, they have a thorough list of demonstrations of existing products to show people’s needs and preferences. However, what things are doesn’t necessarily entail what they ought to be. People’s observed needs and preferences may differ drastically when new, ground-breaking interaction techniques come out. Therefore, I’m wondering how much innovation can improvements can be made through empirical analysis that stems from existing products, and how paradigm shift happens in the field of design.
+
+Q5: What characterizes interaction in Human Data Interfaces? 
+There are three parties involved in Human Data Interfaces: the user, the data and the audience. HDI can also be divided into two stages: the user interacts with data to produce new data or data visualizations, and this output interacts with the audience. 
+For both stages, I believe that are some characteristics that a good mode of interaction has to have:
+- Usability: whether the interface is easy to understand and convenient to use
+- Expressiveness: whether the interface provides sufficient functionalities for users to manipulate data and fulfill their purpose
+- Flexibility: whether the interface accommodates people with varying degree of technical background
+- Performance: whether search, queries are executed effectively when instructed by the users and whether visualizations are rendered timely for the audience 
+
