@@ -163,28 +163,6 @@ To tie subsections together, here's several approaches:
 
 In the meantime, since interactions chain visualizations together(change the filter on existing visualization can let to a new visualization) and visualization is a product of task(regardless of high or low level), interactions chains tasks together for a higher level task/purpose/why. Therefore, all interaction should not diverge from the high-level goal. For example, if the high level goal is to identify a patten, then the available interactions should not include "Share views and annotations to enable collaboration". 
 
-
-## sc4294: Shelly Cheng
-
-State the hypothesis, and technical contributions. (1-3 sentences)
-
-State two strong points.  (1 sentence each) 
-
-1. a specific technique, experimental design, writing style, etc
-2. a specific technique, experimental design, writing style, etc
-
-State 2 weak points.  (1 sentence each)
-
-1. a specific aspect of the argument, technique, experiment, etc
-1. a specific aspect of the argument, technique, experiment, etc
-
-Detailed review: go into more detail about the ideas, techniques,
-strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
-
-You've now read today's and the task taxonomy papers.  You have also USED many 
-visualizations with different interactions, including Tableau.    
-What characterizes interaction in Human Data Interfaces? (1-3 sentences)
-
 ## cab2299: Ciaran Beckford
 
 Beaudouin-Lafon in Instrumental Interaction: An Interaction Model for
@@ -291,3 +269,26 @@ Q5. I think Figure 1 in the Interaction instrument paper actually characterizes 
 * Input: input in this case can be thought of as the user, specifically pertaining to the WHY part of the task typology, which encapsulates the motivation and definition for a task.
 * Medium: medium can be the immediately available actions available to the user in the interaction, such as the HOW part of the task typology paper, where specific actions needs to be done through specific instruments 
 * Response: this would encapsulate the output from the computer and the performance of producing such an output that might allow iterations of inputs and outputs. 
+
+## sc4294: Shelly Cheng
+
+**State the hypothesis, and technical contributions**
+
+The paper introduced a new interaction model called Instrumental Interaction, which covers existing interaction styles, including traditional WIMP interfaces, as well as new interaction styles such as two-handed input and augmented reality.
+
+**Two strong points**
+
+1. a specific technique, experimental design, writing style, etc
+2. a specific technique, experimental design, writing style, etc
+
+State 2 weak points.  (1 sentence each)
+
+1. a specific aspect of the argument, technique, experiment, etc
+1. a specific aspect of the argument, technique, experiment, etc
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+You've now read today's and the task taxonomy papers.  You have also USED many 
+visualizations with different interactions, including Tableau.    
+What characterizes interaction in Human Data Interfaces? (1-3 sentences)
