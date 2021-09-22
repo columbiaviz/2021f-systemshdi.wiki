@@ -184,3 +184,23 @@ strengths, weaknesses, and areas of improvement. (1-2 paragraphs)
 You've now read today's and the task taxonomy papers.  You have also USED many 
 visualizations with different interactions, including Tableau.    
 What characterizes interaction in Human Data Interfaces? (1-3 sentences)
+
+## cab2299: Ciaran Beckford
+
+Beaudouin-Lafon in Instrumental Interaction: An Interaction Model for
+Designing Post-WIMP User Interfaces hypothesizes that the extant models of human-computer interaction like WIMP can be improved. The author creates the “Instrumental Interaction” model that seeks to be “descriptive” by including existing and future applications, “comparative”, by creating evaluation metrics against other HCI models, and “generative”, allowing space for new HCI techniques to arise. The author applies the model in the creation of a text search and replacement instrument. 
+
+
+State two strong points.  (1 sentence each) 
+
+1. The author used analogous language to describe the model’s concept of “direct manipulation” by comparing it to humans interacting with the physical world through the use of tools. 
+2. The author explained the concepts “temporal” and “spatial offsets” very well through clear examples such as describing the time it takes to click an “OK” dialog box.
+
+State 2 weak points.  (1 sentence each)
+1.  There was a distinct lack of figures showing visual interfaces that were referenced in the text. 
+2. The tables of plusses and minuses are relatively arbitrary. 
+
+
+Beaudouin-Lafon’s model seeks to improve the quality of life that users have in their interactions with computer visual interfaces. This paper is very easy to understand as the author gives very specific and detailed examples that allow the reader to follow along with the explanation of the model. The Instrumental Model defines three criteria for evaluating and comparing extant interaction instruments and the objects they act on: “Indirection”, “Integration”, and “Compatibility”. All three of these criteria are well defined and include easy to understand examples of each criterion, such as the definition of “compatibility” which evaluates the tool on its similarity to a physical tool or action. The author however uses a table of plusses and minuses to score instruments like scrollbars and compare them against the other instruments. The number of plusses and minuses feels relatively subjective and perhaps a degree score (low, medium, high) would be more appropriate. Nevertheless, this figure Table 1 and Table 2, both convey evaluative information in a relatively clear manner. The author devoted a section to analyzing “Post-WIMP Interaction Techniques” giving more credence to the model. The examples of “Graspable interfaces” and “Augmented Reality” highlight the future of computer interfaces under the Instrumental Model. 
+
+Interaction in Human Data Interfaces is characterized by the ability of the user to easily arrange/derive data, manipulate a view of data, and finally share the data. 
