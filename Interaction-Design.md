@@ -396,6 +396,8 @@ This paper reads like a philosophical text. I am reminded of my days in CC tryin
 The motivation for this paper seems to be the following: WIMP interfaces are no longer the only relevant interfaces as more interaction methods are developed (post-WIMP). Michel develops a model which better adheres to the principles of Schneiderman’s Direct Manipulation. In particular, Michel’s model emphasizes high coverage of different types of graphical interfaces and provides criteria for designers to compare/contrast interface choices. The two core components of “Instrumental Interaction” are domain objects (e.g. text in an editor) and interaction instruments (e.g. scroll bar on side). Each instrument has different axes from which they can be evaluated. For example, we can evaluate Menus against Keyboard shortcuts in terms of their degree of Indirection, Integration, and Compatibility. This gives designers a good basis to compare their choices and decide upon the best interface.
 
 What characterizes interaction in human data interfaces?
-I will try to address some characteristics of 
-Learning curve - 
+Expressivity - Designers are often concerned with the best way to provide a certain mechanism in their interfaces which accomplishes a desired mechanical goal.
+Ease of use
+Intuitiveness/skill/familiarity - This is not brought up as much in the papers, but it’s interesting to think about the tradeoff between expressivity and ease of use. Tableau is particularly powerful because it supports higher degrees of skill. While parts are hidden in menus (perhaps not the best in terms of Direct Manipulation), an experienced user can generate very powerful figures very quickly. An analogy might be a violin, which is very unintuitive and difficult to use, but produces incredible music.
+
 
