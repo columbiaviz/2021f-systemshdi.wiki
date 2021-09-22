@@ -350,7 +350,7 @@ Technical Contributions: A new model (Instrumental Interaction Mode) that aims t
 **Two strong points.**
 
 1. The Instrumental Interaction Model offers a step forward to bridge the gap between interaction design and tools. Shneiderman’s 1983 principles derive from users’ needs, centers on users’ actions and interactions; while the new model proposed in this paper is more system centered, addressing the components of interaction with physical or logical instruments. It makes sense to have this new model that brings interaction design closer to system integration, responding to the hypothesis effectively.
-2. The paper is clearly communicating to an audience who is familiar with the classic interaction models, most notably the Shneiderman’s 1983 model. It is rather bold to criticize direction manipulation as actually “indirect”, by creatively introducing the notion of using tools / instruments. The real-world tool usage analog is quite creative and persuasive. 
+2. The paper is clearly communicating to an audience who is familiar with the classic interaction models, most notably the Shneiderman’s 1983 model. It is rather bold to criticize direction manipulation as actually “indirect”, by creatively introducing the notion of using tools / instruments. The real-world tool usage analogy is quite creative and persuasive. 
 
 **Two weak points.**
 
