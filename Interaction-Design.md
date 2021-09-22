@@ -314,3 +314,27 @@ You've now read today's and the task taxonomy papers.  You have also USED many
 visualizations with different interactions, including Tableau.    
 Figure 1 showcases the primary components associated with human data interfaces consists of; user, instrument, and domain object. 
 There is always an intermediary instrument that enables user to conduct necessary action (using Typology the manipulation such as selecting) . The interface/instrument itself will then execute command (such as in Tableau how GUI functionality is obfuscated with SQL done now known to user). This then produces response reflected in instrument which serves as reaction/feedback to user themselves.
+
+## cee2130: Carlos Eguiluz Rosas
+
+**Hypothesis and Technical Contribution**
+
+The transition from WIMP to post-WIMP interfaces required a need to define a new interaction model that the principles of Direct Manipulation could not (completely) address. Beaudouin-Lafon's (BL for short) paper details a unique interaction model that "extends and generalizes" Direct Manipulation to introduce new graphical interaction techniques, provide a criteria for comparing them, and define spaces for exploring new ones.
+
+**Strong Points**
+
+- BL's paper provides historical context on the transition from WIMP to post-WIMP interfaces and uses it to supplement the need for better interaction models that would allow for designers of the time to create better suited interfaces in terms of indirection, integration, and compatibility. [pg. 1,2]
+- BL overviews the interaction instruments of WIMP and post-WIMP interfaces and uses them as examples to communicate how such instruments could be improved for better interaction despite their inherent faults (ex. temporal offset). [pg. 4,5,6]
+
+**Weak Points**
+
+- BL's paper attempts to advocate for future applications and use (by designers) when it has yet to list Instrumental Interaction's limitations but proses the framework as being a (better) extension of a Direct Manipulation that has applications in other interfaces outside the scope of the paper. [pg. 3,7]
+- Given the number of interaction instruments within (post-)WIMP interfaces, the overview could've been supplemented with some visualizations to visually map the abstract concepts to a physical or digital interaction. [pg. 4,5]
+
+**Detailed Review**
+
+- BL's theoretical contribution provides a new framework (i.e. interaction model), named Instrumental Interaction, for creating and evaluating graphical interaction techniques on post-WIMP interfaces. The paper covers the transition from WIMP to post-WIMP interfaces and calls for a new interaction model that, unlike Direct Manipulation, would encompass the growing number of graphical interaction techniques that can be designed on post-WIMP interfaces. BL's paper dives into the history behind the transition and glosses over previous frameworks (including Direct Manipulation) to claim how Instrumental Interaction can accomodate post-WIMP interfaces, which aren't described or given any examples in the history-section. Regardless, BL's paper defines the components of the interaction, namely the domain object and interaction instrument, and visually breaks down how the model represents an interaction between the user and the domain object via the instrument. Given the multitude of interaction techniques, it's useful that BL provides the criteria for comparing techniques. As someone who has witness the growth of personal devices from giant desktop computers to tablets, it's interesting how see how the criteria was used to expand and create new interactions on these devices. While BL's paper may be 20+ years old, its principles hold relevance in today's society as designers begin to explore how we should explore new techniques as devices and workspaces are gradually transformed and transitioned from physical to virtual settings.
+
+**Characterization of "Interaction" in Human Data Interfaces**
+
+- In Human Data Interfaces, "interaction" is characterized by how one engages with data and planes/views using the instruments provided by the graphical interface to allow the user to reach their end-goal. To summarize Heer and Shneiderman's paper, the interaction is afforded by some instrument that assists the user in incrementally evaluating their (subsetted) data. Like "tasks", there's a natural or intuitive flow from one interaction to another such that the sequence of interactions is translatable in the real world.
