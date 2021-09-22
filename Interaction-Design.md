@@ -338,3 +338,37 @@ The transition from WIMP to post-WIMP interfaces required a need to define a new
 **Characterization of "Interaction" in Human Data Interfaces**
 
 - In Human Data Interfaces, "interaction" is characterized by how one engages with data and planes/views using the instruments provided by the graphical interface to allow the user to reach their end-goal. To summarize Heer and Shneiderman's paper, the interaction is afforded by some instrument that assists the user in incrementally evaluating their (subsetted) data. Like "tasks", there's a natural or intuitive flow from one interaction to another such that the sequence of interactions is translatable in the real world.
+
+## yt2448: YY Teng
+
+**State the hypothesis, and technical contributions**
+Hypothesis: To make designing and implementing new interaction techniques more accessible to designers and developers, there needs to be a model-based framework that bridges interaction design and application with a set of principles. 
+
+Technical Contributions: A new model (Instrumental Interaction Mode) that aims to set principles for analyzing interaction techniques, generate design space for new techniques and integrate for applications. (Note: this is what the author aims to do, yet I would argue unsuccessfully in later paragraphs) 
+
+**Two strong points.**
+
+1. The Instrumental Interaction Model offers a step forward to bridge the gap between interaction design and tools. Shneiderman’s 1983 principles derive from users’ needs, centers on users’ actions and interactions; while the new model proposed in this paper is more system centered, addressing the components of interaction with physical or logical instruments. It makes sense to have this new model that brings interaction design closer to system integration, responding to the hypothesis effectively.
+2. The paper is clearly communicating to an audience who is familiar with the classic interaction models, most notably the Shneiderman’s 1983 model. It is rather bold to criticize direction manipulation as actually “indirect”, by creatively introducing the notion of using tools / instruments. The real-world tool usage analog is quite creative and persuasive. 
+
+** Two weak points.**
+
+1. If the Instrumental Interaction Model is to “define a design space...for unexplored...new interaction techniques”, I question if there are limitations to its coverage. I suspect there are interaction design spaces that lie outside of instrumental interaction, such as interaction techniques (e.g. gestures) that are not instrument-based, or such as the design of physical instruments beyond logical parts only. 
+2. The “descriptive, comparative and generative” criteria of a successful model, introduced on page 3, is not well supported in the body of the paper when detailing the model or analyzing using the model. It was only brought up again in conclusion, making this criteria sound quite empty. 
+
+**Detailed review**
+
+The paper is successful in translating Schneiderman’s user-centered model to a system-centered model, pushing interaction techniques closer to application and making integration of new techniques with existing devices more explicit. The concepts are strong in that they provide careful and detailed analysis and classification of components and properties in interaction instruments. They are inspiring as a comprehensive framework understanding of instruments, for designers analyzing existing techniques and generating new techniques. 
+
+However, I would not consider them principles or rules as the authors attempted to call them. 
+The reason being, they do not provide standards to what should or should not be done, nor offer any scale for evaluation. The contribution is useful in categorizing the components (domain objects, instruments, activating instruments, etc.) and axes (degrees of indirection, integration and compatibility) for design considerations, however, not for evaluation. 
+
+As readers from the future, we now know that interaction devices and techniques have made significant progress in the past 20 years since the time of this paper. I might not stand in a fair perspective to make this comment, but the comment would be that there is a lack of future vision and imagination on the part of the authors. The paper focused its analysis on existing interaction techniques (WIMP and few post-WIMP). Although it mentions some up and coming new devices in page 6, it fails to have a prospective vision of what the near future might bring and how the proposed model can inform future developments.  As an example in our present day, touch screen devices support many non-instrumental gesture interactions. They also include 3D sensors such as gyroscopes that enable more degrees of integration than a 2D instrument defined to afford. 
+
+To improve this weakness, the paper should provide more convincing evidence or reasoning that the Instrumental Interaction Model can be fitted to describe, compare and generate the designs of a wide range of interaction techniques on diverse devices. “Conclusion and Future Work” section points out this limitation by saying it  deserves future assessment. I would be curious to see the next development from this assessment and whether the model has stood the test of time in today’s opinions. 
+
+   
+**What characterizes interaction in Human Data Interfaces?**
+Data of interests (What data is displayed) - A set of user actions classified by change of the data, such as select, filter, transform, etc.
+Data representation (How data is displayed) - A set of user actions classified by changing expression of data, such as labels, colors, size, location, etc. 
+Data relationships (How data is correlated / interacted with other data) - A set of user actions classified by changing data entity relationships, comparison, axes, etc. 
