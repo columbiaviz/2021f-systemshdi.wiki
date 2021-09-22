@@ -204,3 +204,43 @@ State 2 weak points.  (1 sentence each)
 Beaudouin-Lafon’s model seeks to improve the quality of life that users have in their interactions with computer visual interfaces. This paper is very easy to understand as the author gives very specific and detailed examples that allow the reader to follow along with the explanation of the model. The Instrumental Model defines three criteria for evaluating and comparing extant interaction instruments and the objects they act on: “Indirection”, “Integration”, and “Compatibility”. All three of these criteria are well defined and include easy to understand examples of each criterion, such as the definition of “compatibility” which evaluates the tool on its similarity to a physical tool or action. The author however uses a table of plusses and minuses to score instruments like scrollbars and compare them against the other instruments. The number of plusses and minuses feels relatively subjective and perhaps a degree score (low, medium, high) would be more appropriate. Nevertheless, this figure Table 1 and Table 2, both convey evaluative information in a relatively clear manner. The author devoted a section to analyzing “Post-WIMP Interaction Techniques” giving more credence to the model. The examples of “Graspable interfaces” and “Augmented Reality” highlight the future of computer interfaces under the Instrumental Model. 
 
 Interaction in Human Data Interfaces is characterized by the ability of the user to easily arrange/derive data, manipulate a view of data, and finally share the data. 
+
+## jat2164: Jeff Tao
+**Hypothesis & Technical Contributions**
+
+Beaudouin-Lafon seeks to address the slow adoption of post-WIMP interfaces by presenting a new (in 2000) interaction model that generalizes the principles of direct manipulation such that they can be applied to both existing and upcoming interaction techniques. The Instrumental Interaction model consists of domain objects (objects of interest that represent data) and interaction instruments (a mediator of actions between the user and domain objects, separated into physical and logical layers). Instruments are said to have three properties that evaluate 
+
+**Two Strong Points**
+
+1. Instrumental Interaction's three "degree" measures are novel, general, and useful. Beaudouin-Lafon successfully applies the Instrument model using these three degrees to analyses of WIMP and post-WIMP interfaces and proves their comparative power.
+2. The text search case study is a powerful motivating example for the generative power of the Instrumental Interaction model as it produces an interface that is non-obvious but clearly better than the dialog-based interface that it is replacing.
+
+**Two Weak Points**
+
+1. The definition of an instrument seems a bit confused. Drag & Drop is evaluated as a "generic instrument", but it does not seem to be reified in the same way that the other instruments are as it is not an on-screen object. Instead, drag & drop is more of an interaction property of the domain objects themselves in the same way as clicking on a directory to select it.
+2. "Temporal offset" seems underspecified because it depends on interpretations of "action" and "response". One might argue (perhaps a bit unfaithfully) that opening the dialog box constitutes response, as does typing in a search query. The user performs reversible actions (opening/dismissing the dialog, typing and deleting), and modifies an object of interest (the search query) in and incremental and immediately apparent way (letters show up on the screen while typing).
+
+**Detailed Review**
+
+Degrees of indirection, integration, and compatibility are useful lenses for analyzing interfaces, but it is not clear that good interfaces always ought to optimize for them in one direction or another. Scroll bars are described as having a low degree of compatibility due to the mismatch in their direction that the handle moves in and the direction that the document moves in, but scroll direction is something that has caused enough user pain in the intervening decades since this paper was published that it is usually configurable in many desktop environments, or may even be inverted depending on whether the input device is a trackpad or a mouse wheel. Beaudouin-Lafon admits this, writing that "the goal of defining properties of instruments is not to decide which instruments are good and which are bad, but to evaluate them". Despite this, they do seem to be used to criticize WIMP interfaces!
+
+Reification, the process of turning concepts into domain objects, is useful because it allows interface designers to ask what kinds of commands might be common and to create instruments to reify those commands. Meta-instruments, which are instruments that can act upon other reified instruments. The possibilities of meta-instruments seem under-developed, as they are only used in the context of menus and keyboard shortcuts, which are merely ways of *accessing* instruments. Are more powerful meta-instrument abstractions possible?
+
+**What characterizes interaction in Human Data Interfaces?**
+
+Synthesizing aspects of both Heer & Shneiderman and Brehmer & Munzner, as well as my personal experiences, I believe that interaction in HDI is divided into layers depending on whether the user is interacting with the *view* or the *query*:
+
+1. View: the act of viewing a visualization/query result as well as all operations which act upon the *view* but not the *structure of the query*.
+    - Zoom, pan, rotate
+    - Select (see details, correlate data points in different encodings, highlight/dim)
+    - Change encoding
+2. Manipulation: actions which change the *query*
+    - Aggregate (group by, change granularity)
+    - Arrange (sort, filter)
+    - Derive
+    - Alter data (introduce, delete)
+3. Meta: actions on the HDI interface itself
+    - Arrange views
+    - Annotate
+    - Record
+    - Share
