@@ -60,12 +60,12 @@ describe the steps and considerations you would use to evaluate the perceptual h
      - Brainstorming the measures (what do we mean for variability and accuracy)
      - Proposing valid factors to answer the questions (either intuitively or from prior papers)
      - estimating the budget and asking the scope of the experiments:
-            - can we do a full experiment to measure all interactive effect, if not which p^{k-q} design is the one can provide the most information
-            - can we afford experiment without learning effect, if not what assumption we shall make to adjust the effect
-            - what is the experiment environment (lab, subject normal space, online, etc)
-            - other forms of the experiment (such as A/B testing)
-        - Once the experiment is executed and for the data analysis:
-            - Data exploration to see the possibility of feature correlation and feature engineering.
-            - which statistical model I shall use (normal, chi-2, etc)
-            - what is the intepretation
+         - can we do a full experiment to measure all interactive effect, if not which p^{k-q} design is the one can provide the most information
+         - can we afford experiment without learning effect, if not what assumption we shall make to adjust the effect
+         - what is the experiment environment (lab, subject normal space, online, etc)
+         - other forms of the experiment (such as A/B testing)
+     - Once the experiment is executed and for the data analysis:
+         - Data exploration to see the possibility of feature correlation and feature engineering.
+         - which statistical model I shall use (normal, chi-2, etc)
+         - what is the interpretation
 
