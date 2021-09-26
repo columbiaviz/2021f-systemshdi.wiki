@@ -156,3 +156,18 @@ describe the steps and considerations you would use to evaluate the perceptual h
 2. step 2...
 3. etc...
 
+## hz2653 Hazel Zhu
+Q1:
+In this paper, Talbot et al conducted follow up experiments on Cleveland & McGill’s study of how different bar chart design affect the viewers’ accuracy in perceiving data from the charts, in an attempt to offer explanations for why such differences occur. This research is meaningful because it fills the gap left by a classic research and raises new question that give insights into future studies. 
+
+Q2: 
+1. This is a content-heavy paper with four complete experiments. However, the way Talbot et al present each experiment is very clear. In particular, I like how they introduce the experiment before delving into the methodology. For each experiment, they start with summarizing questions that are pertinent to the goal of the experiment; in this process, they also summarized the relevant information in Cleveland & McGill’s study, and highlight new questions they propose. This structure allows the reader to know the significance of the experiment, and keep the questions in mind when reading the rest of the experiment. 
+2. When discussing the experiment results, Talbot et al point out ideas for possible future studies right after their explanation for the result, which highlights the meaning and significance of their experiment. For example, in experiment 3, after explaining why divided bar comparisons have a large negative bias for middle true percents, they immediately follow up with “an interesting research question” that underlines the implication of the experiment. 
+
+Q3:
+1. The first step is to do literature review on previous studies that are relevant to this hypothesis, and analyze their strengths and limitations to scope the hypothesis into one that either fills the gap or acts as a meaningful extension from previous studies. 
+2. Before conducting the experiment, I will first break the hypothesis down into more concrete and measurable metrics. Specifically, I will define what “adjacent data” means, how will the variability of the “adjacent data” be quantified, and what will be used to determine “judgement accuracy”. Experiments will be designed based on the definitions and measurements.
+3. The next step is to recruit participants for the experiment. The ideal group of participants should include people with various levels of literacy and cultural backgrounds.
+4. After the execution of the experiment, the data needs to be validated to ensure that the participants understand the task. I will be looking at correlations between responses and reject those with extremely low correlation.
+5. After the data is cleaned, I will conduct statistical analysis on the data, compare the result with results from previous study to find similarities or discrepancies, before reaching a conclusion. 
+
