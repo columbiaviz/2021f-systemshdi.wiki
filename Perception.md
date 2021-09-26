@@ -57,9 +57,9 @@ describe the steps and considerations you would use to evaluate the perceptual h
      - 2. Another non-trivial point is actually the hypothesised factors (relative vertical distance, relative horizontal distance, short/tall, relative position) to answer why. The reason why I pick this one is that this is not statistical, and purely depends on the domain knowledge: if I execute this research, my weakest point will be this `effect definition` part since I have little idea on how to measure this.
 
  - Q3: This will be executed by the following procedure:
-        - Brainstorming the measures (what do we mean for variability and accuracy)
-        - Proposing valid factors to answer the questions (either intuitively or from prior papers)
-        - estimating the budget and asking the scope of the experiments:
+     - Brainstorming the measures (what do we mean for variability and accuracy)
+     - Proposing valid factors to answer the questions (either intuitively or from prior papers)
+     - estimating the budget and asking the scope of the experiments:
             - can we do a full experiment to measure all interactive effect, if not which p^{k-q} design is the one can provide the most information
             - can we afford experiment without learning effect, if not what assumption we shall make to adjust the effect
             - what is the experiment environment (lab, subject normal space, online, etc)
