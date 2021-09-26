@@ -143,9 +143,9 @@ Reading this paper, I would use the following steps and criteria to evaluate a p
 The paper expands on Cleveland & McGill's work and further investigates the perception of bar charts on four areas: adjacent bars vs. separated bars, aligned bars vs. unaligned bars, divided bars, and effects of true percent and rounding.
 
 
-State two strong points about the writing quality.  (1 sentence each) 
+**Strong points about the writing quality**
 
-1. be specific: what is strong, why?  Point to examples.
+1. I really like the section where researchers highlight different questions they are trying to solve in each experiment. It's very effective for readers to evaluate the effectiveness of the experiment design and conclusions.
 2. be specific: what is strong, why?  Point to examples.
 
 This is an experimental and analysis paper. Based on this paper (and perhaps others in the reading list),
