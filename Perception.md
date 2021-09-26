@@ -138,9 +138,9 @@ Reading this paper, I would use the following steps and criteria to evaluate a p
 
 ## sc4294: Shelly Cheng
 
-**Hypotheses and its meaning**
+**Hypotheses**
 
-The paper expands on Cleveland & McGill's work and further investigates the perception of bar charts on four areas: adjacent bars vs. separated bars, aligned bars vs. unaligned bars, divided bars, and effects of true percent and rounding.
+The paper expands on Cleveland & McGill's work and further investigates the perception of bar charts on four areas: adjacent bars vs. separated bars, aligned bars vs. unaligned bars, divided bars, and effects of true percent and rounding. The paper has detailed information about experiment designs, steps, and the corresponding conclusions. 
 
 
 **Strong points about the writing quality**
