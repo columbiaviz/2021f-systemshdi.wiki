@@ -87,3 +87,15 @@ For each experiment, the authors posit 2-3 questions for their experiment and ex
   * Step 5: Evaluate the data to make sure that the users understand their tasks and set up more rounds to collect more data. 
   * Step 6: Conduct analysis on the data -- calculating confidence intervals for the data. 
 
+## by2297: Ben Yang
+
+In this paper, Talbot et al. performs four follow up experiments on a preexisiting paper that found that people understand stacked bar charts worse than aligned bar charts to figure out why such a discrepancy exists. Overall, I would take the results with a grain of salt, mainly becuase only 50 people participated in each individual experiment. It would seem to me that the experiment group doesn't properly reflect the entire population.
+
+
+1. In general, each of the four experiments repeats key information across the different sections of method, results, and discussion for a smoother reading experience - for example, in Experiment 1, the authors propose the main motivations for the specific experiment and then in the Method section, repeats these main motivations for clarity as well as explaining why they're important.
+2. Since this paper is a follow-up / response to another paper, it is important to reiterate the conclusions from the previous paper for accurate comparison - indeed, Talbot et al. not only has a strong and clearly written related work section, but in each experiment introduction section, also reiterates the conclusions from Cleveland & McGill with numerical details as well for a better reading experience.
+
+
+1. The most important step is gathering a cohort that accurately reflects the population. We need to account for education level, age, geographical location, etc. However, in practice, this is very hard to truly obtain. One of the big weaknesses in Talbot et al. is that we only gather 50 Amazon Mechanical Turk members, all with a HIT greater than 95%. We should try to increase the budget that we have on hand (easier said than done), but also try to gather people from different intelligence levels, and also from locations that aren't AMT. It is possible that there is something common across all AMT members that isn't being shown, confounding the results.
+2. Aside from repeating the same experiments from Talbot et al., I would also test for the effect of color on perception, which is mentioned in the discussion section of experiment 3. In practice, a large majority of bar charts are shown with some color component, which is different from the testing environment described in the paper.
+3. For all of the experiments described in the paper, I would try to write some sort of tool or program to allows for these bar charts to be highlighted / manipulated in some way. In the discussion of experiment 2, Talbot et al. alludes to some sort of tool that allows for tick marks to be shown when highlighting / selecting a specific bar. Allowing this option when performing the experiment more accurately reflects current implementations of bar chart online, and allows for some measure of importance in allowing this type of interactivity.
