@@ -183,3 +183,33 @@ Designing an experiment for “the variability of adjacent data in a visualizati
 3. Generate target graphs. To minimize the scope of investigation, we can fix the target adjacent graph bars to have the left one be shorter and the right one be taller. We can generate a series of 36 different graphs, consistent across all subjects. To do this, we start with a normal distribution centered at 0.5 with variance X, generate two bar heights and sort them. We consistently increase X  starting from 0 to generate bars with higher variance. 
 4. A step mentioned in Talbot et al is to compare the correlation of user results to guarantee they understood the task. In this case, we can compute the correlation coefficient for the user responses against the truth values to ensure they understood the task. 
 5. The exact confidence intervals for the results can be obtained by aggregating over the individual user results. We can measure for higher variance X whether the user confidence intervals were further away from the truth.
+
+## sl4922: Su Li
+
+* Talbot et al. believes the accuracy of comparing bars task is not examined thoroughly in the previously works since some of them(Cleveland & McGill) failed to examine the effect of distractor bars, height of the judged bars, dot position on the accuracy and some of them(Cleveland & McGill, Zacks et al) are not using the correct error function to isolate the outliers in the experiments. 
+The hypotheses is meaningful because Cleveland & McGill did fail to controll the variables in there experiment design. The five types of chart picked by Celeveland & McGill have too many uncontrolled variables - the position of dot in type 1 chart differs from that of type 2 chart and the distractor bars of type 1 chart differs from that of type 3 chart.
+
+
+* Two strong points
+
+  1. This work was very clear about why it mentions the previous works and its relation with them by spending the whole section 2 on them and introduce the function of each following subsection(work) in the first paragraph of section 2. (Compared to this work, Beaudouin-Lafon is weak on explaining the relation between his Instrumental Interaction's work and previous work.)
+
+  2. In all four experiments, Talbot et al. explained the experiments designs really well with the accompanying figures to help the readers understand the variable being experimented in each pair. Without the chart, Talbot et al. would have spent additional paragraph explaining the pairs used in the experiments.
+
+
+* Experiment design
+  1. Define variability of adjacent data - Do we mean the overall data is variable and the adjacent data are not guaranteed variable? Or do we mean the adjacent data themselves are variable? (In the latter case, we also need to define/examine the environment -> are the distractor data variable as well?)
+
+  2. Define the representation of the chart. Depending on the chart type(bar or line), the result can be different. Additional experiments can be added to evaluate the effect of chart type on the judgement accuracy.
+
+  3. Define representation of the marks. Color (different or same), symbol and size(width of the bar) can affect the result. Since there can be too many symbols, we will use the same symbol for all visualizations.
+
+  4. Define the degree of variability. Since variability can be continuous, we can group them by high, low and medium and test the subjects with each group. 
+
+  => so now we need to produce 2(chart type) * 2(color) * 2(width of the bar/line) * 3(degree of variability) = 24 visualizations.
+
+  5. Select participants. If we will use crowdsource, then we also need to define validations on the participants and their environments(display, internet, etc.).
+
+  6. Once we have the data, we need to define error function - how to evaluate whether a test result is accurate or not because we are aware of the estimate from the subjects will not be the same as the actual data. 
+
+  7. Analysis (CI would be beneficial here as well) and draw conclusion.
