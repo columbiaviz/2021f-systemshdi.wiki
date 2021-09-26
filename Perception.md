@@ -69,3 +69,21 @@ describe the steps and considerations you would use to evaluate the perceptual h
          - which statistical model I shall use (normal, chi-2, etc)
          - what is the interpretation
 
+## cab2299: Ciaran Beckford
+
+* Hypothesis: Talbot et al hypothesize that design choices for data visualizations, specifically that of adjacent data in bar charts, impact the understanding of the viewer. The authors want to extend the research of Cleveland & McGill by answering how and why these visualizations affect users’ comparative judgments. This research is meaningful because it allows researchers to provide empirical evidence that some data visualizations are more meaningful to the user than other visualizations. 
+
+* Strong point 1:
+The sections on explaining the existing work are quite strong. As this paper is an extension of prior research, the sections such as “Cleveland & McGill” clearly define the prior hypotheses, explain the experimental setup, and present the numerical results. 
+
+* Strong point 2:
+For each experiment, the authors posit 2-3 questions for their experiment and explicitly state them before diving into the experiment which allows the reader to keep these questions in mind while reading about the experiment. 
+
+* Experiment:
+Step 1: Gather a cohort of participants that are familiar with data visualizations like charts
+Step 2: Create a control scenario of having a bar chart with the reference on the left and immediately adjacent to it, another bar of which the user will estimate the percentage of the bar to the reference bar. The bars will be in black and white with the “fill color” being white and the outline being black. 
+Step 3: Create different scenarios that will test how the variability of adjacent data can affect their judgment accuracy. For example, set the “fill” color of the reference bar and judgment bar to be of the same blue color. Another scenario is using diagonal stripes as the fill. 
+Step 4: Give the users ten seconds to give a guess on the percentage of the judgment bar to the reference bar. 
+Step 5: Evaluate the data to make sure that the users understand their tasks and set up more rounds to collect more data. 
+Step 6: Conduct analysis on the data -- calculating confidence intervals for the data. 
+
