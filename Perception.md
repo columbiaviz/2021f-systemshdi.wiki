@@ -48,3 +48,24 @@ describe the steps and considerations you would use to evaluate the perceptual h
 4. I would additionally test for visual bias caused by distractors and intervening charts. For example, I might ask the user to estimate the heights of two different bars with intervening distractors but the intermediate bars being placed in ascending or descending order. This tests the hypothesis (that is untested in Talbot’s paper) that perception bias can be induced by the arrangement of data presented- for example, if data is arranged in ascending order, would there be a bias towards estimating higher values for the rightmost data point and vice versa? 
 5. As an extension of the above test, I would also test ratios of ascending/descending distractors, or in what proportion and relative positioning. Would a series of ascending distractors with a small taper at the end offer the same bias as all ascending distractors? Would the mix of larger/smaller distractors offer a difference in perception (for example, 90% tall distractors vs 50/50 taller and smaller?)
 
+## hp2565 Haoran Pu
+
+ - Q1: There exist papers about some designs of the histogram that have much fewer perception errors than the others with few justifications. And this paper recognized this situation, proposed and executed experiments under some hypothesis factors, and analyzed the data to show the effect is statistically significant. For me, I believe such research is paper because 1) bar plot is indeed one of the commonly used chart and 2) knowing the weakness has the potential of designing bar plot that tackles them specifically.
+
+ - Q2: Strong Points
+     - 1. From a statistician perspective, this paper's methodology and terminology just make sense: from the experimental design (independent factors) to data analysis (CI bootstrap, outlier normalization, and learning effect adjustment due to randomness restriction), and I cannot expect anything more for than this.
+     - 2. Another non-trivial point is actually the hypothesised factors (relative vertical distance, relative horizontal distance, short/tall, relative position) to answer why. The reason why I pick this one is that this is not statistical, and purely depends on the domain knowledge: if I execute this research, my weakest point will be this `effect definition` part since I have little idea on how to measure this.
+
+ - Q3: This will be executed by the following procedure:
+        - Brainstorming the measures (what do we mean for variability and accuracy)
+        - Proposing valid factors to answer the questions (either intuitively or from prior papers)
+        - estimating the budget and asking the scope of the experiments:
+            - can we do a full experiment to measure all interactive effect, if not which p^{k-q} design is the one can provide the most information
+            - can we afford experiment without learning effect, if not what assumption we shall make to adjust the effect
+            - what is the experiment environment (lab, subject normal space, online, etc)
+            - other forms of the experiment (such as A/B testing)
+        - Once the experiment is executed and for the data analysis:
+            - Data exploration to see the possibility of feature correlation and feature engineering.
+            - which statistical model I shall use (normal, chi-2, etc)
+            - what is the intepretation
+
