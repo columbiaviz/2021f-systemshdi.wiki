@@ -108,7 +108,11 @@ Q2:
 2. Add on to the first point, this paper demonstrates strong logic in its structure. Instead of aggregating all experiments and discussion into two disjointed paragraphs, this paper attaches related detailed discussion right after the result of each experiment which is easy to digest. 
 
 Q3:
-Step 1: find target participant of the experiments. To me Amazon Mechanical Tusk users are not a good candidate. I prefer volunteers since they are not motivated by money. They probably can see the value of this experiment and treat it more seriously. 
+Step 1: find target participant of the experiments. To me Amazon Mechanical Tusk users are not a good candidate. I prefer volunteers since they are not 
+motivated by money. They probably can see the value of this experiment and treat it more seriously. 
+
 Step 2: select variations of the virtualization and comparison. such as comparison between separate bars and adjacent bars etc.
+
 Step 3:remove outlier before doing statistical analysis
+
 Step 4:Using statistical analysis results to test the hypothesis.
