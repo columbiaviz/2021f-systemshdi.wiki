@@ -101,7 +101,7 @@ Since this paper is a follow-up / response to another paper, it is important to 
 3. For all of the experiments described in the paper, I would try to write some sort of tool or program to allows for these bar charts to be highlighted / manipulated in some way. In the discussion of experiment 2, Talbot et al. alludes to some sort of tool that allows for tick marks to be shown when highlighting / selecting a specific bar. Allowing this option when performing the experiment more accurately reflects current implementations of bar chart online, and allows for some measure of importance in allowing this type of interactivity.
 
 ## cc4651 : Chuhui Chen
-Q1: This paper studies the result of Cleveland & McGill’s paper on graphical perception. They point out the bar chart design impacts the user’s ability to capture accurate information from the chart . Those experiments are meaningful in future bar chart design. For example, we know putting related bars next to each other will help viewers make comparisons.
+Q1: This paper studies the result of Cleveland & McGill’s paper on graphical perception. It verifies and reason Cleveland & McGill’s study through 4 experiments. Those experiments are meaningful in future bar chart design. For example, we know putting related bars next to each other will help viewers make comparisons.
 
 Q2:
 1. All the experiments are explained in detail. From motive to methodology, a clear logic chain is constructed in this paper.
