@@ -80,10 +80,10 @@ The sections on explaining the existing work are quite strong. As this paper is 
 For each experiment, the authors posit 2-3 questions for their experiment and explicitly state them before diving into the experiment which allows the reader to keep these questions in mind while reading about the experiment. 
 
 * Experiment:
-Step 1: Gather a cohort of participants that are familiar with data visualizations like charts
-Step 2: Create a control scenario of having a bar chart with the reference on the left and immediately adjacent to it, another bar of which the user will estimate the percentage of the bar to the reference bar. The bars will be in black and white with the “fill color” being white and the outline being black. 
-Step 3: Create different scenarios that will test how the variability of adjacent data can affect their judgment accuracy. For example, set the “fill” color of the reference bar and judgment bar to be of the same blue color. Another scenario is using diagonal stripes as the fill. 
-Step 4: Give the users ten seconds to give a guess on the percentage of the judgment bar to the reference bar. 
-Step 5: Evaluate the data to make sure that the users understand their tasks and set up more rounds to collect more data. 
-Step 6: Conduct analysis on the data -- calculating confidence intervals for the data. 
+  * Step 1: Gather a cohort of participants that are familiar with data visualizations like charts
+  * Step 2: Create a control scenario of having a bar chart with the reference on the left and immediately adjacent to it, another bar of which the user will estimate the percentage of the bar to the reference bar. The bars will be in black and white with the “fill color” being white and the outline being black. 
+  * Step 3: Create different scenarios that will test how the variability of adjacent data can affect their judgment accuracy. For example, set the “fill” color of the reference bar and judgment bar to be of the same blue color. Another scenario is using diagonal stripes as the fill. 
+  * Step 4: Give the users ten seconds to give a guess on the percentage of the judgment bar to the reference bar. 
+  * Step 5: Evaluate the data to make sure that the users understand their tasks and set up more rounds to collect more data. 
+  * Step 6: Conduct analysis on the data -- calculating confidence intervals for the data. 
 
