@@ -169,7 +169,7 @@ Q3:
 4. After the execution of the experiment, the data needs to be validated to ensure that the participants understand the task. I will be looking at correlations between responses and reject those with extremely low correlation.
 5. After the data is cleaned, I will conduct statistical analysis on the data, compare the result with results from previous study to find similarities or discrepancies, before reaching a conclusion. 
 
-## awy2108, Alex Yao
+## awy2108: Alex Yao
 Talbot et al build upon Cleveland and McGill’s work on bar charts by exploring four new hypotheses about how bar chart designs affect accuracy. It seems to me the meaningful contribution is splitting the experiments on bar chart design into pairwise comparisons. They obtain detailed results on sub-hypotheses for interesting bar chart pairs.
 
 Two strong points:
