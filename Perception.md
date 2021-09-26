@@ -134,3 +134,25 @@ Reading this paper, I would use the following steps and criteria to evaluate a p
 3) After retrieving the data based on my observations, I would perform a statistical analysis on it similar to the ones explained in this paper.
 
 4) To ensure that my hypothesis can be considered generalized, I would repeat this experiment multiple times before reaching a conclusion. 
+
+
+## sc4294: Shelly Cheng
+
+**Hypotheses and its meaning**
+
+The paper expands on Cleveland & McGill's work and further investigates the perception of bar charts on four areas: adjacent bars vs. separated bars, aligned bars vs. unaligned bars, divided bars, and effects of true percent and rounding.
+
+
+State two strong points about the writing quality.  (1 sentence each) 
+
+1. be specific: what is strong, why?  Point to examples.
+2. be specific: what is strong, why?  Point to examples.
+
+This is an experimental and analysis paper. Based on this paper (and perhaps others in the reading list),
+describe the steps and considerations you would use to evaluate the perceptual hypothesis:
+"the variability of adjacent data in a visualization affects their judgement accuracy".
+
+1. step 1...
+2. step 2...
+3. etc...
+
