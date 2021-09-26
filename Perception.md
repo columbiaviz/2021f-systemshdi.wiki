@@ -213,3 +213,17 @@ The hypotheses is meaningful because Cleveland & McGill did fail to controll the
   6. Once we have the data, we need to define error function - how to evaluate whether a test result is accurate or not because we are aware of the estimate from the subjects will not be the same as the actual data. 
 
   7. Analysis (CI would be beneficial here as well) and draw conclusion.
+
+## zl2891: Charlotte Li
+Q1. State the hypotheses and comment on why they are (or not) meaningful. (1-3 sentences)
+The main goal of this research paper is to better understand how different designs of bar charts (separation, alignment, divided singular bar, and true percent represented by the bar) impact the accuracy of human perception. This study is a meaningful addition to past research on this topic because it explores individual aspects of design separately avoiding confounding variables. It also provides some insights for how people perceive bar charts. 
+
+Q2. State two strong points about the writing quality.  (1 sentence each) 
+1. This paper is strong in that it provides a very detailed description of their experimental design, which allows easy replication of the experiments, specifically through giving the numbers used in their calculation, such as in the introduction of experiments on page 2, where numbers used in computation for inference is provided. 
+2. Another aspect of this paper that is strong is the attempt to answer questions with visual information. Specifically, Figure 18 simply plots the relative frequency of different answers seen in the experiment, but it is not only used to explore Cleveland & McGill’s hypothesis about data trend, but it also provides additional insights. 
+
+Q3. To evaluate the perceptual hypothesis: "the variability of adjacent data in a visualization affects their judgement accuracy," I think several possible aspects of a chart that might impact the perception accuracy should be tested individually, including differences in data point, types of marks/data encoding, and how many variables are encoded. I would use the following steps and considerations:
+1. To set up comparisons for differences in data points, I would use something similar to experiment 4 in Talbot’s paper, where different true percentages are used and performance on different true values is measured. 
+2. To test how types of encoding impact perception of adjacent data, I would set up bar charts, line charts, dot plots, and etc with the same adjacent differences and see how having different encoding would change the perception (this is also to get at comparing points instead of length)
+3. Lastly to test how the number of information encoded impacts the perception of adjacent data. I would start with a plain bar chart, and add layers of information such as color and groups to see how this would change the overall accuracy of perception. 
+4. For testing, I think it makes sense to use within subject design since individual perceptions and chart-literacy would be different.
