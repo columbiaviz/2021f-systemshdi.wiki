@@ -148,9 +148,7 @@ The paper expands on Cleveland & McGill's work and further investigates the perc
 1. I really like the section where researchers highlight different questions they are trying to solve in each experiment. It's very effective for readers to evaluate the effectiveness of the experiment design and conclusions.
 2. be specific: what is strong, why?  Point to examples.
 
-This is an experimental and analysis paper. Based on this paper (and perhaps others in the reading list),
-describe the steps and considerations you would use to evaluate the perceptual hypothesis:
-"the variability of adjacent data in a visualization affects their judgement accuracy".
+**Evaluate the perceptual hypothesis:** "the variability of adjacent data in a visualization affects their judgment accuracy".
 
 1. step 1...
 2. step 2...
