@@ -117,3 +117,20 @@ Step 2: select variations of the virtualization and comparison. such as comparis
 Step 3:remove outlier before doing statistical analysis
 
 Step 4:Using statistical analysis results to test the hypothesis.
+
+## sc4917 : Samuel Coburn
+In “Four Experiments on the Perception of Bar Charts” by Justin Talbot, Vidya Setlur, and Anushka Anand, the authors attempt to expand upon the discoveries found in a fundamental graphical perception paper written by Cleveland and McGill. The authors’ goal in writing this paper is to explain or uncover the reasons why the accuracy of bar charts changes depending on its graphical design. 
+
+One strong aspect of this paper is the methodology the authors used to conduct their research. For all four of their experiments, the authors are finding the balance between holding true to their primary point of reference and eliminating the aspects from prior works that would impair their analysis. For instance, the authors decided to utilize the same seven percentages when comparing adjacent bars and separated bars in experiment one, but they also decided not to randomize the ordering of their graphs. 
+
+Another strong aspect of this paper is the related work portion of the paper. Given that the nature of the paper is focused on expanding upon notable prior work in the field, the authors make sure to explain the context and methodology of the Cleveland and McGill paper while also mentioning other similar experiments.
+
+Reading this paper, I would use the following steps and criteria to evaluate a perceptual hypothesis:
+
+1) In an effort to get a general understanding for my hypothesis, I would attempt to gather a large sample size of individuals with varying familiarity with the particular graphic.
+
+2) When conducting the experiments, I would create multiple different examples of graphics that I would show to different sets of participants. Doing this, we would be able to observe how the changes between graphics affect larger groups rather than randomizing the graphics per individual. 
+
+3) After retrieving the data based on my observations, I would perform a statistical analysis on it similar to the ones explained in this paper.
+
+4) To ensure that my hypothesis can be considered generalized, I would repeat this experiment multiple times before reaching a conclusion. 
