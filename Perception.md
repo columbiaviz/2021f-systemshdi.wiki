@@ -169,3 +169,17 @@ Q3:
 4. After the execution of the experiment, the data needs to be validated to ensure that the participants understand the task. I will be looking at correlations between responses and reject those with extremely low correlation.
 5. After the data is cleaned, I will conduct statistical analysis on the data, compare the result with results from previous study to find similarities or discrepancies, before reaching a conclusion. 
 
+## awy2108, Alex Yao
+Talbot et al build upon Cleveland and McGill’s work on bar charts by exploring four new hypotheses about how bar chart designs affect accuracy. It seems to me the meaningful contribution is splitting the experiments on bar chart design into pairwise comparisons. They obtain detailed results on sub-hypotheses for interesting bar chart pairs.
+
+Two strong points:
+1. Result graphs for sub-hypotheses are grouped together in sections. This means the reader does not forget any relevant information about the experiment when reading each result graph. While this is likely an unorthodox approach compared to other papers, it works really well here with the sheer number of sub-hypotheses explored.
+2. Extremely thorough presentation of the experiment designs, allowing for a high degree of reproducibility. Talbot et al go into extensive detail about the way the experiment was administered using Mechanical Turk and there is plenty of detail on exact visual specifications down to the pixel sizes of bars.
+
+Designing an experiment for “the variability of adjacent data in a visualization affects their judgement accuracy”
+
+1. Design specific sub-hypotheses to explore through experiments. First, we need to pin down what type of visualization is being explored and what “variability” means in this context. For example, we could propose the hypothesis: in a bar chart, do larger differences in height between adjacent bars affect perception accuracy?
+2. Find an experimental group. Since this experiment is very similar to some of the hypotheses explored in Talbot et al, especially the Separation Effect experiments, we can repeat the same process using 50 AMT workers meeting all the same requirements on HIT.
+3. Generate target graphs. To minimize the scope of investigation, we can fix the target adjacent graph bars to have the left one be shorter and the right one be taller. We can generate a series of 36 different graphs, consistent across all subjects. To do this, we start with a normal distribution centered at 0.5 with variance X, generate two bar heights and sort them. We consistently increase X  starting from 0 to generate bars with higher variance. 
+4. A step mentioned in Talbot et al is to compare the correlation of user results to guarantee they understood the task. In this case, we can compute the correlation coefficient for the user responses against the truth values to ensure they understood the task. 
+5. The exact confidence intervals for the results can be obtained by aggregating over the individual user results. We can measure for higher variance X whether the user confidence intervals were further away from the truth.
