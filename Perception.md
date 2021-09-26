@@ -99,3 +99,16 @@ Since this paper is a follow-up / response to another paper, it is important to 
 1. The most important step is gathering a cohort that accurately reflects the population. We need to account for education level, age, geographical location, etc. However, in practice, this is very hard to truly obtain. One of the big weaknesses in Talbot et al. is that we only gather 50 Amazon Mechanical Turk members, all with a HIT greater than 95%. We should try to increase the budget that we have on hand (easier said than done), but also try to gather people from different intelligence levels, and also from locations that aren't AMT. It is possible that there is something common across all AMT members that isn't being shown, confounding the results.
 2. Aside from repeating the same experiments from Talbot et al., I would also test for the effect of color on perception, which is mentioned in the discussion section of experiment 3. In practice, a large majority of bar charts are shown with some color component, which is different from the testing environment described in the paper.
 3. For all of the experiments described in the paper, I would try to write some sort of tool or program to allows for these bar charts to be highlighted / manipulated in some way. In the discussion of experiment 2, Talbot et al. alludes to some sort of tool that allows for tick marks to be shown when highlighting / selecting a specific bar. Allowing this option when performing the experiment more accurately reflects current implementations of bar chart online, and allows for some measure of importance in allowing this type of interactivity.
+
+## cc4651 : Chuhui Chen
+Q1: This paper studies the result of Cleveland & McGill’s paper on graphical perception. They point out the bar chart design impacts the user’s ability to capture accurate information from the chart . Those experiments are meaningful in future bar chart design. For example, we know putting related bars next to each other will help viewers make comparisons.
+
+Q2:
+1. All the experiments are explained in detail. From motive to methodology, a clear logic chain is constructed in this paper.
+2. Add on to the first point, this paper demonstrates strong logic in its structure. Instead of aggregating all experiments and discussion into two disjointed paragraphs, this paper attaches related detailed discussion right after the result of each experiment which is easy to digest. 
+
+Q3:
+Step 1: find target participant of the experiments. To me Amazon Mechanical Tusk users are not a good candidate. I prefer volunteers since they are not motivated by money. They probably can see the value of this experiment and treat it more seriously. 
+Step 2: select variations of the virtualization and comparison. such as comparison between separate bars and adjacent bars etc.
+Step 3:remove outlier before doing statistical analysis
+Step 4:Using statistical analysis results to test the hypothesis.
