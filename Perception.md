@@ -301,3 +301,46 @@ I'm having trouble interpreting what this hypothesis means, but I believe it mig
 3. For a given chart/mark combination, we would need to devise an experiment to try to measure the accuracy of viewers in estimating the degree of difference between two data points vs. the ground truth difference. We would want to cover as many combinations of pairs of data point encodings across the domain of the encoding as possible (e.g. for hue we'll want to cover as much of the visible spectrum as is feasible).
 4. Conducting this experiment online via a service such as Mechanical Turk seems reasonable as long as we can get good sample coverage across the whole population. Color perception, for example, might be affected by age.
 5. After collecting results across multiple chart types for the same type of visual encoding, we might be able to draw some conclusions about human visual response to differences in that encoding, especially if certain trends in perception accuracy hold across multiple chart types.
+
+##ahd2125, Alan Du
+The main idea of this paper is to further investigate what impacts
+people's ability to accurate judge ratios of bar lengths against each
+other in a bar plot. In particular, the authors seem interested in
+probing the effect of "distractors" against other perceptual variables.
+
+1. Overall, I *really* liked the explicit writeup of the experimental
+questions that each eperiment is aimed at along with the figures
+demonstrating the different conditions. Having these laid out so
+explicitly made it super easy to follow th eexperimental logic (in many
+ways, I didn't even really need to read the "Method" section because the
+high-level idea was so obvious from the figures + the questions).
+2. The frequent comparisons to prior work (particularly Cleveland &
+McGill) made it easy to understand (1) what exactly is *new* about this
+paper vs previous results while also (2) lettings us sanity-check how
+well the results "line up" with previous work.
+
+Evaluating something like "the variability of adjacent data in a
+visualization affects their judgement accuracy" seems pretty tricky
+since it's such a broad hypothesis! For such a broad principle we'd want
+to test multiple specific instantiations where we precisely define
+"adjacent", "variability", and "judgement". For instance, let's say we
+want to take inspiration from this paper and compare two separate
+histograms from each otherfrom each other
+
+1. We'd start by trying by defining the task / application we want to
+get better at -- for instance, maybe we want to compare two different
+histograms of data.
+2. Based on the task, we'd come up with precise definitions of
+"adjacent", "variability", and "judgement" -- for instance, we can vary
+the distributionof data and ask which histogram hsa a higher quartile
+(for a randomly chosen quartile). Then the "judgement" is "which
+histogram has a higher quartile", the "adjacent" data is defined based
+on the distance to the true quartile, and the "variability" is hte
+variability in the CDF of the data.
+3. Based on these definitions, we'd want to come up with a specific
+hypothesis (e.g. increasing slope of the CDF makes histogram comparison
+harder/easier to do) and then parametrize a bunch of test cases.
+4. From there, I'd probably copy this paper's Mechanical Turk
+recruitment procedure to gather subjects.
+5. Hopefully based on (3) the statistical analysis would be
+straightforward.
