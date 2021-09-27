@@ -254,6 +254,6 @@ Step 3: Define research questions. What are the questions my/our experiments aim
 
 Step 4: Design experiments to answer the research questions defined in step 3. Consider the control variables and the experiment variables. Consider participants recruitment, experiment data collection and analysis methods. Consider potential confounding variables. Each experiment should be effective in answering the question. Since we want to answer the relationship between variability, data adjacency and judgement accuracy, it might be helpful to draw a matrix/table to determine how to limit the scope for each experiment. Conduct pilot experiments to help evaluate our design.
 
-Step 5: Analyze experiment data and report findings. Determine if the findings provide clear answers to the question. If yes, discuss the answers. If not, discuss why findings are ambiguous, and what further hypotheses might be raised and evaluated. 
+Step 5: Analyze experiment data and report findings. Determine if the findings provide clear answers to the question. If yes, discuss the answers. If no, discuss why findings are ambiguous, and what further hypotheses might be raised and investigated. 
 
 Step 6: State conclusion, discuss its impacts, limitations and future works. Since the given hypothesis is rather broad, it might have aspects not covered in the experiments and need future research. 
