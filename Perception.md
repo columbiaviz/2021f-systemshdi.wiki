@@ -146,7 +146,7 @@ The paper expands on Cleveland & McGill's work and further investigates the perc
 **Strong points about the writing quality**
 
 1. I really like the section where researchers highlight different questions they are trying to solve in each experiment. It's very effective for readers to evaluate the effectiveness of the experiment design and conclusions.
-2. be specific: what is strong, why?  Point to examples.
+2. The paper pays great attention to details such as the position of the dot in the initial Cleveland & McGill, which I wouldn't realize if researchers don't point out.
 
 **Evaluate the perceptual hypothesis:** "the variability of adjacent data in a visualization affects their judgment accuracy".
 
