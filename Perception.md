@@ -256,4 +256,4 @@ Step 4: Design experiments to answer the research questions defined in step 3. C
 
 Step 5: Analyze experiment data and report findings. Determine if the findings provide clear answers to the question. If yes, discuss the answers. If not, discuss why findings are ambiguous, and what further hypotheses might be raised and evaluated. 
 
-Step 6: State conclusion, discuss its impacts, limitations and future works. Since the given hypothesis is rather broad, it might have aspects not covered in the experiments and needed future research. 
+Step 6: State conclusion, discuss its impacts, limitations and future works. Since the given hypothesis is rather broad, it might have aspects not covered in the experiments and need future research. 
