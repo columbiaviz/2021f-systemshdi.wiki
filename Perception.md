@@ -227,3 +227,32 @@ Q3. To evaluate the perceptual hypothesis: "the variability of adjacent data in 
 2. To test how types of encoding impact perception of adjacent data, I would set up bar charts, line charts, dot plots, and etc with the same adjacent differences and see how having different encoding would change the perception (this is also to get at comparing points instead of length)
 3. Lastly to test how the number of information encoded impacts the perception of adjacent data. I would start with a plain bar chart, and add layers of information such as color and groups to see how this would change the overall accuracy of perception. 
 4. For testing, I think it makes sense to use within subject design since individual perceptions and chart-literacy would be different.
+
+
+## yt2448: YY Teng
+
+** State the hypotheses and comment **
+
+The paper hypothesizes that Cleveland & McGill’s classic bar charts perception findings - aligned bar charts are perceived more accurately than stacked bar charts -  were correct, but they failed to uncover the reasons behind their findings. In order to provide additional explanation to the original findings, the authors conducted four extended experiments and proposed additional hypotheses. 
+Advancing an existing important research is somewhat meaningful; however, it would be stronger if the research is further motivated by a data visualization problem or sub-problem unsolved by the original findings. 
+
+** two strong points about the writing quality **
+
+1. I appreciate the clear overall structure of the paper, using bullet points which correspond to subsection titles. For example, the four bullet points in “1 Introduction” section correspond to the findings from the four experiments respectively; and in the beginning of “3 Experiments” section, four bullet points outlining the experiments correspond to subsections on each experiment. The start of each experiment subsection is listed with three clearly defined questions. The structure enables reading by sequentially sections together, or by each experiment separately. 
+
+2. I applaud the authors’ honesty in their findings. When the results of the experiment do not yield clear answers to the question investigated, the authors are very humbly honest with their own work and clearly state the limitations. For example, page 4 “Discussion” subsection writes “Since we did not find a clear difference between short and tall distractors, we cannot determine whether distractors increase error by adding visual clutter or by interfering with the visual task.” 
+
+
+** steps and considerations you would use to evaluate the perceptual hypothesis:
+"the variability of adjacent data in a visualization affects their judgement accuracy". **
+
+Step 1: Define variability, adjacent data, and judgement accuracy. What are the parameters in each terminology? What are the quantitative measurements? Are there contextual differences in different data types or different visualization types? It might be helpful to narrow down to a more specific hypothesis. 
+Step 2: Research prior works on the topic. Understand their methods and findings. Question whether or not their methods and findings make sense? What are some of the confounding variables in their methods? What are some of the further questions yet to be answered?
+
+Step 3: Define research questions. What are the questions my/our experiments aim to answer? 
+
+Step 4: Design experiments to answer the research questions defined in step 3. Consider the control variables and the experiment variables. Consider participants recruitment, experiment data collection and analysis methods. Consider potential confounding variables. Each experiment should be effective in answering the question. Since we want to answer the relationship between variability, data adjacency and judgement accuracy, it might be helpful to draw a matrix/table to determine how to limit the scope for each experiment. Conduct pilot experiments to help evaluate our design.
+
+Step 5: Analyze experiment data and report findings. Determine if the findings provide clear answers to the question. If yes, discuss the answers. If not, discuss why findings are ambiguous, and what further hypotheses might be raised and evaluated. 
+
+Step 6: State conclusion, discuss its impacts, limitations and future works. Since the given hypothesis is rather broad, it might have aspects not covered in the experiments and needed future research. 
