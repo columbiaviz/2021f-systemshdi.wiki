@@ -150,7 +150,8 @@ The paper expands on Cleveland & McGill's work and further investigates the perc
 
 **Evaluate the perceptual hypothesis:** "the variability of adjacent data in a visualization affects their judgment accuracy".
 
-1. step 1...
+In the context of comparing heights of bar chart, the hypothesis means that the height of the bar next to the original tall bar will impact the accuracy of the comparison.
+
 2. step 2...
 3. etc...
 
