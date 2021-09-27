@@ -149,11 +149,12 @@ The paper expands on Cleveland & McGill's work and further investigates the perc
 2. The paper pays great attention to details such as the position of the dot in the initial Cleveland & McGill, which I wouldn't realize if researchers don't point out.
 
 **Evaluate the perceptual hypothesis:** "the variability of adjacent data in a visualization affects their judgment accuracy".
-
 In the context of comparing heights of bar chart, the hypothesis means that the height of the bar next to the original tall bar will impact the accuracy of the comparison.
 
-2. step 2...
-3. etc...
+1. The first step is to design the experiment: isolate the causes and reduce the impacts of other variables 
+2. Figure out the budget and how to recruit people to participate in our research
+3. Conduct the research and check the quality of the data
+4. If the quality of data doesn't match the requirement, then re-do the research or re-design the experiment
 
 ## hz2653 Hazel Zhu
 Q1:
