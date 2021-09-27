@@ -280,3 +280,24 @@ The authors hypothesized that Cleveland & McGill's study on bar chart estimation
 4. Design a study for each objective similar to those experiment from Talbot et al's paper
 5. Experiment: Split work according to variations in visualization-type, collect participants, perform comparative statistical analysis (for each variation, related factor, and bias), analyze results, and present findings.
 6. Like any research project, there is room for future work to follow up this experiment.
+
+## jat2164: Jeff Tao
+
+**Hypothesis**
+
+Talbot et al. extend the work of Cleveland & McGill (along with two partial replications in Heer & Bostock and Zacks et al.) to understand how different aspects of bar chart layout affect the viewer's perception of relative sizes of bars. This study seems to provide compelling evidence for the effects of certain layout choices on perception of relative size, and the authors make some recommendations on bar chart design from their results.
+
+**Two Strong Points**
+
+1. The authors make consistent comparisons against the three prior studies, highlighting where their results agree or disagree with the prior papers. In cases where they agree, this lends credence to their methodology and the soundness of their results. Reproducible results in science are good! In cases where they disagree, or where the prior studies did not investigate a particular detail, they add context and show how their methodology allows them to study a particular chart design aspect in isolation.
+2. The authors are meticulous in documenting their methodology and their rationale for why a particular method will allow them to isolate the effects of a given chart layout choice. They also go as far as to mention when they deemed Mechanical Turk results inadmissible. This could aid  both in reproduction of the results in this study and in the design of further studies.
+
+**Experimental Design: "the variability of adjacent data in a visualization affects their judgement accuracy"**
+
+I'm having trouble interpreting what this hypothesis means, but I believe it might be rephrased like "the degree of visual contrast between adjacent data in a visualization affects how accurately the viewer perceives their degree of difference". This sounds like a generalization of the study that was performed in Talbot et al. but abstracted over both visual encodings and chart types. There might be multiple ways of encoding differences in data, both in overall encoding layout (chart type) and visual features (marks). The combination of chart type and mark encoding matters: for example, pie charts and donut charts both encode part-to-whole proportional relationships as "size", but pie charts encode proportions in terms of area whereas donut charts encode proportion as arc length. Length is supposedly easier for humans to interpret accurately [citation needed]. Thus, we will probably need to conduct studies on multiple chart types for the same visual encoding.
+
+1. Determine the kind of visual contrast we're interested in studying. Some examples might include color (human color perception doesn't map neatly on to digital color spaces so this might be tricky to devise experiments for), size (rectangular dimension? area? stroke width?), angle/rotation, density (fill pattern), distance. Given that Talbot et al. conducted an entire study about the effects that different layouts can have on one particular combination of chart and encoding (bar chart, length), we should probably only attempt to target one of these encodings in a single study.
+2. For a mark encoding of interest, list all of the chart types to which it is applicable. "Adjacency" will mean something different depending on the chart type, and we will probably want to study different degrees of adjacency. 
+3. For a given chart/mark combination, we would need to devise an experiment to try to measure the accuracy of viewers in estimating the degree of difference between two data points vs. the ground truth difference. We would want to cover as many combinations of pairs of data point encodings across the domain of the encoding as possible (e.g. for hue we'll want to cover as much of the visible spectrum as is feasible).
+4. Conducting this experiment online via a service such as Mechanical Turk seems reasonable as long as we can get good sample coverage across the whole population. Color perception, for example, might be affected by age.
+5. After collecting results across multiple chart types for the same type of visual encoding, we might be able to draw some conclusions about human visual response to differences in that encoding, especially if certain trends in perception accuracy hold across multiple chart types.
