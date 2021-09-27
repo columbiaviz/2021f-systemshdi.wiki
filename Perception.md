@@ -236,7 +236,7 @@ Q3. To evaluate the perceptual hypothesis: "the variability of adjacent data in 
 The paper hypothesizes that Cleveland & McGill’s classic bar charts perception findings - aligned bar charts are perceived more accurately than stacked bar charts -  were correct, but they failed to uncover the reasons behind their findings. In order to provide additional explanation to the original findings, the authors conducted four extended experiments and proposed additional hypotheses. 
 Advancing an existing important research is somewhat meaningful; however, it would be stronger if the research is further motivated by a data visualization problem or sub-problem unsolved by the original findings. 
 
-**two strong points about the writing quality**
+**Two strong points about the writing quality**
 
 1. I appreciate the clear overall structure of the paper, using bullet points which correspond to subsection titles. For example, the four bullet points in “1 Introduction” section correspond to the findings from the four experiments respectively; and in the beginning of “3 Experiments” section, four bullet points outlining the experiments correspond to subsections on each experiment. The start of each experiment subsection is listed with three clearly defined questions. The structure enables reading by sequentially sections together, or by each experiment separately. 
 
