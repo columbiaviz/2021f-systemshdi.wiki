@@ -258,3 +258,24 @@ Step 4: Design experiments to answer the research questions defined in step 3. C
 Step 5: Analyze experiment data and report findings. Determine if the findings provide clear answers to the question. If yes, discuss the answers. If no, discuss why findings are ambiguous, and what further hypotheses might be raised and investigated. 
 
 Step 6: State conclusion, discuss its impacts, limitations and future works. Since the given hypothesis is rather broad, it might have aspects not covered in the experiments and need future research. 
+
+## cee2130: Carlos Eguiluz Rosas
+
+**Hypothesis + Meaning:**
+
+The authors hypothesized that Cleveland & McGill's study on bar chart estimation error can be further extended to examine why certain variations of bar chart designs could contribute to higher error in perceiving estimations. By identifying the key factors that contributed to higher or lower error-estimations, the authors were not only able to see how well their results held to those of Cleveland and McGill, but also provide a structural framework for how one should design and test a visualization's representation of data to minimize perceived error. 
+
+**Strong Points:**
+
+1. Rigorous methodology and statistical analysis performed to evaluate bar chart interpretation error for several cases (including those on bias) and followed by comprehensible discussions and visualizations.   
+
+2. Frequently referencing previous works in their discussions to justify their methodology, remove any confounding factors to focus on the contributing factors, and validate their results for each contributing effect.
+
+**Steps and considerations to evaluate the perceptual hypothesis: "The variability of adjacent data in a visualization affects their judgement accuracy".**
+
+1. Given the broadness of the perceptual hypothesis, I would first type to define some of the terms to this hypothesis (ex. variability, judgement accuracy) and then scope the research to one or a few types of visualizations that have similar or shared features (ex. scatterplots, line-graphs, time-series graphs). 
+2. Conduct literature review to see how previous studies measured or could be improved to measure accuracy for adjacent data in visualization. Note: This could be done before or after (3). 
+3. Since we're examining how variability of adjacent data affects accuracy from a perception point of view, I would list every known factor / variable (including confounding) that could attribute to how estimates are made based on the data's positioning for each visualization-type. As done in the study, I would also keep in mind of any perceived bias user might have for every visualization-type and add that to the experiment. 
+4. Design a study for each objective similar to those experiment from Talbot et al's paper
+5. Experiment: Split work according to variations in visualization-type, collect participants, perform comparative statistical analysis (for each variation, related factor, and bias), analyze results, and present findings.
+6. Like any research project, there is room for future work to follow up this experiment.
