@@ -44,3 +44,25 @@ As mentioned before in this review, the paper attempts (and succeeds) to model c
 The novelty of this paper is clear from the very beginning: seemingly for the first time, the authors are attempting to use psychological techniques in order to define and analyze how an individual’s background affects their interpretation of data, rather than assuming every user can perfectly understand data aside from their prior lives. The authors use a Bayesian cognition model in order to quantify and approximate these influences. Not only were the authors able to successfully model human cognition using their Bayesian approach, they were also able to get insight into how humans perceive and understand data; for instance, the results of their work implied that humans do not fully accept data as truth after viewing it.
 
 The only thing that concerns me about the class pace of writing is the deadline for the research project proposal. I have an idea of what type of project I want to conduct, but I am unsure of any topics that would be considered novel within the field. I am finding the proposal a little daunting, especially considering it is due at the end of next week. 
+
+## kg2949: Kevin Gao
+
+This work brings together well-founded ideas in another discipline (psychology)to visualization.  Why was this paper necessary?  (1-2 sentences)
+
+I would argue this paper was necessary because it provides a new perspective on how users interpret and digest visually presented information. 
+
+State the hypotheses and why it matters. (1-3 sentences)
+
+The hypothesis of this paper is that humans interpret data presentations according to a mechanism that resembles a Bayesian Inference model. 
+
+Write a concise summary of the paper, focusing on the novelty wrt 
+related work, the core technical idea, and the main implications of 
+their findings. (3+ sentences)
+
+The main novelty of this paper is that it establishes a Bayesian cognition model to predict/explain how people digest and interpret data presented visually, and presents a model for how people will update their beliefs after being presented with visual data. They run 3 experiments, the first establishing that a Bayesian model of cognition can be used to evaluate how people absorb visualization cognition. The second study evaluates differences in how elicitation methodology might affect how people report their priors and posteriors (and controls for several other variables, like how an individual might have different confidences or strength of prior beliefs based on personal experience) by controlling for data size and different subjects. Finally, they look to evaluating how the degree of one’s uncertainty might affect how one updates their beliefs.
+The paper suggests that individuals will update their beliefs after a data presentation in a manner that reflects a Bayesian model. This is important because it drills into the purpose of creating a visualization: to inform the viewer and transfer information. If the goal of a presentation is to inform or educate the viewer, then the visualization is only as effective as how well it is able to educate the viewer and how much the viewer actually absorbs from the information presented. It it worth noting their conclusion that updated beliefs after information is presented approximately follows a Bayesian distribution, since it offers a model and insight into how much impact a visualization may have. This model also offers insight into how to evaluate the effectiveness of novel visualization techniques compared to previous models, since it establishes a theoretical foundation for what to expect when evaluating performance. 
+
+Optional: comment on the pace of the class and, if applicable, 
+any potential remedies.
+I think the pacing of the class overall is fine right now, if a bit tight after Mondays since the response due on Monday has 5 days to complete whereas we have 2 days to complete the reading for Wednesday. So far the workload is manageable, and I’m both learning and enjoying the class a lot. 
+
