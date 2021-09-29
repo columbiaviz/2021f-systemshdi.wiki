@@ -148,3 +148,16 @@ State the hypotheses and why it matters. (1-3 sentences)
 
 Write a concise summary of the paper, focusing on the novelty wrt related work, the 
 core technical idea, and the main implications of their findings. (3 sentences)" 
+
+## awy2108: Alex Yao
+
+The motivation for this paper is very strong in that a confirmation of the model application could significantly affect the field. If the Bayesian inference behavior model provides strong explanations for user interpretations, many user interface studies could employ this model for evaluations. This paper is “necessary” to explore this possibility.
+
+The overall question investigated by this paper is well stated in the conclusion: “Can Bayesian inference be used to explain how people update their beliefs upon viewing a data presentation?” The paper poses some sub-hypotheses which investigate this behavior, specifically posed in 3 different experiments.
+
+First, the authors investigate how applicable a Bayesian model is for a simple experiment. They obtain the Bayesian priors and the posterior distribution by asking participants about the mode and subjective probability of their internal distributions. From the graphs, they find that most participants either overweight the data or overweight the prior, with only a small percentage close to the normative posterior.
+
+Second, the authors investigate the robustness of their results with respect to the elicitation techniques used. They evaluate four different elicitation techniques varying in the amount a participant has to provide a full distribution vs. small set of samples. 
+
+The last experiment explores the effect of different visualization alternatives, specifically the cross between Yes/No prior elicitation and Yes/No uncertainty visualization, on encouraging interpretations towards the Bayesian norm. The novelty of this work seems to be capturing existing natural priors within participants rather than inducing them in a controlled setting. The users in the study are assumed to already have priors, which the study attempts to capture for experiments. This introduces more confounding variables but also captures more realistic results.
+
