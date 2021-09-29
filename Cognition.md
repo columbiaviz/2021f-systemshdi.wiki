@@ -161,3 +161,20 @@ Second, the authors investigate the robustness of their results with respect to 
 
 The last experiment explores the effect of different visualization alternatives, specifically the cross between Yes/No prior elicitation and Yes/No uncertainty visualization, on encouraging interpretations towards the Bayesian norm. The novelty of this work seems to be capturing existing natural priors within participants rather than inducing them in a controlled setting. The users in the study are assumed to already have priors, which the study attempts to capture for experiments. This introduces more confounding variables but also captures more realistic results.
 
+## jat2164: Jeff Tao
+
+**Why was this paper necessary?**
+
+The authors emphasize that visualization design guidance does not accommodate the possibility that users are not perfectly rational, and that visualization techniques typically aim to minimize perceptual errors, assuming that the user will be able to internalize the data correctly. Meanwhile, in psychology, there is a more mature body of work concerning how subjects update their existing beliefs when given new information. Thus, the authors aim to improve the state of the art in visualization analysis by importing ideas about Bayesian inference from psychology.
+
+**Hypothesis**
+
+The authors hypothesize that users perform an approximate form of Bayesian inference when updating their beliefs from data in a visualization and test this via multiple experiments. The authors also compare multiple elicitation techniques, providing valuable methodological guidance to future Bayesian visualization studies. Finally, after observing Bayesian-irrational uncertainty inference, the authors hypothesize that uncertainty visualization will aid in reducing the effect of sample size insensitivity.
+
+**Summary**
+
+The paper is composed of three studies:
+
+1. To what degree does the Bayesian cognition model apply to data visualization? The authors compare subjects' posterior distributions to the ideal Bayesian posterior given their prior distribution. The authors find that individually, few subjects are "fully Bayesian", though they seem to exhibit "sample-based" Bayesian inference. In aggregate, the results closely approximate Bayesian inference, suggesting that people collectively infer more rationally.
+2. Does the approximate Bayesian inference result from (1) hold up under different elicitation techniques for prior/posterior probability distributions? The authors try four elicitation methods, and also introduce a second data set with a larger sample size than the one used in (1). The authors find no consistent trends between elicitation methods and exhibited degree of Bayesian inference. The authors do find strong evidence of sample size insensitivity in which subjects posterior uncertainty distributions are farther from the Bayesian ideal in the larger sample size data set compared to the smaller sample size data set.
+3. Will visualizing uncertainty reduce the sample size insensitivity effect? Was the insensitivity exaggerated by eliciting the subjects' prior distributions before showing them the data? The authors find that prior elicitation has a very small effect on Bayesian inference and that visualizing uncertainty via Hypothetical Outcome Plots reliably improved the observed degree of Bayesian inference.
