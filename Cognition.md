@@ -113,6 +113,14 @@ Q3: There are three studies in this paper:
 2.In the second study, authors use different dataset and elicitation techniques. Authors found out the conclusion drawn from study 1 hold in study 2 with changes in dataset and elicitation. They also found out sample size is not an important parameter.
 3.The last study itself is an application of the Bayesian model. It evaluates the different design of visualizations. In this case, the uncertainty of the presentation.  The result is surprising; it turns out that uncertainty in presentation is actually more effective.
 
+## sc4294: Shelly Cheng
+
+1. HCI is situated at the intersection of computer science, behavioral sciences, design, media studies, and several other fields of study. It’s critical to bring knowledge from other disciplines, such as psychology, into the study of human data interfaces. 
+
+2. The main hypothesis is the way people interpret data presentation is similar to the Bayesian cognitive model, and therefore, it can be used to help evaluate data presentations. The hypotheses can not only help data journalists better convey information via data visualizations, but also be applied to data analysis systems or even artificial intelligence. 
+
+3. The paper establishes a Bayesian cognition model to evaluate how users update their beliefs before and after a visualization and how to use the model to evaluate the effectiveness of a viz in promoting rational behaviors. As the paper suggests, few formal models exist for evaluating the impacts of users’ prior beliefs in data visualization interactions. This paper is an important step forward for viz research. 
+
 ## zl2891: Charlotte Li
 Q1. While both exploring evaluation methods for visualization designs (mostly on effective visual encodings and minimizing perceptual errors) and understanding the psychology of graphical comprehension (top down influences) are active areas of research, not much work has been done to answer the question of whether the effects of using visualizations to update users’ prior beliefs can be measured with a cognitive model. Hence, this paper fills a hole in our exploration of effectiveness of visualization designs, with a method from another discipline. 
 
@@ -122,13 +130,5 @@ Q3. In this paper, the authors provided a Bayesian cognitive model for understan
 1. Visualization cognition in real world settings can be understood as a Bayesian process, while people’s interpretation deviates from Bayesian predictions when encountering large sample size datasets. 
 2. A Bayesian model can be used for designers to better understand how different aspects of visualization might impact user interpretation and belief changes.
 3. A Bayesian model can also be used for evaluating how well different visualizations elicit rational understandings instead of trying to measure the accuracy of designs using specific questions. 
-
-## sc4294: Shelly Cheng
-
-1. HCI is situated at the intersection of computer science, behavioral sciences, design, media studies, and several other fields of study. It’s critical to bring knowledge from other disciplines, such as psychology, into the study of human data interfaces. 
-
-2. The main hypothesis is the way people interpret data presentation is similar to the Bayesian cognitive model, and therefore, it can be used to help evaluate data presentations. The hypotheses can not only help data journalists better convey information via data visualizations, but also be applied to data analysis systems or even artificial intelligence. 
-
-3. The paper establishes a Bayesian cognition model to evaluate how users update their beliefs before and after a visualization and how to use the model to evaluate the effectiveness of a viz in promoting rational behaviors. As the paper suggests, few formal models exist for evaluating the impacts of users’ prior beliefs in data visualization interactions. This paper is an important step forward for viz research. 
 
 
