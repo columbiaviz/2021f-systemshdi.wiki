@@ -122,3 +122,10 @@ Q3. In this paper, the authors provided a Bayesian cognitive model for understan
 1. Visualization cognition in real world settings can be understood as a Bayesian process, while people’s interpretation deviates from Bayesian predictions when encountering large sample size datasets. 
 2. A Bayesian model can be used for designers to better understand how different aspects of visualization might impact user interpretation and belief changes.
 3. A Bayesian model can also be used for evaluating how well different visualizations elicit rational understandings instead of trying to measure the accuracy of designs using specific questions. 
+
+## sc4294: Shelly Cheng
+
+1.	HCI is situated at the intersection of computer science, behavioral sciences, design, media studies, and several other fields of study. It’s critical to bring knowledge from other disciplines, such as psychology, into the study of human data interfaces. 
+2.	The main hypothesis is the way people interpret data presentation is similar to the Bayesian cognitive model, and therefore, it can be used to help evaluate data presentations. 
+3.	
+
