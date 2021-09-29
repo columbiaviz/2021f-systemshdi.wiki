@@ -131,7 +131,7 @@ Q3. In this paper, the authors provided a Bayesian cognitive model for understan
 
 3. The paper establishes a Bayesian cognition model to evaluate how users update their beliefs before and after a visualization and how to use the model to evaluate the effectiveness of a viz in promoting rational behaviors. As the paper suggests, few formal models exist for evaluating the impacts of users’ prior beliefs in data visualization interactions. This paper is an important step forward for viz research.
 
-### cab2299 : Ciaran Beckford
+## cab2299 : Ciaran Beckford
 
 This paper was necessary because it investigates how peoples’ already held beliefs can influence their interpretation of data visualizations and this phenomenon, while acknowledged in other work, has not been rigorously explored. 
 
