@@ -126,6 +126,8 @@ Q3. In this paper, the authors provided a Bayesian cognitive model for understan
 ## sc4294: Shelly Cheng
 
 1.	HCI is situated at the intersection of computer science, behavioral sciences, design, media studies, and several other fields of study. It’s critical to bring knowledge from other disciplines, such as psychology, into the study of human data interfaces. 
+
 2.	The main hypothesis is the way people interpret data presentation is similar to the Bayesian cognitive model, and therefore, it can be used to help evaluate data presentations. 
+
 3.	
 
