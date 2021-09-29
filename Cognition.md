@@ -125,9 +125,10 @@ Q3. In this paper, the authors provided a Bayesian cognitive model for understan
 
 ## sc4294: Shelly Cheng
 
-1.	HCI is situated at the intersection of computer science, behavioral sciences, design, media studies, and several other fields of study. It’s critical to bring knowledge from other disciplines, such as psychology, into the study of human data interfaces. 
+1. HCI is situated at the intersection of computer science, behavioral sciences, design, media studies, and several other fields of study. It’s critical to bring knowledge from other disciplines, such as psychology, into the study of human data interfaces. 
 
-2.	The main hypothesis is the way people interpret data presentation is similar to the Bayesian cognitive model, and therefore, it can be used to help evaluate data presentations. 
+2. The main hypothesis is the way people interpret data presentation is similar to the Bayesian cognitive model, and therefore, it can be used to help evaluate data presentations. The hypotheses can not only help data journalists better convey information via data visualizations, but also be applied to data analysis systems or even artificial intelligence. 
 
-3.	
+3. The paper establishes a Bayesian cognition model to evaluate how users update their beliefs before and after a visualization and how to use the model to evaluate the effectiveness of a viz in promoting rational behaviors. As the paper suggests, few formal models exist for evaluating the impacts of users’ prior beliefs in data visualization interactions. This paper is an important step forward for viz research. 
+
 
