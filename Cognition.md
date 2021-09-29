@@ -113,7 +113,7 @@ Q3: There are three studies in this paper:
 2.In the second study, authors use different dataset and elicitation techniques. Authors found out the conclusion drawn from study 1 hold in study 2 with changes in dataset and elicitation. They also found out sample size is not an important parameter.
 3.The last study itself is an application of the Bayesian model. It evaluates the different design of visualizations. In this case, the uncertainty of the presentation.  The result is surprising; it turns out that uncertainty in presentation is actually more effective.
 
-## zl2891:Charlotte Li
+## zl2891: Charlotte Li
 Q1. While both exploring evaluation methods for visualization designs (mostly on effective visual encodings and minimizing perceptual errors) and understanding the psychology of graphical comprehension (top down influences) are active areas of research, not much work has been done to answer the question of whether the effects of using visualizations to update users’ prior beliefs can be measured with a cognitive model. Hence, this paper fills a hole in our exploration of effectiveness of visualization designs, with a method from another discipline. 
 
 Q2. The authors hypothesize that Bayesian cognitive models can describe how people update their beliefs in response to presented data, and it also prescribes a normative framework for evaluating data presentation. This is important because it not only helps with understanding how lay-people consume data presentations and change their beliefs in contexts such as data journalism, but it also helps with decision making in the design process to produce visualizations that have desired impacts for developers and designers. 
