@@ -139,15 +139,6 @@ Kim et al. hypothesize that human cognition can be modeled as approximate Bayesi
 
 Kim et al. extend previous work in the cognitive Bayesian domain, such as Griffiths and Tenenbaum in “Optimal predictions in everyday cognition” where an aggregate of peoples’ evaluations aligned closely with the normative Bayesian posterior. Similarly, the authors’ are interested in the aggregate of peoples’ judgments with regards to data visualizations. The users, recruited through Amazon Mechanical Turk, performed proportional estimation sample-based tasks and gave confidence percentages in their answers which allowed the researchers to gather priors and posteriors from the users. In the aggregate with small sample-sized data, the subjects performed closely to the expected Bayesian distribution but diverged from the expected results in larger sample sizes. Nevertheless, the techniques and methodology that Kim et al. created and implemented from previous work lay out a clear path for future cognitive Bayesian studies. The authors’ Bayesian approach to modeling human cognition with regards to the users’ priors and posteriors directly impacts creators of visualizations as it allows them to quantify how people change their opinions based on new data. 
 
-## yt2448: YY Teng
-
-"This work brings together well-founded ideas in another discipline (psychology)
-to visualization.  Why was this paper necessary?  (1-2 sentences)
-
-State the hypotheses and why it matters. (1-3 sentences)
-
-Write a concise summary of the paper, focusing on the novelty wrt related work, the 
-core technical idea, and the main implications of their findings. (3 sentences)" 
 
 ## awy2108: Alex Yao
 
