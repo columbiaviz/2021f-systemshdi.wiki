@@ -31,6 +31,7 @@ Ask the following questions while readings
 * [[Perception]]
 * [[Cognition]]
 * [[Recommendation]]
+* [[Multiverse Analysis]]
 * [[Data models]]
 * [[Interfaces from a Data Perspective]]
 * [[Performance Overview]]
