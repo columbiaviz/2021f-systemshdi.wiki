@@ -155,3 +155,23 @@ Q4:
  - Sustitubaility: is this something that the target audience can achieve without too much effort, if so the recommendation may not be useful.
  - Interpretability: given a recommendation, why it is recommended, and is it something that users want?
  - Customization: how to incorporate the recommendation to must audiences, given sometimes they have different needs.
+
+## jat2164: Jeff Tao
+
+**Summary**
+
+The authors argue that data analysts do not necessarily know visualization best practices, and that existing chart selection mechanisms take the user too far out of their workflow. The main contribution of the Show Me paper is the ranking and default selection algorithm, which enables the user to quickly view *some* reasonable visualization of the data with minimal effort, along with an interface integration into Tableau to make these recommendations easily accessible to users. 
+
+**Evaluation**
+
+The authors opt for a passive study of existing users by collecting usage logs. In the present day, the power of this technique is that it gives real (non-artificial) usage information, potentially across a very large sample of the user base (many thousands or even millions of users). However, it seems that the collection on anonymized usage logs was less normalized in 2007, and the authors have to infer usage patterns from a mere 10 users. Furthermore, since the logs were explicitly requested from beta testers and active users identified by sales contacts, the usage logs skew heavily towards enthusiastic Tableau users.
+
+The evaluation of the Show Me feature can be significantly extended without performing a user study by collecting more, better data. The two main areas that could be improved are to collect data from a much wider segment of users (preferably thousands) to get a better idea of if the observed trends hold with a larger sample, especially by including users of more usage and expertise levels; and to enrich the collected data so that less post-hoc inference has to be done. The authors don't have direct measures of some of their quantities of interest (e.g. is a particular log line for Show Me or Show Me Alternatives?) and some quantities are only studied in aggregate (e.g. the authors observe the correctness of Automatic Marks as simply the ratio of mark changes to shelf changes, ignoring scenarios where marks might be changed much later as the user modifies their analysis). The logs collected in the application could be more directly correlated with preceding actions to get a better picture of actual user behavior without having to try to guess at it later from the numbers.
+
+**Reflection**
+
+The four systems assume very different users. Draco takes a highly formalized constraint specification because its goal is to act as a store of visualization knowledge that undergirds other recommendation tools, not to be used directly by data analysts. Lux aims to be integrated into the data science notebook workflow, enabling rapid visualization feedback for cleaning and transformation tasks on data frames, so it uses a programmatic interface that wraps the `pandas` API. The "intent" API allows the user to fix the fields of interest to see how the same data changes across transformation steps. Voyager and Show Me are similar as both use a system of shelves and recommendations based on the current view configuration. Voyager is more exploratory, focusing on a "browsing" interaction whereas Show Me is for targeted analysis in which the user already has some sense of what fields they want to visualize. The breadth of use cases and interfaces in these recommendation systems highlights that visualization recommendation is not a task in its own right, but rather a component that enhances other task workflows.
+
+**Efficacy**
+
+Related to the above, one of the most important factors in a recommendation system is its interface and that interface's suitability towards the workflow that it is intended for. It would be inappropriate for someone doing exploratory data analysis to write ASP code. Another factor, highlighted in both the Show Me and Lux papers, is that more experienced users often seek deeper customization of recommendations to better integrate the recommendation algorithm into their workflow.
