@@ -77,6 +77,8 @@ To mitigate user expertise background confounder, we might need to have a few (3
 
 6. Review data. Eliminate participants who did not follow study procedure correctly. For example, determine data unusable if a participant did not start the task with the instructed vague task and arrive at a solid finding. 
 
+There are disadvantages to controlled user study - the task types are limited because they are designated by experiment design. However, they provide more detailed and relevant insights than field study. 
+
 **Reflect on the 3 systems in A2, as well as ShowMe. How do the differences in their inputs reflect the underlying assumptions in these systems? What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this?**
 
 Different user expertise and tasks determine their different input techniques. However, the inputs are always incomplete one way or the other. The underlying assumptions try to complement user inputs. Each of the 3 systems and ShowMe cater to either a type of user technique or user task, enabling the particular inputs, and make assumptions to automate the rest in order to generate data representations. 
