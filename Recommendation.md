@@ -175,3 +175,21 @@ The four systems assume very different users. Draco takes a highly formalized co
 **Efficacy**
 
 Related to the above, one of the most important factors in a recommendation system is its interface and that interface's suitability towards the workflow that it is intended for. It would be inappropriate for someone doing exploratory data analysis to write ASP code. Another factor, highlighted in both the Show Me and Lux papers, is that more experienced users often seek deeper customization of recommendations to better integrate the recommendation algorithm into their workflow.
+
+## hz2653: Hazel Zhu
+
+Q1. The main problem of this paper is to design a system that improve the user experience of using systems of automatic presentation, especially when generating tables of views (small multiple displays). To solve this problem, Mackinlay et al. presents a series of user interface commands and defaults for both the experienced and the new users, taking advantage of VizQL language. 
+Q2. The paper highlights user experience as one of the focuses of the research. In the evaluation, there are mainly two ways of evaluating whether ShowMe has been providing effective experiences for the users: the informal feedback and the user interface logs.
+    - Informal feedback is gathered primarily through emails. However, this way of evaluating the user experience is based on the assumption that users who find ShowMe difficult to use will send a feedback, while it is reasonable to consider that such people, especially the new users, may simply give up using it when they have an unpleasant user experience. 
+    - The user interface log is similarly biased towards the experienced users. The authors claims that with respect to the log data, “although the number os users is modest, the amount of data collected is considerable”, this statement implies that those users are mostly proficient and active Tableau users, and their experience cannot represent all users.
+As such, I don’t think the evaluation in this paper is very effective in addressing its hypothesis.
+
+As extension to the experiment would be to conduct a user study that involves both the new users and the experienced users. Participants can be given tasks that range from simple to difficult, and the time taken to finish each task with and without using commands in ShowMe and ShowMe alternatives can be recorded. The participants would also be given a post-study interview to report on their experience of using ShowMe - how it helps to solve the task, whether they find it easy or difficult to use, and how can it be possibly improved. 
+
+Q3. Draco creates visualizations directly from SQL queries. Not only does it assume users to be familiar with SQL queries, but it also assumes that users know what they want to present as they have to express it with the queries constraints. Voyager is similar to ShowMe, which provides an interface that doesn’t require any technical knowledge. It allows users to change the fields of interest  and visual encodings very easily, so that they can both explore what they want to present and also present the information in a more subtle way. Lux assumes that users don’t focus on the visual encodings of the visualization, but rather on exploring data and observing new information: it allows high flexibility in processing the data, yet is rather restricted in permitting users to change the visual encodings. It also assumes its users to be familiar with python and pandas, which limits its target users to the programmers. 
+
+Q4:
+1. Robustness: whether the recommendation system can handle different types of datasets of varying sizes and dimensions 
+2. Expressiveness: whether the visualization generated from the recommendation system allows user’s intent to be expressed clearly and completely 
+3. Flexibility: whether the recommendation system can identify and adapt to different users’ needs 
+
