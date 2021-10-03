@@ -40,3 +40,35 @@ Q4. I think the primary factors that impact the efficacy of a recommendation sys
 2. expressiveness: restricting or relaxing the expressiveness of a recommendation system might change the usability of the system in that a more expressive system might be more useful for a user well versed in the visualization area when it might be a steep learning curve for new users.
 3. adaptability: since recommendation systems also largely depend on the data structure of the underlying data, adapting to different concepts of data relations might also be helpful for a versatile system.
 I think because the recommendation can be vastly different based on the user, modeling the efficacy of a system might still depend on user studies more.
+
+
+## yt2448: YY Teng
+
+**Summarize the problem and their technical approach towards recommendation.**
+
+Visual automation is difficult because users have vague and evolving tasks during data analysis. Due to the open challenge for the system to infer vague user tasks, current systems support user search for graphic presentations; however, user experience is not yet addressed. 
+The technical approach is a user interface that integrates commands and automated presentations, scaffolded upon the existing VizQL language. 
+
+**Describe why the eval was (or was not) appropriate for the paper's hypothesis and technique.**
+
+The paper initially hypothesized that ShowMe, interface integrated commands and automatic defaults, could support user search for graphic presentations while their data analysis tasks are vague and evolving. The evaluation did not directly respond to this question, because the quantitative data (the log) did not reveal user tasks. The informal feedback to some degree addressed the user task question, which finds that users did not primarily use ShowMe for exploratory data analysis, instead, for testing and training. It shows that users are using ShowMe in tasks other than the hypothesis intended. Therefore, evaluation on such usage does not directly answer the hypothesis. 
+This research is conducted by Tableau for Tableau. There are unique advantages and disadvantages to its evaluation. The advantage is that the new interface gets deployed to their commercial product and gets to be evaluated in real-world fields by real users. The disadvantage is the lack of control and lack of detailed data during evaluation. As the authors already mentioned in the paper, there are a few issues on collecting detailed logs due to user data privacy issues. The evaluation could not reveal specific user tasks, and could not have a contextual understanding of why/how ShowMe is used in each case. 
+
+**Plan an extension to the experiments that would make the eval stronger. **
+
+Conduct a controlled user study. 
+Recruitment: 20+ users, including both new and skilled users, as stated in the hypothesis.
+Procedure:
+Pre-study questionnaire to determine their data analysis background and experience with Tableau. 
+Training task, for setting baseline data, and for basic training on the interface.
+Study Tasks: Give participants data exploratory analysis tasks, for example, similar to our A2 assignment, “use aircraft bird strike database, find an interesting trend”.
+To mitigate user expertise background confounder, we might need to have a few (3+) tasks that are different in database categories. This can be a within participant design. For each participant, they might be skilled in one type of database, but not another. 
+Collect data on participant actions throughout their analysis. There are a few ways to do this: a) quantitative: record system input logs; b) quantitative: track eye movements on screen; c) qualitative: talk out loud their thoughts, specifically how their vague tasks evolve and why they choose each input. At least one quantitative and one qualitative measure are necessary for this study. 
+Exit interview assesses how users find ShowMe useful. (qualitative)
+Review data. Eliminate participants who did not follow study procedure correctly. For example, determine data unusable if a participant did not start the task with the instructed vague task and arrive at a solid finding. 
+
+**Reflect on the 3 systems in A2, as well as ShowMe. How do the differences in their inputs reflect the underlying assumptions in these systems? What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this? **
+
+Different user expertise and tasks determine their different input techniques. However, the inputs are always incomplete one way or the other. The underlying assumptions try to complement user inputs. Each of the 3 systems and ShowMe cater to either a type of user technique or user task, enabling the particular inputs, and make assumptions to automate the rest in order to generate data representations. 
+The primary factors that affect the efficacy is the level of complementary between user inputs and system assumptions. If there is more gap between user inputs and system’s confidence in filling in assumptions, the output automated representation would be more variant and less likely to be useful. If there is less of a gap, the efficacy would be better. The model could, first, categorize user types by input techniques, task types, and system assumption categories; then, evaluate the percentage of user inputs + system assumption confidence. If the percentage is high, the efficacy is likely to be high.  
+
