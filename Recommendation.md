@@ -87,3 +87,22 @@ The primary factors that affect the efficacy is the level of complementary betwe
 
 The model could, first, categorize user types by input techniques, task types, and system assumption categories; then, evaluate the percentage of user inputs + system assumption confidence. If the percentage is high, the efficacy is likely to be high.  
 
+## sl4922: Su Li
+- With the difficulty to understand the user's visual analysis task, Mackinlay et al. presents Show Me to address the need for automatic presentation of data for users of different skill levels in order to recommend views for users. Based on user selected Data and data types, Show Me would suggest list of different charts for the user to select and allow users to add more detail by changing Mark's shape, text, color and size.
+
+- Given that the users of Tableau are paid business user, I find the evaluations are appropriate with spaces to improve
+
+  1. Informal feedback provides useful information if the information can be extracted. Since the primary source of informal feedback is emails, it is hard to extract useful information at large scale. Therefore, the better way is to have a report system for users to report/give feedback. For example, previously a user would report "Show Me is not recommending the things I want" through email. In the report system, the user will be prompted to answer "is the system recommending the unrelated data? or is the chart type inappropriate? or is the mark type inappropriate? What is the chart/information you are looking for?" with options to choose. In this way, the collected data can be used to evaluate.
+
+  2. Currently the user logs sample is very small, with a bias toward skilled users. There is currently no data showing Show Me is effective among new users. Tableau should collect logs from new users by (maybe, just my guess)distributing a free community version with higher privilege to collect user data. These data can be used to analyze in the same way as Mackinlay et al. did with the collected log in section 7.3.
+
+- Show Me's input is user selected data type, and marks (through UI).
+
+  Draco's input is data definition(data type, data size, aggregation) and query constraint.
+
+  Voyager can have no input(related views) or user selected data (specified view).
+
+  Show Me and Voyager both assume 1. user may not be experienced 2. users may not be very familiar with the data(Show me can start suggestions with one field and voyager can start without user input). They can be used to explore and find patterns in the data. Draco assumes the user is aware of the pattern and is looking for a proper presentation. Therefore Draco should be used for present.
+
+- There are two primary factors: understanding of the task and understanding of the data. The former ensures the system knows the users' need and the latter ensures the recommendation based on the need is correct. Understanding of the task itself is hard since usually the user does not have a clear definition of the task when they start using the tool(Mackinlay et al. also mentioned it in the paper). Brehmer's multi-level typology can be used to model and classify the task. In terms of the data, data can be categorized into several different types. Mackinlay et al. ("categorical" and "quantitative") and Stolte et al.("nominal" and "quantitative") both use different classification for data and modeled graphs into different categories based on the input data type of the chart.
+
