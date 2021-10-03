@@ -133,3 +133,25 @@ I would suggest a more robust user study. Gather more users -- perhaps using pow
 All four recommendation systems assume different users. For example, users of Lux need to be able to program in Python to have Lux recommend some visualizations. Whereas Voyager has a UI layout more similar to that of Tableau and does not require any user programming for the system to recommend visualizations. ShowMe by their user study tends to have more skilled users using their system possibly suggesting a high skill bar to use it. 
 
 Many factors affect the efficacy of a recommendation system. The algorithm behind the system must be robust and rigorous enough to handle different types of datasets. The system needs to be able to identify ideal visualizations based on the data. Finally, a good system should have an optional tutorial so the user knows how to take advantage of the system and put the system in the right place to produce the best-suggested visualizations. A more precise efficacy could be calculated by doing an analysis on how many times the user selects the first recommended chart versus second and third, and so on. 
+
+## hp2565: Haoran Pu
+
+Q1: User experience veries drastically for users' proficiency of graphical fields: a functionality is unlikely to be used if the user is unsure about it. With those in mind, ShowMe tries to tackle this problem by incorporating an automatic graphic representation interface so that users are not overwhelmed by the choice of graphics while staying in the flow of data analysis.
+
+Q2: There are at least two jarring aspects in the evaluation process:
+ - The informal feedback observeriation is deviating from the hypothesis they claimed: the most positive feedback are mostly from the Tableau community where that feedback is more likely from those who are already proficient with Tableau. If this is the case, the claim in the informal feedback section can hardly justify the claim of user-friendly.
+ - The data collection section is, although not directly wrong to hypothesis evaluation, risking the Tableau users' own privacy: they use anonymity and they cannot distinguish the person as the claim to assure readers that the subject's privacy is protected, while in reality there are multiple papers suggesting this is far below the optimal: anonymity data can still reveal certain users pattern and so making them susceptible to malicious attack.
+
+Q3: In other to thoroughly validate that heuristics are making an impact, I would like to perform 40 users within experimental design where 40 individuals are under two category: expert and Tableau newe-incomers. During the experiment, they play with Tableau and record the corresponding measures described in 7.3. Then, with appropriate statistical test (ANOVA), at least we can argue at least the claim is validated with strong evidence rather than an informal assurance.
+
+Q4: 
+
+ - Draco: I believe the main difference here is Draco's main target is not for designing a recommendation (it's a byproduct of SVM) but rather specifying a formal language where input is the user's constraint and visual encoding so that the recommendation system is achievable via computation inference.
+ - Data Voyager and Showme: Although the whole user experience is extremely close to Tableau (even interface-wise and input-wise), there are still differences where Showme's main focus is applying visualization as an effective communicative tool (using heuristics to support users to do so) while data Voyager has a higher focus on insight exploration and generation. (Sometimes the layout is messy but if one evaluates all the charts, there is high likelihood he or she can infer something)  
+ - Lux: The data manipulation properties show it distinction clearly from the other product: such recommendation system is highly specialized in data exploration and feature engineering phase, which is highly essential for the final visualization and statistical analysis specialized by Voyager and Showme.
+
+- Q5: Given recommendation is reasoning-based, I would say the following properties are some starting points:
+ 
+ - Sustitubaility: is this something that the target audience can achieve without too much effort, if so the recommendation may not be useful.
+ - Interpretability: given a recommendation, why it is recommended, and is it something that users want?
+ - Customization: how to incorporate the recommendation to must audiences, given sometimes they have different needs.
