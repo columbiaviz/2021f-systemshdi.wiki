@@ -179,6 +179,7 @@ Related to the above, one of the most important factors in a recommendation syst
 ## hz2653: Hazel Zhu
 
 Q1. The main problem of this paper is to design a system that improve the user experience of using systems of automatic presentation, especially when generating tables of views (small multiple displays). To solve this problem, Mackinlay et al. presents a series of user interface commands and defaults for both the experienced and the new users, taking advantage of VizQL language. 
+
 Q2. The paper highlights user experience as one of the focuses of the research. In the evaluation, there are mainly two ways of evaluating whether ShowMe has been providing effective experiences for the users: the informal feedback and the user interface logs.
     - Informal feedback is gathered primarily through emails. However, this way of evaluating the user experience is based on the assumption that users who find ShowMe difficult to use will send a feedback, while it is reasonable to consider that such people, especially the new users, may simply give up using it when they have an unpleasant user experience. 
     - The user interface log is similarly biased towards the experienced users. The authors claims that with respect to the log data, “although the number os users is modest, the amount of data collected is considerable”, this statement implies that those users are mostly proficient and active Tableau users, and their experience cannot represent all users.
