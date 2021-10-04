@@ -237,3 +237,43 @@ Is there a way to model this? (1-3 sentences)
 Looking at visualization recommendation systems specifically, I would argue that the effectiveness of a recommender system has two criteria: Firstly, it must help the analyst find meaningful insights in their data. Secondly, it must create visualizations that are effective in presenting information extant in the data. 
 
 
+## cee2130: Carlos Eguiluz Rosas
+
+
+**Problem and Technical Approach**
+
+
+There's a sizable populous of data analysts that struggle with designing effective chart presentations, particularly with how to start the design process of translating an idea from pen to paper. Aware of this growing issue, the authors created graphical components/commands - namely "Automatic Marks", "Add to Sheet", "Show Me" and "Show Me Alternatives" - that aim to not only provide the users with an auto-generated selection of curated chart presentations and encodings but also highlight what types of material (i.e. measures and dimensions) are need to construct a desired presentation in an effort to teach them the steps in constructing views.
+
+
+**Was the evaluation appropriate for hypothesis and technique?**
+
+
+Appropriate:
+- Testing the features within your company is a good step towards validating and improving the product before it gets released into production.
+- Segmenting the test user population by skill level is good for analyzing how certain communities leverage a feature according to some metrics.
+- Analyzing the users' activity logs to gain a better and deeper (aggregate) understanding of what the user constructs, how frequent, and any notable patterns
+
+
+Inappropriate:
+- A chunk of the evaluation dealt with analyzing user activity logs for activities that the authors had no control over and had no contextual knowledge of.
+- Activity log only recorded activity pertaining to "very active" users and gives no additional information on the user's skill level.
+- No study was conducted on the design + placement of the added features to the user interface. It's possible that these properties could've affected usage.
+
+
+**Extension to make evaluation stronger**
+- Controlled study where the users are tasked to explore, draw insights, and/or answer a given problem so that the activity log can be aligned to a specific set of tasks.
+- Include participants from all skill levels and log their activity for better-segmented analysis
+- Within the same experiment, reposition and/or redesign the features to test which feature design is best for users based on several KPIs (e.g. time, clicks, etc).
+
+
+**System Reflection**
+- Draco: Based on my experience with the official web editor, Draco assumes the user has an idea of which measures and dimensions to use along with their encodings and type as specified in the text output. Draco, to some degree, will take that information to output a set of varied charts.
+- Voyager: Voyager initially assumes the user would like to explore a dataset or chart, which the user could've transformed beforehand or not. It then assumes the user would dig deeper into the chart by varying its representation and including additional fields and filters onto it.
+- Lux: Lux assumes the user has or has yet to specify an intent (i.e. column field) worth exploring. With no intent, Lux will try its best to recommend chart presentations based on the fields and their datatypes; the goal being the user gets closer to specifying an intent. With one or more specified intents, Lux's recommendations become more curated.
+- ShowMe: ShowMe assumes either the user wants to explore a chart presentation (or variation) based on the present subsetted and transformed data, or the user is unaware of how to create a presentation so it shows them the required measures and dimensions needed to do so.
+
+
+**Primary factors affecting the efficacy of recommendation system**
+- In my opinion, efficacy is primarily affected by the set of fields/inputs the user wishes to explore and the degree to which the user knows what they want to create/explore. The former's effect on efficacy could be modeled by seeing which fields leads to quicker and/or better visualizations. The latter's effect could be modeled if the user were given a general task of generating insights and interviewing the user on their design process.
+
