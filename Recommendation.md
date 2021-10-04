@@ -303,3 +303,23 @@ Some primary factors affecting the efficacy of a recommendation system are:
 Specificity of user input - Some recommendation systems like Draco require more in depth detailing of constraints, while others like ShowMe can just rely on dragging a set of fields into a function.
 Recommendation output - How many plots are output? Are there multiple potential results given, or is there a single “optimal” recommendation?
 Publishability - Does the recommendation aspect integrate into a larger vis system? Some standalone recommendation systems do not have complete functionality in the data vis process, and users may need to find more comprehensive tools after. 
+
+## sc4294: Shelly Cheng 
+
+**Summarize the problem and their technical approach towards recommendation.**
+
+Few users have the skills to design effective graphical presentations of information, therefore, researches designed Show Me, a visual analysis systems that automatically present data using the best practices of graphic design inside Tableau.
+
+Let's assess the paper's evaluation.
+
+* Describe why the eval was (or was not) appropriate for the paper's hypothesis
+  and technique.
+* Plan an extension to the experiments that would make the eval stronger.  
+  Be specific,  For instance if you suggest "do a user study", describe the 
+  experiment and task design!
+
+Reflect on the 3 systems in A2, as well as ShowMe.  How do the differences in their
+inputs reflect the underlying assumptions in these systems? 
+
+What are the primary factors that affect the efficacy of a recommendation system?
+Is there a way to model this? (1-3 sentences)
