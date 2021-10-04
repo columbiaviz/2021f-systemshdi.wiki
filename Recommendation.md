@@ -326,4 +326,4 @@ Draco treats design principles as a set of logic and attempts to help users to i
 
 **5. What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this?**
 
-All the viz recommendation systems we've discussed in A2 or Show Me have different purposes, so it's hard for me to think about how to model it collectively. 
+All the viz recommendation systems we've discussed in A2 or Show Me have different purposes, so it's hard for me to think about how to model it collectively. As long as they provide effective "recommendations" based on the problem they are trying to solve, that's efficacy to me.
