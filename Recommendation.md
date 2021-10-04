@@ -289,3 +289,17 @@ Draco takes in a bunch of query and encoding constraints, Lux takes in a given b
 
 In my opinion, a recommendation system is good if it can quickly list recommendations, requires as little as programming as possible from users, can correctly tease out key insights from data, and gives good guiding principles and visualizations if a user does not currently know what task they are undertaking. Given the past few papers, using machine learning in recommendation systems seems like an obvious solution to tease out key insights / good visualizations for users based on what the data is structured like, but it was only mentioned briefly in this current Show Me paper. A good way to test a recommendation system for these aspects is to use a good randomized control user study.
 
+## awy2108: Alex Yao
+
+Show Me is a set of tools provided in Tableau which targets the user experience aspect of automatic presentation. The purpose of these tools is to accommodate varying skill levels by producing helpful automatic vis recommendations. These tools are the automatic marks, a command to add a single field to a view, and a pair of commands to automatically recommend vis options from a set of fields.
+
+The evaluation was not very convincing in that most trials were based just on informal feedback and usage logs. The purpose of this paper is to target the user experience, but most of the evaluation is stating that their tool is modestly used by actual users, without investigating the how.
+
+One experiment that could be done to make the evaluation stronger is an isolated study of Automatic Marks. Acquire a large set of test subjects who are considered “Skilled Users” perhaps by number of hours logged in Tableau. Have them generate graphs with marks, without using the automatic marks tool. Compare the results with the automatic results and determine how similar the automatic marks are to the skilled user visualizations.
+
+One of the major defining differences I see in these systems is a “constructive” vs. “eliminative” approach to recommendations. On one hand, there are systems which rely on the user having knowledge of what they want to see (e.g. Draco). The user specifies constraints and desired encodings, and the tool constructs visualizations to optimally fulfill them. On the other hand, there are recommendation systems that take in data and decide what the user should want to see (e.g. ShowMe, Lux). These systems do not rely on user input on the desired visualization, and instead speculate directly on raw data what the correct vis should be.
+
+Some primary factors affecting the efficacy of a recommendation system are:
+Specificity of user input - Some recommendation systems like Draco require more in depth detailing of constraints, while others like ShowMe can just rely on dragging a set of fields into a function.
+Recommendation output - How many plots are output? Are there multiple potential results given, or is there a single “optimal” recommendation?
+Publishability - Does the recommendation aspect integrate into a larger vis system? Some standalone recommendation systems do not have complete functionality in the data vis process, and users may need to find more comprehensive tools after. 
