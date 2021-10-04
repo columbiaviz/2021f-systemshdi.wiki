@@ -308,7 +308,7 @@ Publishability - Does the recommendation aspect integrate into a larger vis syst
 
 **Summarize the problem and their technical approach towards recommendation.**
 
-Few users have the skills to design effective graphical presentations of information, therefore, researches designed Show Me, a visual analysis systems that automatically present data using the best practices of graphic design inside Tableau.
+Few users have the skills to design effective graphical presentations of information, therefore, researchers designed Show Me, a visual analysis system that automatically presents data using the best practices of graphic design inside Tableau.
 
 Let's assess the paper's evaluation.
 
