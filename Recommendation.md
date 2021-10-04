@@ -314,16 +314,66 @@ Few users have the skills to design effective graphical presentations of informa
 **2. Describe why the eval was (or was not) appropriate for the paper's hypothesis**
   **and technique.**
 
-Since Tableau is a commercial product, a lot of data needed for effective user analysis is missing in the eval part due to privacy. I even disagree with parts of the paper's eval. For example, if users didn't update show me means that they were fine with the features. But show me is a new feature, users don't update the feature bc they might not be aware of these new features.
+Since Tableau is a commercial product, a lot of data needed for effective user analysis is missing in the eval part due to privacy. 
 
-**3. Plan an extension to the experiments that would make the eval stronger. Be specific,  For instance, if you suggest "do a user study", describe the experiment and task design!**
+**3. Plan an extension to the experiments that would make the eval stronger. Be specific,  For instance if you suggest "do a user study", describe the experiment and task design!**
 
-To effective prove the results, some A/B testing is needed to check whether show me bring more effective changes to users' workflow
+Experiment
 
 **4. Reflect on the 3 systems in A2, as well as ShowMe.  How do the differences in their inputs reflect the underlying assumptions in these systems?**
 
-Draco treats design principles as a set of logic and attempts to help users to implement consistent design principles via APS, while Show Me treats effective design principles as a knowledge lacking among most users and wants to automatically apply the knowledge for users. Lux and Voyager are less about design principles, more about how to help users to identify the information they needed. 
+**5. What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this? (1-3 sentences)**
 
-**5. What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this?**
+## ahd2125, Alan Du
+The key idea behind this paper is to introduce a UI for automatically
+suggesting plots in Tableau. The basic idea is to have a bunch of
+high-level shortcuts where Tableau will try and automatically infer the
+"right" thing to do (e.g. the user can add a variable to a sheet,
+letting Tableau choose the right encoding variable, or they can look at
+show alternative visualizations). The paper was definitely geared
+towards the UI affordances and was pretty light on *how* the shortcuts
+were actually implemented, but from what I gathered they exploit the
+basically have a bunch of heuristics (e.g. "time should be on the X
+axis") about how different type sof variables should be encoded and then
+can automatically search trhough a bunch of options for "good"
+visualizations that satisfy these heuristics.
 
-All the viz recommendation systems we've discussed in A2 or Show Me have different purposes, so it's hard for me to think about how to model it collectively. As long as they provide effective "recommendations" based on the problem they are trying to solve, that's efficacy to me.
+- The qualitive impression of "this is a useful feature that customers
+  pay for" was nice to report, but I found the UI logging a little
+  unconvincing (although understandable given privacy limitations). 17
+  users just isn't really that much, and so it's unclear whether hte
+  conclusions (e.g. that "Automatic Marks" generally works but
+  "AddToSheet" isnot being used much) generalize. Especially given how
+  much of the paper was devoted "Add to Sheet" (and how I think a lot of
+  Automatic Marks was actually in the original Polaris paper), the lack
+  of attention on the lack of AddToSheet usage was strange.
+- One obvious extension on the "Automatic Marks" analysis would be to
+  try and dive and figure out *when* users are choosing to
+  manually select marks instead (e.g. are there common failure where we
+  can fix the heuristics?). This might be hard to parse from user logs
+  alone (although it depends on how much  info is being logged), so I
+  would probably do a laboratory experiment: make a special build of
+  Tableau that includes tons of telemetry/logging and then recruit a
+  bunch of analysts to analyze some data. I would probably also have a
+  talk aloud, and with possible interruptions to ask the analyst to
+  explain *why* they are choosing different marks whenever that happens.
+
+Draco is very obviously meant for an expert user who has the time to
+learn the ASP syntax and mental model to generate recommendations (or
+more likely, a developer of some tool who can translate high-level user
+intent into the constraints) or who has very specific/precise desires
+(e.g. to encode complicated soft constraints), while ShowMe seems to be
+for a more naive user who might have domain expertise but doesn't have
+much knowledge about data visualization or plotting (as evidenced by its
+super high-level functionality and inability to probe the internals).
+Lux is similar to ShowMe -- it only let syou specify high-level things
+(like "intentions" or filters) that don't provide a lot of precision.
+
+Factors for the efficacy of recommendation systems:
+- Input expressivity: how precisely can the user express their desires /
+  goals to the system? How easy it this to do?
+- Utility: are the recommendations that the system generally
+  useful or are they totally wrong?
+- Extensibility: can a user quickly iterate on the system's
+  recommendations (e.g. either by refining their query or by jumping off
+  and tweaking the system's recommendation themselves)?
