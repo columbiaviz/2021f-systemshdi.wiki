@@ -320,7 +320,6 @@ Since Tableau is a commercial product, a lot of data needed for effective user a
 
 Experiment
 
-
-**4. Reflect on the 3 systems in A2, as well as ShowMe.  How do the differences in their inputs reflect the underlying assumptions in these systems? **
+**4. Reflect on the 3 systems in A2, as well as ShowMe.  How do the differences in their inputs reflect the underlying assumptions in these systems?**
 
 **5. What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this? (1-3 sentences)**
