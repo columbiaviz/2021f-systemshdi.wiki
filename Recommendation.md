@@ -194,3 +194,14 @@ Q4:
 2. Expressiveness: whether the visualization generated from the recommendation system allows user’s intent to be expressed clearly and completely 
 3. Flexibility: whether the recommendation system can identify and adapt to different users’ needs 
 
+## cc4651: Chuhui Chen
+
+Q1: the paper introduces a recommendation system that builds good default visualization. The automation is based on the two properties:Automatic Marks and Fields. Automatic Marks based on the property of the data fields such as data type, data role and data interpretation. 
+
+Q2: The evaluation is not appropriate for the hypothesis and technique. First of all, authors can only identify users by their user id. Which is not guaranteed to be a simple user. Multiple users might share the same computer, where a mix of new users and skilled users identified as one user. Authors claim Show Me is designed for both new users and skilled users; Yet, 
+
+Interviewing tableau users seems a legit extension. Asking users the reason they choose to use or not user Show Me and Show Me Alternatives,how long they have been using Tableau, what features they usually use, and the purpose of using Show Me will strengthen the argument. If we can get a brief description of the datasets it would be even better. We can categorize the datasets and summarize user behavior in each category. 
+
+Q3: Lux assumes users are familiar with pandas since the visualization is done on data-frame. Users are allowed to reprocess the data and see the result directly. Voyager has all possible setting in displayed, where users only need to drag the corresponding item to the fields. Show Me is more powerful since tableau incorporates it within its system. So not only giving suggestions, users are also free to manipulate the formula related to each column. Draco assumes visualization can be divided into several parts, So it uses constraints to categorize visualization.
+
+Q4: A good recommendation should always work around the user's task and data. Based on the task and data, different char is preferred. For example, a line chart is preferred if there is a continuous relationship on a large set of data points over the bar chart. Considering the amount of task and datasets in the real world, a detailed classification on the datasets and user task will require a tremendous amount of data which I don't think is possible. 
