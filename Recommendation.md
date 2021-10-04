@@ -318,9 +318,10 @@ Since Tableau is a commercial product, a lot of data needed for effective user a
 
 **3. Plan an extension to the experiments that would make the eval stronger. Be specific,  For instance, if you suggest "do a user study", describe the experiment and task design!**
 
-To effective prove the results, some A/B testing is needed to check whether show me bring more effective changes to users' work flow
+To effective prove the results, some A/B testing is needed to check whether show me bring more effective changes to users' workflow
 
 **4. Reflect on the 3 systems in A2, as well as ShowMe.  How do the differences in their inputs reflect the underlying assumptions in these systems?**
 
-
 Draco treats design principles as a set of logic and attempts to help users to implement consistent design principles via APS, while Show Me treats effective design principles as a knowledge lacking among most users and wants to automatically apply the knowledge for users. Lux and Voyager are less about design principles, more about how to help users to identify the information they needed. 
+
+**5. What are the primary factors that affect the efficacy of a recommendation system? Is there a way to model this? (1-3 sentences)**
