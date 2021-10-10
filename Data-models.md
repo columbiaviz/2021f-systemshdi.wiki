@@ -11,13 +11,16 @@ Use the following template and add your review at the bottom of the page.
 ```
 ## YOUR UNI: YOUR NAME
 
+
+What is a data model?  
+
+What is an example of data today that would benefit from a different 
+data model than those discussed in the paper?  
+How is it (or how should it be) queried?
+
+
 What makes non-relational models (such as JSON or graphs) challenging to support?
-
-What is an example of a non-relational model used today? What tasks is it used for, and
-how is it queried?
-
-What is a data model?  Are there data today that require different data models 
-than those discussed in the paper?  (2-3 sentences)
+What are its benefits?
 
 How does the underlying data model affect the data interface design (such as
 its expressiveness, interaction design, task-appropriateness) and/or the 
