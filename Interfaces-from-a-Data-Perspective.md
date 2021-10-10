@@ -21,6 +21,11 @@ Detailed review: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
 
 
+The required reading was limited to simple charts and argues that 
+the visual specification is precisely a query plan.  Pick and describe 
+a modern interactive data interface (e.g., a notebook, dashboard, labeling 
+interface, a product).  To what extent does the argument hold for it? 
+Where is the boundary between database functionality and the interface?
 
 ```
 
