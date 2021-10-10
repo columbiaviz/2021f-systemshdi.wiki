@@ -11,6 +11,11 @@ Use the following template and add your review at the bottom of the page.
 ```
 ## YOUR UNI: YOUR NAME
 
+What makes non-relational models (such as JSON or graphs) challenging to support?
+
+What is an example of a non-relational model used today? What tasks is it used for, and
+how is it queried?
+
 What is a data model?  Are there data today that require different data models 
 than those discussed in the paper?  (2-3 sentences)
 
