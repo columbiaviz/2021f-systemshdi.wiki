@@ -76,6 +76,7 @@ One reason why it might be difficult to support non-relational models is due to 
 How does the underlying data model affect the data interface design (such as
 its expressiveness, interaction design, task-appropriateness) and/or the 
 interface's underlying language?  Construct an example to illustrate your point.
+
 The underlying data model (and storage/physical data assumptions) can dictate the data interface design based on what is actually possible or feasible given  the underlying implementation. For example, in the example noted in the reading for IMS), if the underlying data were to be stored in a hash, then one might not be able to find larger/smaller values for a value easily. Similarly, if data were to be stored sequentially, then adding/deleting data would become a problem, and thus the database might not support add/remove tasks and would only support read operations. As such, an IMS model that stored its data in contiguous memory might be adequate for a dictionary that is meant to be immutable in the future (for example, as a historical archive of a Dungeons and Dragons 1st edition booklet which will never change in the future), but for a dynamic use (such as an e-copy of the DSM-5 to be used in everyday use, and as such might need to be updated as more science becomes available), said IMS implementation would be wholly wanting. 
 
 
