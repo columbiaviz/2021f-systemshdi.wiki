@@ -19,9 +19,9 @@ how is it queried?
 What is a data model?  Are there data today that require different data models 
 than those discussed in the paper?  (2-3 sentences)
 
-How does the underlying data model affect the data interface design and/or the 
+How does the underlying data model affect the data interface design (such as
+its expressiveness, interaction design, task-appropriateness) and/or the 
 interface's underlying language?  Construct an example to illustrate your point.
-Consider characteristics of interfaces and/or languages from our previous papers. 
 
 ```
 
