@@ -42,4 +42,5 @@ Q3. Non-relational models such as JSON and graphs are hard to support for a few 
 Q4. The underlying data model will affect the data interface design in several ways.
 1. Retrieval: data retrieval differs based on the data model, and having different retrieval methods not only impacts the performance but also determines how data can be manipulated (such as aggregation, grouping etc.), which corresponds to the expressiveness of the interface language.  
 2. Relational vs. Non-relational: while relational data directly points to tabular layout of data interfaces it might be restricted in presenting data in a node-link diagram. Thus, the underlying data model also restricts the possible interactions of an interface and in turn also restricts the type of tasks that can be performed with the interface. 
+
 A particular example that illustrates these points is VisQL and the underlying relational data model that it supports. VisQL is largely designed for tabular layout of data graphics and it is hard to imagine using it for node-link data. It also has some restriction on how aggregation can be performed as well as restriction on hierarchical data. 
