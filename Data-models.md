@@ -16,6 +16,8 @@ What is a data model?
 
 What is an example of data today that would benefit from a different 
 data model than those discussed in the paper?  
+
+
 How is it (or how should it be) queried?
 
 
@@ -78,5 +80,27 @@ its expressiveness, interaction design, task-appropriateness) and/or the
 interface's underlying language?  Construct an example to illustrate your point.
 
 The underlying data model (and storage/physical data assumptions) can dictate the data interface design based on what is actually possible or feasible given  the underlying implementation. For example, in the example noted in the reading for IMS), if the underlying data were to be stored in a hash, then one might not be able to find larger/smaller values for a value easily. Similarly, if data were to be stored sequentially, then adding/deleting data would become a problem, and thus the database might not support add/remove tasks and would only support read operations. As such, an IMS model that stored its data in contiguous memory might be adequate for a dictionary that is meant to be immutable in the future (for example, as a historical archive of a Dungeons and Dragons 1st edition booklet which will never change in the future), but for a dynamic use (such as an e-copy of the DSM-5 to be used in everyday use, and as such might need to be updated as more science becomes available), said IMS implementation would be wholly wanting. 
+
+## hp2565: Haoran Pu
+ 
+ - Q1: Data model is a system where the input is data (value grouped by attributes) and output is a record in a database where the record will be rendered if the user imposes a related inquiry.
+
+ - Q2: All of the DM (relational or non-relation) mentioned in the paper are still object-oriented (we treat data as object and relation/non-relational DM only depends on whether there is a relationship model). This means, state-based data such as rigorous mathematical proof is out of the consideration in any of the DM. In such case, the retrieval system will be followed some proof system (such as PK-phi where phi refers to the Axioms of the field), and a record will be a schema-free record where it has a pointer to either end of proof or another state where the current state is a logical consequence of the parent state. Then for the query (e.g. what's the proof of "for all real numbers r, there is a natural number that is greater than it"), we have a formal second-order logic description and the DM applies state backtracking to find the proof.
+
+ - Q3: 
+   - Difficulties: if it has a rigid data schema, then we are storing redundant data (each company is a JSON object where it has attributes of a list of suppliers) in physical storage, which is challenging for maintenance like one of the suppliers is renamed: in such case, we need to alter all records or we introduce inconsistencies. And if it does not have a rigid data schema (schema-last), attribute inference is hard to automate (some records have the attribute "work_for" while others have "employed by"), which imposes challenges on user inquiry for knowing the accuracy statistic measures.
+   - Benefits: Certain applications are challenging for a rigid schema (required by relational DB) such as resume, in such case, non-relational DM can perform schema-last application to store the data efficiently.
+
+ - Q4: DM to interface language:
+
+  - Expressiveness: one factor can be schema-first/schema-last: in the first case the interface language can take the input data's structure as fixed after imposing a query while in the second option, interface needs some inference rules to decide the attributes which are semantically equivalent but not syntactically equivalent.
+
+  -  Efficiency/Appropriateness: the interface language I/O data schema has a connection with DM's schema: if both have the same schema then the rendering/retrieval process will be efficient and vice versa.
+
+  - Design Dependence: interface languages' scope of data is a subset of DM's scope: a rigid DM enforces a rigid interface language scope of data.
+
+
+
+
 
 
