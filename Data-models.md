@@ -54,3 +54,28 @@ An example of a data set that does not fit into the types of data models explain
 The challenging aspect of non-relational databases is the ability to translate the data held within the database into an understandable and digestible format (like a table). A benefit of using non-relational databases is that non-relational databases provide adaptability to the developers, allowing them to tune the database functionality to their specific application in a manner less restrictive when compared to relational databases (for instance, the use of graphs).
 
 The type of data model used to store the data is crucial in determining the functionality and presentation of the data interface design. When using a model like a relational database, the data interface can easily provide detailed information to the user. The user can easily generate queries using a language like SQL, and the data interface can present the information in a tabular format. If using a non-relational data model, it is more difficult to have the same level of expressiveness (as described above). A widely known example would be the website for IMDB, the internet movie database. The underlying model type of IMDB is a relational data model. As such, the website supports simple searches on the database and it is capable of retrieving the necessary information and presenting it to the user in a digestible manner.  
+
+## kg2949: Kevin Gao
+
+
+What is a data model?  
+
+A data model is is a model/formal method to describe the encoding and organization of data for a data management system. 
+
+What is an example of data today that would benefit from a different 
+data model than those discussed in the paper?  
+How is it (or how should it be) queried?
+
+One dataset that might be better served by a different data model than noted would be in modeling a social network (or work network featuring mutable users), in which one may want to find relations between users based on mutable sets of attributes (such as changing likes, groups, networks, etc). Common discussed models (such as relational models and standard network models) can be used to find users based on characteristics, but are not adequate for finding structural clusters or similarity in a network. For example, if one wants to make a query for ‘close friends of X’, under current models one would need to have an idea of X’s likes, common interests and communities and guess at his friends. However, if there were to be a database model based on structural stenography, one might be able to find friends of X from stenographic traits, such as deeply connected mutual friends or based on the diameter of its cuts/sector in a social network (and one would query this model by possibly offering either a network feature, such as cut, clique size or tightness measures, as well as possible individual node ids). 
+
+What makes non-relational models (such as JSON or graphs) challenging to support?
+What are its benefits?
+
+One reason why it might be difficult to support non-relational models is due to the ill-definition of what a data entity might require or what its relations are. We note that at the end of the day, data systems need to be able to support both logical and data independence. One issue with certain non-relational models is that at times the corpus of data to be acted on is ill-defined (especially as noted with networks). With a relationship model, the system can treat the data as set at a time and load in the sets it needs to work with, whereas in certain network models (as noted with CODASYL), oftentimes the system would need to load in all data in the network. That might lead to data dependence issues, as well as runtime concerns. Furthermore, non-relational models might not always be set-at-at time defined, which makes compartmentalizing data more awkward, leading to variants of record-at-a-time systems, which are less portable and require more hand optimization. 
+
+How does the underlying data model affect the data interface design (such as
+its expressiveness, interaction design, task-appropriateness) and/or the 
+interface's underlying language?  Construct an example to illustrate your point.
+The underlying data model (and storage/physical data assumptions) can dictate the data interface design based on what is actually possible or feasible given  the underlying implementation. For example, in the example noted in the reading for IMS), if the underlying data were to be stored in a hash, then one might not be able to find larger/smaller values for a value easily. Similarly, if data were to be stored sequentially, then adding/deleting data would become a problem, and thus the database might not support add/remove tasks and would only support read operations. As such, an IMS model that stored its data in contiguous memory might be adequate for a dictionary that is meant to be immutable in the future (for example, as a historical archive of a Dungeons and Dragons 1st edition booklet which will never change in the future), but for a dynamic use (such as an e-copy of the DSM-5 to be used in everyday use, and as such might need to be updated as more science becomes available), said IMS implementation would be wholly wanting. 
+
+
