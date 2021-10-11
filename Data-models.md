@@ -114,3 +114,26 @@ Non-relational models such as JSON or graphs are challenging to support because 
 
 The data model should have a large effect on the interface design and language. For example, if your model is object relational, your queries to the database should focus less on loading up the entire database in any given setting and focus on making sure the selected common columns are front and present in any given queries. In SQL, the WHERE tag is verbose and flexible, allowing users to take full advantage of the object-relational data model and also makes it easy for users to load and explore data quicker in a relational manner. On the other hand, a language for a graph-based data model would look very different. In this case, you would want your language to robustly capture the types of connections between the objects, and not just blindly select a column to get a result. How far a data object is from another object should be taken into account, and the distance should matter based on a set metric. For example, in a friend graph, you might want to query for third-level friend connections - which might be easy to calculate in a graph based database, but very hard to select for in a SQL-type language, unless that specific relationship was laid out clearly.
 
+
+## sl4922: Su Li
+
+1. Data model is a model to describe a group of data, their attributes and the relationship between them.
+
+2. Stonebraker & Hellerstein classified schemes into four types: ones with rigidly structured data, ones with rigidly structured data with some text fields, ones with semi-structured data and ones with text. XML is in the third type. JSON is another data model that wasn't not discussed in the paper. It is similar to XML where it also is an example of semantic heterogeneity. Therefore, to query a group of json would look like:
+```
+Find Supplier(SNO=16)
+Until no-more{
+	Find "Part" key
+	Find "Color" key within part object
+	check if "color:red"
+}
+```
+
+
+3. The reference(foreign key) is weak in non-relational models. Take JSON as example, you can reference a value of a key but since there is no constrain to ensure the existence of the key, the data can easier to inconsistent/corrupted.
+
+  In JSON, it is also hard to represent relation. In the example of supplier and part, there will be a "part" key under supplier object, but their relation can not be represented there.
+
+  However, they are also more flexible since there is no strict schema enforced on the data. JSON is semi-structured and graphs can build relationship record-a-time. 
+
+4. Data model can affect data interface design as well as its language. Take IMS as example, its hierarchical data model and the way it generate HSK made it easy to store nested data without presenting the relation ship in a messy way. (Eg.store->supplier->part->component->material). It is inappropriate for storing data where an entity have more than one parent entity. Due to the structure of IMS, updating field/data is a hard task(lack of logical data independence). Its underlaying language cannot optimize by itself - when querying for a non-root key, if it's hierarchy(parents) are not provided, the query will have to go though each record and check the non-root key. Instead, the user will have to specify the parents' key to optimize the query. 
