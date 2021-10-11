@@ -163,7 +163,7 @@ The underlying data model strongly influences what is easy to express in the dat
 ## cc4651: Chuhui Chen
 Q1: Data Model describes how data is structured and stored in the database.
 
-Q2&3: Video would benefit from a different data model than those discussed in the paper. The content of the video keeps changing as the video goes on. How can we store and retrieve key information for each part of the video? One suggestion is to cut video into various pieces and store each of them individually. When a user query such an object, we can either give the user a piece or the whole video like a montage.
+Q2&3: Video would benefit from a different data model than those discussed in the paper. The key attributes are hidden in the content which is continuous changing as the video goes on. How can we store and retrieve key information for each part of the video? I imagine it can be queried by cut video into various pieces and store related key attributes individually. When a user query such an object, we can either give the user a piece or the whole video like a montage.
  
 Q4: We trade flexibility with formality. Without clear guidelines on structure,  non relational data models are challenging to support.  As a trade-off, its capability is less limited since they don’t need to adapt various constraints.
 
