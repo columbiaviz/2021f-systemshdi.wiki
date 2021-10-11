@@ -168,3 +168,14 @@ Q2&3: Video would benefit from a different data model than those discussed in th
 Q4: We trade flexibility with formality. Without clear guidelines on structure,  non relational data models are challenging to support.  As a trade-off, its capability is less limited since they don’t need to adapt various constraints.
 
 Q5: Based on the database structure,the data interface’s task-appropriateness is greatly different. In Microsoft SQL Server, users can create tables using its interface to update the schema. This functionality will be inappropriate for any nosql DBMS since there is no such thing as schema. 
+
+
+## hz2653: Hazel Zhu
+
+1. A data model is a model that determines how data are organized by their attributes and standardizes how they relate to each other. 
+
+2. Modeling relationships such as the closest connection between two people in a social network would benefit from a different data model, specifically a graph model. The way to query such a relationship would be using graph algorithm to find the shortest path between two nodes which represent the two people in the social network. 
+
+3. It is challenging to support non-relational models because unlike relational models which organize data in rows and columns and have foreign keys to link between various tables, non-relational models organize data by key-value pairs, and it is difficult to enforce the relationship between data items. While relational models have constraints imposed on its keys to ensure the integrity of data, the same constraints can be difficult to enforce on non-relational model due to the absence of a clear structure. However, it is because of this lack of rigidity that non-relational models possess higher flexibility that allows faster speed and lower cost.
+
+4. The underlying data model would greatly affect the data interface design. Firstly, its expressiveness will differ based on underlying models: while it is relatively easy to manipulate data by aggregation or grouping on a relational DBMS, it is impossible to do so in IMS. The interaction design would also change: while the OR model allows user to have their own user-defined data types, operators, functions and access methods, such functionalities are unsupported before this era, making queries that involve further data processing inefficient to perform. 
