@@ -137,3 +137,24 @@ Until no-more{
   However, they are also more flexible since there is no strict schema enforced on the data. JSON is semi-structured and graphs can build relationship record-a-time. 
 
 4. Data model can affect data interface design as well as its language. Take IMS as example, its hierarchical data model and the way it generate HSK made it easy to store nested data without presenting the relation ship in a messy way. (Eg.store->supplier->part->component->material). It is inappropriate for storing data where an entity have more than one parent entity. Due to the structure of IMS, updating field/data is a hard task(lack of logical data independence). Its underlaying language cannot optimize by itself - when querying for a non-root key, if it's hierarchy(parents) are not provided, the query will have to go though each record and check the non-root key. Instead, the user will have to specify the parents' key to optimize the query. 
+
+## jat2164: Jeff Tao
+
+**What is a data model?**
+
+A data model defines units of data (records, rows, values), the relationships between those units, and how the data are organized, both logically and physically. The data model also informs how data are queried (record-at-a-time vs. set-at-a-time, parent → child navigation, joining, aggregation).
+
+**What is an example of data today that would benefit from a different data model than those discussed in the paper? How is it (or how should it be) queried?**
+
+Though it was referenced in the Object-Relational section of What Goes Strong Comes Around, UDTs and UDFs don't seem like a satisfying solution to the problem of spatial data, and we would want a data model and querying engine capable of expressing complex geometric relationships. When querying spatial data, physical (spatial) relationships are the most important type of query (e.g. "all municipalities whose borders are completely within 30 miles of New York"). We probably want such a model to support arbitrary polygons and enable different types of spatial transformations (e.g. convex hull) to trade off between accuracy and speed. Furthermore, spatial data might even be non-rectangular (map projections distort the spherical coordinate system of the Earth's surface).
+
+**What makes non-relational models (such as JSON or graphs) challenging to support?
+What are its benefits?**
+
+Document-style databases (such as JSON databases) make it easy to express records (objects with multiple fields, including sub-objects) that have complex data types, which is a good match for the object/record data types of many high-level programming languages. Since object schema may change as application code changes, these databases typically do not have rigid (schema-first) type declarations. This can make it challenging to write performant queries, since there may not be an index suitable for a given query. Additionally, the flexible schema means that application code must be backwards-compatible and be able to handle missing/incompatible fields.
+
+Graph databases make it easy to express relationships between data types. Since relationships are reified as part of the database schema, traversing paths of multiple edges is the natural way to query a graph database (e.g. person → friends with me → lives in NYC) in a way that would require multiple layers of joins in a relational database. As in network databases, there may be multiple ways to retrieve the same node. One major challenge with supporting graph databases is that persistent memory is inherently linear, so physical representation of the graph requires a level of indirection through a different storage design (such as a key/value store, or by storing node - edge - node triples in a relational table). 
+
+**How does the underlying data model affect the data interface design and/or the interface's underlying language?**
+
+The underlying data model strongly influences what is easy to express in the data interface/language. In the original hierarchical (IMS) model, it would have been challenging and expensive to express relationships between elements deep in the tree. It's technically possible to express any sort of link structure by performing enough full database scans, but obviously the representation chosen by the data model makes some shapes more easily expressible than others.
