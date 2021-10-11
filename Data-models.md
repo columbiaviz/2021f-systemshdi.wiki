@@ -217,3 +217,14 @@ Q5: To perform effective analysis on time-series data, Splunk essentially create
 Reference：
 1. Non-relational data and NoSQL: https://docs.microsoft.com/en-us/azure/architecture/data-guide/big-data/non-relational-data
 
+## awy2108: Alex Yao
+
+A data model is a conceptual way of organizing data stored on a computer. A specific data model definition proposes the logical representation of data and their relationships. Aspects such as the physical storage, querying methods, and update methods are defined on top of data models.
+
+An example of data that could benefit from a different data model than those discussed is time stamped data. This data might be stock prices logged in an exchange, or sensor data sent over a period of time. Most queries over time data are aggregation queries with some degree of granularity. For example, one might want to look for spikes in sensor data by scanning for regions of higher than average output. It’s also easy to imagine cases where the desired tuple schema changes with time. You still want to query over your historical data, but maybe in the future you add new sensors which can record extra information. 
+
+For this use case, a data model based on timestamp specific sequential data could be optimized. We note that there probably are not many joins on time stamped data, since logically that eliminates the time annotation of two events. We are probably also more concerned with statistics like cardinality, since high cardinality events could be more costly to store. We also have a very natural index on the timestamp values which could be optimized for aggregates and range queries.
+
+Non-relational models such as JSON are specifically difficult to support because of the technical performance and efficiency challenges with querying and storing such data. As presented in the paper, similar formats are very useful for in memory communication. JSON files are commonly used in web protocols to communicate data between machines. However, databases relying on the format would lose a lot of existing compression techniques in storage resulting from repeating types. However, JSON is still widely used because it stores schema information within messages. It’s easy to query in memory and highly adaptable. It can support schema updates which may be common in modern day iterative software development.
+
+The underlying data model influences the types of data interfaces which would be easily executed. While most data models could support arbitrary queries with extensive extra computation time, interfaces usually require real time responses. As such, interfaces may need to consider the underlying data model to determine what operations could be supported in real time. For example, a pure ER model that does not support UDF types would be much slower at creating a geographical visualization of population that has zoom in+out features.
