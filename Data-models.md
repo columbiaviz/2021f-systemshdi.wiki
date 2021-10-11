@@ -193,10 +193,9 @@ The data model is the conceptual link between the physical layer of the database
 
 ## sc4294: Shelly Cheng
 
-Q1: 
+Q1: Data model is an abstract model that organizes data elements and standardizes how they relate to one another and to the properties of real-world entities. 
 
-What is an example of data today that would benefit from a different 
-data model than those discussed in the paper?  
+Q2: What is an example of data today that would benefit from a different data model than those discussed in the paper?  
 
 
 How is it (or how should it be) queried?
