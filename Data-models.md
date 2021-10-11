@@ -191,3 +191,21 @@ CODASYL was a non-relational graph/network database that offered no logical data
 The data model is the conceptual link between the physical layer of the database and the external interface. The model affects how queries will be performed on the data, the performance of the system, and the overall design of the system. For example, the relationship model allows the user to define views, tables, indexes, and other logical data structures whereas the physical layer is kept separate. One of the popular features that arose in databases was the concept of the stored procedure. This allowed the application / user to pass parameters and call a function stored in the database instead of continually interacting with the database. The data model allowed for the flexibility for this feature to arise and thrive. 
 
 
+## sc4294: Shelly Cheng
+
+Q1: 
+
+What is an example of data today that would benefit from a different 
+data model than those discussed in the paper?  
+
+
+How is it (or how should it be) queried?
+
+
+What makes non-relational models (such as JSON or graphs) challenging to support?
+What are its benefits?
+
+How does the underlying data model affect the data interface design (such as
+its expressiveness, interaction design, task-appropriateness) and/or the 
+interface's underlying language?  Construct an example to illustrate your point.
+
