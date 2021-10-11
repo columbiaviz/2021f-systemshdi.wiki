@@ -201,3 +201,17 @@ Q3: Yes. Time-series data are essential in cloud monitoring and debugging. Compu
 
 Q4: JSON uses a key/value store, which is essentially a large hash table, while graph data contains two types of information, nodes and edges.
 Nodes represent entities, and edges specify the relationships between these entities.
+
+
+key/value store is essentially a large hash table. You associate each data value with a unique key, and the key/value store uses this key to store the data by using an appropriate hashing function. The hashing function is selected to provide an even distribution of hashed keys across the data storage.
+​
+Most key/value stores only support simple query, insert, and delete operations. To modify a value (either partially or completely), an application must overwrite the existing data for the entire value. In most implementations, reading or writing a single value is an atomic operation. If the value is large, writing may take some time. Therefore, key/value stores impose limits on the maximum size of values and the stored values are opaque to the storage system software.
+
+The purpose of a graph data store is to allow an application to efficiently perform queries that traverse the network of nodes and edges, and to analyze the relationships between entities. Many graph databases provide a query language that you can use to traverse a network of relationships efficiently. 
+
+Q5: To perform effective analysis on time-series data, Splunk essentially created its own version of SQL called . 
+
+
+Reference：
+1. Non-relational data and NoSQL: https://docs.microsoft.com/en-us/azure/architecture/data-guide/big-data/non-relational-data
+
