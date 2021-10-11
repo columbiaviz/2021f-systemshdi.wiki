@@ -199,13 +199,5 @@ Q2: Store time-related data: we need a time-series db stores sequences of values
 
 Q3: Yes. Time-series data are essential in cloud monitoring and debugging. Computer software companies such as Splunk and Datadog build their core business models around it. Those companies have a series of technology that they used to indexing the logs and help other businesses to troubleshoot their cloud infrastructure. 
 
-Q4: 
-
-
-What makes non-relational models (such as JSON or graphs) challenging to support?
-What are its benefits?
-
-How does the underlying data model affect the data interface design (such as
-its expressiveness, interaction design, task-appropriateness) and/or the 
-interface's underlying language?  Construct an example to illustrate your point.
-
+Q4: JSON uses a key/value store, which is essentially a large hash table, while graph data contains two types of information, nodes and edges.
+Nodes represent entities, and edges specify the relationships between these entities.
