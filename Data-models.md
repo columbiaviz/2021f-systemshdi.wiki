@@ -209,8 +209,10 @@ Most key/value stores only support simple query, insert, and delete operations. 
 
 The purpose of a graph data store is to allow an application to efficiently perform queries that traverse the network of nodes and edges, and to analyze the relationships between entities. Many graph databases provide a query language that you can use to traverse a network of relationships efficiently. 
 
-Q5: To perform effective analysis on time-series data, Splunk essentially created its own version of SQL called . 
-
+Q5: To perform effective analysis on time-series data, Splunk essentially created its own version of SQL called [SPL(Search Processing Language)](https://www.splunk.com/en_us/resources/search-processing-language.html). The language essentially transforms massive amounts of machine-generated data into time-series events that can be used to answer business and operational questionsin real-time. It combines the best capabilities of SQL with the Unix pipeline syntax, so users can 
+* Access all data in its original format
+* Optimize for time-series events
+* Use the same language for visualizations
 
 Reference：
 1. Non-relational data and NoSQL: https://docs.microsoft.com/en-us/azure/architecture/data-guide/big-data/non-relational-data
