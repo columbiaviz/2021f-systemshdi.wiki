@@ -195,10 +195,11 @@ The data model is the conceptual link between the physical layer of the database
 
 Q1: Data model is an abstract model that organizes data elements and standardizes how they relate to one another and to the properties of real-world entities. 
 
-Q2: What is an example of data today that would benefit from a different data model than those discussed in the paper?  
+Q2: Store time-related data: we need a time-series db stores sequences of values that change with time.
 
+Q3: Yes. Time-series data are essential in cloud monitoring and debugging. Computer software companies such as Splunk and Datadog build their core business models around it. Those companies have a series of technology that they used to indexing the logs and help other businesses to troubleshoot their cloud infrastructure. 
 
-How is it (or how should it be) queried?
+Q4: 
 
 
 What makes non-relational models (such as JSON or graphs) challenging to support?
