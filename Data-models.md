@@ -158,3 +158,13 @@ Graph databases make it easy to express relationships between data types. Since 
 **How does the underlying data model affect the data interface design and/or the interface's underlying language?**
 
 The underlying data model strongly influences what is easy to express in the data interface/language. In the original hierarchical (IMS) model, it would have been challenging and expensive to express relationships between elements deep in the tree. It's technically possible to express any sort of link structure by performing enough full database scans, but obviously the representation chosen by the data model makes some shapes more easily expressible than others.
+
+
+## cc4651: Chuhui Chen
+Q1: Data Model describes how data is structured and stored in the database.
+
+Q2&3: Video would benefit from a different data model than those discussed in the paper. The content of the video keeps changing as the video goes on. How can we store and retrieve key information for each part of the video? One suggestion is to cut video into various pieces and store each of them individually. When a user query such an object, we can either give the user a piece or the whole video like a montage.
+ 
+Q4: We trade flexibility with formality. Without clear guidelines on structure,  non relational data models are challenging to support.  As a trade-off, its capability is less limited since they don’t need to adapt various constraints.
+
+Q5: Based on the database structure,the data interface’s task-appropriateness is greatly different. In Microsoft SQL Server, users can create tables using its interface to update the schema. This functionality will be inappropriate for any nosql DBMS since there is no such thing as schema. 
