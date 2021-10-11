@@ -231,15 +231,19 @@ The underlying data model influences the types of data interfaces which would be
 
 ## yt2448: YY Teng
 **What is a data model?** 
+
 Data model is a structure that constructs physical and logical data in databases. Data model enables and restricts how data is stored, and how languages interact with the data.
 In some cases, a new data model is created to facilitate an existing language to manipulate / interact with the data. In other cases, it is created to improve efficiency in database storage and manipulation, such as physical and logical independence, and loading time. 
  
 **What is an example of data today that would benefit from a different data model than those discussed in the paper?  How is it (or how should it be) queried?**
+
 Metaverse, a virtual 3D environment where data is stored and manipulated as virtual objects. The data, for example internet URLs, are relational; while the virtual objects are non-relational. There presents a challenge for a date model to support both entity-relational and object-relational manipulation. Perhaps the data model needs to support translation between entities (and their attributes) and objects (or a cluster of objects), in correlation to their geographic points in the virtual environment. The query is a two dimensional, even three dimensional search; and on top of that, it needs to search by virtual geographic locations as well as underlying data entity relations (which could be geographically unrelated). This might be a “schema last” system, superimposed with a geographic network system. But I’m not sure what it takes to bridge the two and make an integrated model. 
  
 **What makes non-relational models (such as JSON or graphs) challenging to support? What are its benefits?**
+
 The unknown of what types of physical and logical data could be added to the system in the future makes it challenging to support. The benefits are flexibility and scalability. Many types of infrastructure nowadays must support such unpredictable expansion, such as the internet, blockchain (?) and lifelog. 
  
 **How does the underlying data model affect the data interface design (such as its expressiveness, interaction design, task-appropriateness) and/or the interface's underlying language?  Construct an example to illustrate your point.**
+
 Data interface is designed to query datasets of a certain type of data model. For example, Tableau is useful in querying relational data models, because it supports drag and drop physical data and reveals logical data on a table-based visualization. However, it cannot be used to express geographic data models because it does not support network two-dimensional search. 
 
