@@ -230,7 +230,7 @@ Non-relational models such as JSON are specifically difficult to support because
 The underlying data model influences the types of data interfaces which would be easily executed. While most data models could support arbitrary queries with extensive extra computation time, interfaces usually require real time responses. As such, interfaces may need to consider the underlying data model to determine what operations could be supported in real time. For example, a pure ER model that does not support UDF types would be much slower at creating a geographical visualization of population that has zoom in+out features.
 
 ## yt2448: YY Teng
-**What is a data model? ** 
+**What is a data model?** 
 Data model is a structure that constructs physical and logical data in databases. Data model enables and restricts how data is stored, and how languages interact with the data.
 In some cases, a new data model is created to facilitate an existing language to manipulate / interact with the data. In other cases, it is created to improve efficiency in database storage and manipulation, such as physical and logical independence, and loading time. 
  
