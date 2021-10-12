@@ -67,11 +67,8 @@ Technical Contribution: A new approach Data Visualization Management System, pre
  
 1. It seems Ermac is built upon and borrowing from a few existing techniques, and the innovation is in the combination of them. However, it is not very descriptive in the details of related work it benefits from and what is the innovation it added to the existing work. It is a little hard to read in that respect. Again, this could be because I am an underqualified audience to this work. 
  
-The required reading was limited to simple charts and argues that 
-the visual specification is precisely a query plan.  Pick and describe 
-a modern interactive data interface (e.g., a notebook, dashboard, labeling 
-interface, a product).  To what extent does the argument hold for it? 
-Where is the boundary between database functionality and the interface?
+**To what extent does the argument hold for it? **
+**Where is the boundary between database functionality and the interface?**
 
 When the underlying database and the visualization has an explicit relational mapping, this model seems to work well, for example - map display or photo album database. When there is not too much data manipulation besides aggregation and labeling, the direct mapping between physical viz and logical viz can be linked seamlessly. However, if there are more complex data processing transformations required, it might be more challenging to compartmentalize raw data and map them to physical viz. 
 
