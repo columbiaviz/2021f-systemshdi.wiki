@@ -55,7 +55,7 @@ Hypothesis:   Traditional data visualization workflow is inefficient because the
 
 Technical Contribution: A new approach Data Visualization Management System, presented in the form of Ermac, that introduces a direct workflow from raw data to viz using a declarative viz language and algebra queries that compile logical viz into physical viz. 
 
-**State two strong points. **
+**State two strong points.**
  
 1. Although the proposed system is simple and supports simple databases, the paper’s bigger picture is to envision a new avenue for future research, and [section 3]outlines a number of challenges and what solving them requires. The vision is strong and more valuable than the system alone. 
  
