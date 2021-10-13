@@ -161,10 +161,7 @@ Many current viz systems retrieve raw data from a database and then use speciali
 
 The paper points out the existing gap in the separation of raw data retrieving and visualization production processes among existing viz systems. As a result, it introduces Ermac SYSTEMS, which has both logical and physical visualization plans. In the paper, researchers use a concrete example about elections to illustrate how the system works. However, it lacks detailed evaluation on why this system is better than others. 
 
+**Whether visual specification is precisely a query plan? Where is the boundary between database functionality and the interface?**
 
-The required reading was limited to simple charts and argues that 
-the visual specification is precisely a query plan.  Pick and describe 
-a modern interactive data interface (e.g., a notebook, dashboard, labeling 
-interface, a product).  To what extent does the argument hold for it? 
-Where is the boundary between database functionality and the interface?
+I actually never thought about visual representation as a query plan before. In my past experience, data retrieving is only the initial part of building a viz, and much more thoughts are coming afterward: what should the viz encode be? What information should it convey to the readers? Users normally play with the viz once they retrieve the data, so it's not very intuitive to me how blending these two systems together can be helpful.
 
