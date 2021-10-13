@@ -109,3 +109,34 @@ I thought that the paper should make more clear why we prefer Ermac over existin
 After the paper mentions briefly the main drawbacks of keeping databases and visualization systems decoupled, Ermac is described as a system that can leverage data base optimization techniques to more quickly generate visualizations usinga declarative visualization language. In the LVP, Ermac splits up different operations in the data to visualization pipeline as class - operator clauses inside the LVP. Using only one or two facet and layer operations, Ermac can easily take data and present it in a clear histogram format. The paper also asserts that all computation strategies for all major logical operators were created, but due to space, were not explained directly. Lastly, the paper talks about applying Ermac to non-chart formats (lineage-based interaction), stronger recommendation systems, dynamic visualizations, and stronger results analysis.
 
 A modern interactive data interface is Tableau. I would argue that the main hypothesis that all visualization specifications can be presented as an LVP is correct. Given what we know about Tableau and VizQL, in that platform, we are essentially transforming the data in discrete ways from the data to provide whatever visualization we need, which is very similar to the LVP that the authors discuss in today's reading. In the ideal world, there would be no difference between database functionality and the interface itself - humans should be able to directly understand the key inferences in the data just by looking at the database and create strong visualizations quickly from the database itself.
+
+## kg2949: Kevin Gao
+
+State the hypothesis, and technical contributions. (1-3 sentences)
+
+Both papers address a similar problem, but offer different hypotheses and technical solutions to the problem. The problem that both papers try to solve is to optimize the generation of data visualizations on large-scale datasets that are too large to fit on a single machine. The first paper (Wu et al.) proposes Ermac, a system/language that converts visualization commands into database level commands and seeks to optimize data visualization by leveraging existing database-level optimizations. On the other hand, Heer et al propose a system based on a cost optimization function, where the cost is roughly ‘how expensive is each operation to run on a database system’.  
+
+State two strong points.  (1 sentence each) 
+
+1. (Wu et al): The system is well designed and helps the user explain by going through an example query, line by line. 
+2. (Heer et al): The cost optimization is a good way to think about how to optimize what is possible a np-hard or unfeasibly complex system. 
+
+State 2 weak points.  (1 sentence each)
+
+1. (Wu et al): The description of the ‘facet’ operator could be better explained. 
+2. (Heer et al): They make the assumption that the user will not interact with the visualization within moments of rendering. However, the stability of the system, should a user ‘fat finger’ the visualization shortly after rendering is not accounted for, nor does it go into details about what happens if this load process were to be interrupted or if a new command buffer were to be input. 
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs)
+
+Both systems propose methods to solve the issue of providing large visual summaries for large datasets (those too large to fit on a single computer). Ermac seeks to solve this issue by creating a logical visualization plan that maps into a physical visualization plan, which can then be executed and visualization generated. The goal of Ermac is to leverage database-side optimizations for computing transforms and other such data-side operations on the database side, which reduces the strain on the client machine. This approach seems to be optimal for manipulating datasets where it’s expected that the user will be doing many operations on static data (such as zooming or panning around a smaller visualization), since the lookup cost for pre-computed data will be relatively low. On the other hand, Ermac seems to have a fairly high cost as it seems to try to compute any transforms operated on the table across all rows/values that exists. This will be faster for jobs where that data will be accessed, but there is also the possibility that such data might not be accessed. Additionally, I am a bit curious as to how Ermac might handle garbage collection, since repeated operations across a whole table can lead to a lot of new data being generated. Is it possible to fill up the entire offline data store, and is there a mechanism for Ermac to be distributed, so that it could scale to any level of storage/dataset size? I think that may be an additional field to cover with both systems, in how such data visualization systems might scale beyond the database level and into the cloud level.  
+
+
+The required reading was limited to simple charts and argues that 
+the visual specification is precisely a query plan.  Pick and describe 
+a modern interactive data interface (e.g., a notebook, dashboard, labeling 
+interface, a product).  To what extent does the argument hold for it? 
+Where is the boundary between database functionality and the interface?
+I would argue that while in theory all operations in a modern data interface could be modeled by the query plan model, in practicality the actual execution of some operations as a query plan are currently unfeasible to implement in such an interface. For example, let us consider a data notebook which features a script to run a neural network. One could abstract the neural network as a function create_neural_net(x), or create_neural_net_predict(x) similar to any other linear transformation, such as avg(x) or apply(f(x)). Both operations could have similar type algebras, signatures and semantics, but the process of training a neural network is very expensive. Such an operation, when used as part of a query plan, would egregiously limiting from a runtime/optimization perspective. While on technical semantics most notebook operations could be viewed as part of a query plan by formal semantics and equations, the actual runtime ramifications and real-world execution time would violate the spirit of such a statement.  
+
+
