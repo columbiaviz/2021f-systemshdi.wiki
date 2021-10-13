@@ -242,3 +242,30 @@ Q5. The specific example I can think about is Observable notebooks, which is an 
 
 
 5. Take an annotation visualization tool for example. In these kinds of tool, images are pre-annotated with models and human's task is to verify the location and type of such annotations and update them if needed. In this interactive data interface, the visual specification is very limited - the image will be one one layer and the pre-annotated detections w/ it's location are rendered on a separate layer. Beyond that, interactions specification cannot be planned at all. Since the user interaction here can be drag, drop, delete on different boxes and to different degree.
+
+## cee2130: Carlos Eguiluz Rosas 
+
+**Hypothesis and Contribution:** Wu et la. proposed a data visualization management system (DVMS) that allows us users to perform data retrievals (including transformations) and visualizations together. The contribution, named Ermac, removes the overlap done between both processes and, thanks to its applied occlusion filters, output-based downsampling, and client-server load balancing, it allows for the entire operation to be scalable. 
+
+**Strong Point #1:** Able to clearly understand the mapping between the Ermac syntax and rendered visualization thanks to the walkthrough of section 2.1 "Logical Visualization Plan".
+
+**Strong Point #2:** The paper offers research directions to showcase the "breath" of its value-proposition.
+****
+
+**Weak Point #1:** The indirect-related work (e.g. toolkits, declarative languages, and data-management techniques) could've been presented before introducing Ermac to better support the "gap and scalability limitations" claim that frequently mentioned throughout the paper.
+
+**Weak Point #2:** No need-finding done to ask if this project is needed/wanted by target users.   
+****
+
+**Detailed Review:** Wu et al.'s contribution aims to remove to underlying redundancy users unknowingly encounter when retrieving data and visualizing said data afterwards. The authors explain how this "decoupled approach" produces duplicate functional processes and hinders the potential for "cross-layer optimizations" whereby a system would perform such both processes together/inline. Knowing this, the authors propose a system's framework, namely a Data Visualization Management System (DVMS), that affords it users with visualization capabilities integrated with the database via a declarative visualization language. To give readers a taste for this framework, Wu et al. create Ermac (system and language), which performs the aforementioned processes. To showcase its value, the authors present a sample query and go line-by-line explaining how each line ties in with it's corresponding output. This intuitive explanation helps the reader understand the logic behind the language and determine the where each line operates (e.g. data or pixel space). Although Ermac was meant to be a proof-of-concept, it shows great promise for future applications as the authors describe in the "Research Opportunities" section. Although there is little known direct-related work, the authors compare it's potential with that of industry tools, languages, and techniques, all of which could've been prefaced in the beginning of the paper. Finally, an argument can be said that the project requires some need finding to ensure its value to and adoptability by target users. I may use this tool in my professional work, but I would want for it to be perfected and curated to my (general) needs as an analyst/developer.  
+
+**Modern interactive data interface:** draw.io
+
+**Extent of argument:** The shapes, texts, diagrams that users interact with are queryable objects (stored as non-tabluar configuration data) that can be created, deleted, selected, and transformed. 
+
+- When you create an object, an update-query is performed (i.e. add a configuration record) to add the record onto the global dataset.
+- When you delete an object, a delete-query is performed to remove the record from the global dataset.
+- When you select an area within the 2D space, a select-query is performed utilizing the boundary extends of the selected-area and lists (e.g. highlights) which objects were selected.
+- When you perform a transformation on one-or-multiple objects, the query determines which properties are mutable (if multiple objects, then shared properties are only mutable) and updates the data accordingly.
+
+**Boundary between functionality and interface: In my opinion, t**he boundary for this interface lies in the backend of the interface-operations, appearing right before the user executes one of the low-level query operations mentioned above that translates an afforded interaction to query-code.
