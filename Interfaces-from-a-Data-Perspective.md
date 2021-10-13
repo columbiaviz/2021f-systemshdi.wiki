@@ -58,6 +58,8 @@ Technical Contribution: A new approach Data Visualization Management System, pre
 **strong points.**
  
 1. Although the proposed system is simple and supports simple databases, the paper’s bigger picture is to envision a new avenue for future research, and [section 3]outlines a number of challenges and what solving them requires. The vision is strong and more valuable than the system alone. 
+
+2. The distinction between Logical and Physical Visualization Plans not only addresses the problem space in correlation to how data models are perceived in history, but also adds layer to the insightful new approach which could look at visualization to approach both logical and physical data modes. 
  
 **weak points.**
  
