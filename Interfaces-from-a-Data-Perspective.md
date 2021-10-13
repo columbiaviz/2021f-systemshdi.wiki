@@ -159,7 +159,7 @@ Many current viz systems retrieve raw data from a database and then use speciali
 
 **Detailed review**
 
-The paper points out the existing gap in the separation of raw data retrieving and visualization production processes among existing viz systems. As a result, it mentions 
+The paper points out the existing gap in the separation of raw data retrieving and visualization production processes among existing viz systems. As a result, it introduces Ermac SYSTEMS, which has both logical and physical visualization plans. In the paper, researchers use a concrete example about elections to illustrate how the system works. However, it lacks detailed evaluation on why this system is better than others. 
 
 
 The required reading was limited to simple charts and argues that 
