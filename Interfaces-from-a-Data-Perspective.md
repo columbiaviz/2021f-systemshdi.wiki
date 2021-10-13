@@ -214,3 +214,29 @@ Q3. State 2 weak points.  (1 sentence each)
 Q4. This paper presents a question in the current strategies of data visualization in that there is a gap between the databases that are providing the underlying data and the visualization interface providing the user interaction. This results in some latencies in visualization performance and constitutes a constraint for the size of data that can be visualized. The authors of the paper propose a system that solves this problem by providing a logical visualization language that can be translated into relational data algebras for querying and optimizing queries from the databases. It then proposes possible applications and extensions such as recommendations and smooth interactions of this system. This paper does a really good job in connecting the language of visualization to the language of databases, and it clearly articulates how these two languages translate with examples and figures. It would be really nice to see performance measures of applying this system in the extensions such as recommendations, which might also show the limitations of such a system as well.
 
 Q5. The specific example I can think about is Observable notebooks, which is an interface that builds from the very basic building block level (specifying each shape on the page). The default visualization package in Observable would be D3. I think it hard to imagine D3 visual specifications as a query plan in the sense that visual encoding is not declarative but manually passed in for some basic calculation. A lot of preprocessing is usually required for the data that D3 cannot do within the language itself. However, I think some of the interaction on Observable such as search, or brushing can be easily translated into a query plan for the pre-built visualization on preprocessed data. 
+
+## sl4922: Su Li
+
+1. Wu et al. argue that the current decoupled visualization and database system has mant drawbacks(duplication of functionality, opportunities for optimization, limit by data size) and present a DVMS that fully compiles the end-to-end system.
+
+
+2. 
+  The design of parameter-based facet is great. It saves the possible duplication and also is flexible.
+
+  Wu et al. uses section 3(research opportunities) to showcase the possible outcome Ermac can achieve if some of the opportunities are explored. (which are the tremendous opportunities for cross-layer optimization mentioned in the abstract)
+
+
+
+3. 
+  The explanation on the syntax should either provide more examples or be more detailed as the current example is confusing. In Listing 1, the authors mention lione 4 is sorting on x value and sum the value of y. It is not clear where Y is coming from. 
+
+
+
+  The scales relation is a bit ambiguous in the paper. Wu et al. mentions that the day's attribute's domain([Feb, Nov]). However, a day's field should be date domain(eg. 10/12/2021). There's possible 2 explanation: either the day data is month[Feb, Nov] or the day data is being aggregated to map pixel coordinates. 
+
+
+
+4. Rich contextual recommendation is a great research opportunity to explore but it can be accomplished by the a decoupled systems. The recommendation system(in the middle) will receive data statistics, user activity logs as well as the current visualization. In addition, the type of recommendation Wu et al. mentioned here is overlay recommendation, which can be done with the data and the visualization solely on the visualization side. 
+
+
+5. Take an annotation visualization tool for example. In these kinds of tool, images are pre-annotated with models and human's task is to verify the location and type of such annotations and update them if needed. In this interactive data interface, the visual specification is very limited - the image will be one one layer and the pre-annotated detections w/ it's location are rendered on a separate layer. Beyond that, interactions specification cannot be planned at all. Since the user interaction here can be drag, drop, delete on different boxes and to different degree.
