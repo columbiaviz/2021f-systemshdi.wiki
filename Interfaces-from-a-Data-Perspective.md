@@ -183,3 +183,20 @@ Papers discuss the performance issue of current visualization tasks regarding la
 
 Q5:
 Draco is a great example. We can use aggregation functions in Draco, but not all database functionality is supported. We can’t create temporary table and use that for visualization. I would say database functionality is a super set of interface functionality.
+
+## awy2108: Alex Yao
+
+The hypothesis of this paper is that a Data Visualization Management System which generates SQL queries from a visualization specification language is both feasible to build and useful. Such a system bridges the gap between visualization systems and database systems, allowing the vis spec to directly encapsulate query functionality.
+
+Two strong points:
+1. Main conceptual points outlined in a concise manner. It’s clear why such a system would be nice to have and the general design of what it would look like.
+2. Great simple examples. The sample vis spec and corresponding table provide a clear picture of each of the terms involved.
+
+Two weak points:
+1. While it’s super nice that a user can specify latency constraints, how much of that is enforceable? There are certainly user desired settings that are not achievable, should the computer instead tell the user what constraints are possible?
+2. The logical vis plan grammar is kept deliberately simple, but it’s not clear how expressive it can be. If there is too much functionality lost compared to traditional vis systems, or almost no repeated work which can be optimized out, the motivation for Ermac is less well grounded. 
+
+A functional DVMS could allow for highly optimized visualization generation, removing duplicate work across the database -> query -> vis system -> visualization stack. This vision paper proposes Ermac, a ~~Mortal Kombat character~~ DVMS system which includes a logical visualization plan spec language and a physical plan compiler. A visualization is specified using the logical language composed of operator classes and nested layers. This spec is evaluated into SQL queries by a compiler. The actual evaluation step can be optimized according to a set of known optimizations for removing unnecessary work. Overall, the work presents many idealistic claims which would be great if possible, opening the door to new directions of research (lineage linked views, outlier analysis, etc.). 
+
+An example of a modern data interaction interface is Grafana, commonly used by companies to build real time dashboards of monitoring data. Grafana works on a time series DB setting and actually fits the model of DVMS very well. Users specify queries for their dashboards using interactive or SQL like syntax, and these queries are periodically run to refresh the data at different granularities.
+
