@@ -81,3 +81,19 @@ As stated earlier, the first paper is centered around the proposal of a system c
 The second paper is centered around the proposal of an online system that attempts to streamline the development of online data visualizers through the use of declarative visualization. When examining the data flow graphs of visualization tools, the authors of the paper drew a connection between the data flow graphs and database queries. Using this knowledge, the authors attempt to find an optimization method for the online data visualization tools using the existing database query optimization methods. 
 
 One modern interactive data interface tool mentioned in the first paper is the Python library matplotlib. Matplotlib is a library that allows for the simple creation of data visualizations within Python scripts. From the argument made in the required reading, I would say that the argument holds when describing matplotlib. To my knowledge, matplotlib does not provide the functionality to alter the data itself in the same manner as is possible in a traditional database.
+
+## cab2299: Ciaran Beckford
+
+Wu et al. find in related work that there is a gap in extant data visualization systems that are both “expressive” and “performant” as most systems are either one or the other. The authors hypothesize that using relational algebra queries and a declarative language, a new system can be created that fills this gap. The proposed Ermac system — a DVMS (Data Visualization Management System) — uses database optimization techniques such as lineage optimization to help the system scale with data while still being a responsive and interactive platform. 
+
+The related works section gives clear examples of extant systems that perform very well in a certain area (scalability techniques through optimization) but are lacking in other areas ( techniques are too domain-specific) thereby highlighting the need for such a system.   
+
+The use of the figure “Listing 1: specification to visualize election table” was very helpful in understanding the declarative syntax described in the paper.  
+
+The conclusion was weak in the sense that it didn’t give enough emphasis on this design being the future of large-scale data analysis and visualization. 
+
+There could have been more figures used to visually bring life to certain core concepts like “brushing and linking”.  
+
+This paper was really interesting. Most of the systems/tools that we have investigated so far are visualization tools that ingest raw data, perhaps interface with the user in some manner, and produce visualizations. However, the proposed system integrates visualization directly into the database in order to reduce the redundancy of having both a DBMS and visualization tool as these two systems may execute the same operations. The authors presented two layers to their system: a logical visualization plan and a physical visualization plan where the former transforms user-defined declarative language into relational algebra queries and the latter takes that relational algebra and produces a visualization. The declarative language reminded me a lot of Vega-lite which I thought was very interesting. 
+
+A dashboard product like Google Analytics produces all types of visualizations that would fall under this argument that visual specification is a query plan. You use metrics and dimensions to generate a visualization which underneath can be translated into a query plan. 
