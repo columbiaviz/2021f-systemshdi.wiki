@@ -297,3 +297,22 @@ Moritz et al. describe a system that can shift data and computation between the 
 **Visual specification vs. query plan for modern interactive data interfaces**
 
 For Ermac, the visualization is a query plan only because the authors do the work to express the visual aspects of the application as a relational query. This is not generally the case except maybe for domain-specific extensions to databases (MongoDB, for example, can query geographic data and produce map visualizations). For example, most current web-based visualizations fetch data from the database, re-organize it in memory on the client, and use the in-memory representation to render graphics in a component-based or canvas-based rendering system. That there still exists a gap between visualization application semantics and what is directly expressible in a database suggests that DVMS may still have unsolved problems in the present.
+
+## hz2653: Hazel Zhu
+Hypothesis:
+Traditional ways of producing visualization involves two separate stages: retrieving data from a database and using a visualization tool to render it. The separation of the two stages are computationally inefficient and functionally redundant, and a new tool is needed to solve this problem.
+
+Technical contributions:
+The paper proposes an integrated data visualization management system that allows the user to specify a visualization workflow which is compiled into relational algebra queries that are executed by the database. This DVMS boost performances of rendering and processing, and allows memory-based functionalities to be scaled to massive datasets. 
+
+strong points:
+1. I really like how Listing 1 is explained line by line in the Logical Visualization Plan section. Such an specific example gives the reader an opportunity to understand the specifications needed to generate visual objects from data.
+2. The section about research opportunities highlights how the proposed system is able to fill certain gaps and how can the solution be explored further, which gives the reader a clear context.
+
+Weak points:
+1. It’s probably because of my lack of knowledge, but I find the section for Physical Visualization Plan pretty dense and difficult to understand. I feel that more concrete examples can be given to illustrate the facet operator.
+2. The effectiveness of Ermac is theoretical rather than empirical. It would be better if more concrete examples can be given to show that people would prefer Ermac than the existing systems.
+
+The two papers are closely related to each other. While the DVMS proposed in the first paper allows query execution to be done more efficiently to reduce the latency, the second paper focuses on reducing latency between the client and the database server. It is interesting to note that, as highlighted by the second paper, it is possible that what’s optimal for traditional query optimizations may not be optimal for dataflow optimizations, as sometimes reducing data size by filtering at an early stage of the query may results in more network round trips, which increases latency of the dataflow. 
+
+I feel that we can use the query plan discussed in the paper to model common visualizations. Take Tableau and VizQL as an examples, VizQL is translating data and users’ instructions into queried content and encodings, and produce visualizations from them. This process is comparable with the LVP and PVP discussed in the paper today. Although the paper focuses on simple charts, more complicated charts should also be able to be modeled in a similar manner. However, it is also important to note that the query plan discussed in the paper is specially relational algebra query. Its applicability to queries for non-relational models would require further examination.  
