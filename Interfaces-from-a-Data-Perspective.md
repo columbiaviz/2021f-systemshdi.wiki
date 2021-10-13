@@ -147,18 +147,19 @@ I would argue that while in theory all operations in a modern data interface cou
 Many current viz systems retrieve raw data from a database and then use specialized tools to process and render the data to produce visualizations. The paper proposed to blend these two systems into a DVMS to make all db features available for viz.
 
 
-State two strong points.  (1 sentence each) 
+**State two strong points.  (1 sentence each) **
 
-1. a specific technique, experimental design, writing style, etc
-2. a specific technique, experimental design, writing style, etc
+1. The paper presents the Ermac systems, which blends the db and viz production
+2. The paper uses a concrete example, i.e. the election, to walk readers through the Ermac systems
 
-State 2 weak points.  (1 sentence each)
+**State 2 weak points.  (1 sentence each)**
 
-1. a specific aspect of the argument, technique, experiment, etc
-1. a specific aspect of the argument, technique, experiment, etc
+1. The paper lacked detailed evaluation or user research of why Ermac systems is better
+1. The paper left too many open-ended questions in future research opportunity
 
-Detailed review: go into more detail about the ideas, techniques,
-strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+**Detailed review**
+
+The paper points out the existing gap in the separation of raw data retrieving and visualization production processes among existing viz systems. As a result, it mentions 
 
 
 The required reading was limited to simple charts and argues that 
