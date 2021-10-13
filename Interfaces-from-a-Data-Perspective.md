@@ -170,10 +170,12 @@ Q1: Authors aim to solve the performance problems for visualization of a large d
 
 Q2
 1. Authors write future research opportunities in detail which most of the papers briefly explained.
+
 2.The way authors lay out their design is genius. I see a trace of logical induction for each progress. 
 
 Q3
 1. I personally prefer comparison with numerical data to show the improvement in performance.
+
 2. The related works are not well described in the first paper. 
 
 Q4:
