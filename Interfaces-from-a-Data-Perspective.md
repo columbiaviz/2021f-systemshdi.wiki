@@ -140,3 +140,30 @@ Where is the boundary between database functionality and the interface?
 I would argue that while in theory all operations in a modern data interface could be modeled by the query plan model, in practicality the actual execution of some operations as a query plan are currently unfeasible to implement in such an interface. For example, let us consider a data notebook which features a script to run a neural network. One could abstract the neural network as a function create_neural_net(x), or create_neural_net_predict(x) similar to any other linear transformation, such as avg(x) or apply(f(x)). Both operations could have similar type algebras, signatures and semantics, but the process of training a neural network is very expensive. Such an operation, when used as part of a query plan, would egregiously limiting from a runtime/optimization perspective. While on technical semantics most notebook operations could be viewed as part of a query plan by formal semantics and equations, the actual runtime ramifications and real-world execution time would violate the spirit of such a statement.  
 
 
+## sc4294: Shelly Cheng
+
+**State the hypothesis, and technical contributions. (1-3 sentences)**
+
+Many current viz systems retrieve raw data from a database and then use specialized tools to process and render the data to produce visualizations. The paper proposed to blend these two systems into a DVMS to make all db features available for viz.
+
+
+State two strong points.  (1 sentence each) 
+
+1. a specific technique, experimental design, writing style, etc
+2. a specific technique, experimental design, writing style, etc
+
+State 2 weak points.  (1 sentence each)
+
+1. a specific aspect of the argument, technique, experiment, etc
+1. a specific aspect of the argument, technique, experiment, etc
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+
+The required reading was limited to simple charts and argues that 
+the visual specification is precisely a query plan.  Pick and describe 
+a modern interactive data interface (e.g., a notebook, dashboard, labeling 
+interface, a product).  To what extent does the argument hold for it? 
+Where is the boundary between database functionality and the interface?
+
