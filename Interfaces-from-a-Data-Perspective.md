@@ -269,3 +269,31 @@ Q5. The specific example I can think about is Observable notebooks, which is an 
 - When you perform a transformation on one-or-multiple objects, the query determines which properties are mutable (if multiple objects, then shared properties are only mutable) and updates the data accordingly.
 
 **Boundary between functionality and interface: In my opinion, t**he boundary for this interface lies in the backend of the interface-operations, appearing right before the user executes one of the low-level query operations mentioned above that translates an afforded interaction to query-code.
+
+## jat2164: Jeff Tao
+
+**Hypothesis & contributions**
+
+Wu et al. make an argument for a fully integrated database and visualization system, called a DVMS, writing that the existing decoupled approach with separate database and visualization misses opportunities for optimizing performance. To this end, they contribute a plan for Ermac, a system for declaratively specifying mappings from data to geometric objects and executing them against a relational database.
+
+Moritz et al. similarly argue that conventional interactive visualization application involves a choice of where to partition computation and data fetching between client and server. Certain types of interaction, such as brushing, have strict latency requirements that make network roundtrips untenable. To this end, the authors contribute a system capable of dynamically shifting data and computation between the client and server.
+
+**Strong points**
+
+1. The proposal from Wu et al. does a good job of motivating the problems of the decoupled database/application architecture for interactive visualization applications.
+2. The dataflow system proposed by Moritz et al. is very flexible (not coupled to a particular application architecture), with many promising future directions of study.
+
+**Weak points**
+
+1. In the DVMS paper, it's not established why the logical visualization plan is defined the way that it is. What makes this logical model the appropriate one? Does this model cover the space of static visualizations that we would want? What, exactly, are these 5 operator classes?
+2. The proposal from Moritz et al. seems to lean pretty heavily on the prediction model working well in order to decide what data to prefetch. How accurate is prediction for interactive applications? Can it meet interactive-speed latency requirements? What happens when user interactions demand data not on the client that cannot be prefetched at interactive speed?
+
+**Detailed Review**
+
+Wu et al. divide the execution of a visualization from data to graphics into logical and physical plans. The logical visualization plan uses a formal grammar to declare visualization specifications. The logical plan is translated into five classes of operators which fetch and transform data, convert to graphics, and finally position and render the graphics. The physical plan realizes the logical plan via relational database queries. A major advantage of this technique is that since graphics are expressed as relations, the system can apply optimizations from databases to the execution of the entire program.
+
+Moritz et al. describe a system that can shift data and computation between the server and client using a dataflow graph generated from a visualization specification, a latency model for memory/cpu/bandwidth limitations on the server/client/network, and a prediction model for future user interactions. The authors observe that latency is probably optimized when computation happens exclusively on the client and no data fetch is required.
+
+**Visual specification vs. query plan for modern interactive data interfaces**
+
+For Ermac, the visualization is a query plan only because the authors do the work to express the visual aspects of the application as a relational query. This is not generally the case except maybe for domain-specific extensions to databases (MongoDB, for example, can query geographic data and produce map visualizations). For example, most current web-based visualizations fetch data from the database, re-organize it in memory on the client, and use the in-memory representation to render graphics in a component-based or canvas-based rendering system. That there still exists a gap between visualization application semantics and what is directly expressible in a database suggests that DVMS may still have unsolved problems in the present.
