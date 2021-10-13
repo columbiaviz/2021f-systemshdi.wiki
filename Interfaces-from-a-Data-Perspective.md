@@ -165,3 +165,19 @@ The paper points out the existing gap in the separation of raw data retrieving a
 
 I actually never thought about visual representation as a query plan before. In my past experience, data retrieving is only the initial part of building a viz, and much more thoughts are coming afterward: what should the viz encode be? What information should it convey to the readers? Users normally play with the viz once they retrieve the data, so it's not very intuitive to me how blending these two systems together can be helpful.
 
+## cc4651 Chuhui Chen
+Q1: Authors aim to solve the performance problems for visualization of a large datasets. In the first paper, Data Visualization Management System is introduced. It is designed to avoid redundant computations through implementation of various optimizations as well as reduce rendering latency by techniques such as  down-sampling etc. In the second paper, authors introduce a system which is designed to reduce latencies by data flow optimization.
+
+Q2
+1. Authors write future research opportunities in detail which most of the papers briefly explained.
+2.The way authors lay out their design is genius. I see a trace of logical induction for each progress. 
+
+Q3
+1. I personally prefer comparison with numerical data to show the improvement in performance.
+2. The related works are not well described in the first paper. 
+
+Q4:
+Papers discuss the performance issue of current visualization tasks regarding large databases. Authors realize the machine’s limited memory may not be able to capture all data. By combining the visualization and data processing together, the authors ' system, Ermac,is able to improve the performance by reducing latencies. 
+
+Q5:
+Draco is a great example. We can use aggregation functions in Draco, but not all database functionality is supported. We can’t create temporary table and use that for visualization. I would say database functionality is a super set of interface functionality.
