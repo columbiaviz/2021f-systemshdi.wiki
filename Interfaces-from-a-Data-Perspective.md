@@ -200,3 +200,17 @@ A functional DVMS could allow for highly optimized visualization generation, rem
 
 An example of a modern data interaction interface is Grafana, commonly used by companies to build real time dashboards of monitoring data. Grafana works on a time series DB setting and actually fits the model of DVMS very well. Users specify queries for their dashboards using interactive or SQL like syntax, and these queries are periodically run to refresh the data at different granularities.
 
+## zl2891: Charlotte Li
+Q1. The hypothesis of the Data Visualization Management Systems paper is that a system that links visualization interaction and database queries can optimize visualization generation and interaction as well as scale to very large datasets. It contributes to the field of data visualization in that it solves the redundancy of data processing on the database end and the visualization end. It also is more scalable to large data. 
+
+Q2.  State two strong points.  (1 sentence each) 
+1. One strong point in design is connecting visual encoding language with database query language to remove the redundant capacity of both. 
+2. Another strong point is explaining the declarative visual language with a snippet of example code, which really connected the figure of charts and what goes on in the database
+
+Q3. State 2 weak points.  (1 sentence each)
+1. As mentioned in the research opportunities section, I think evaluating the proposed system on some of these possible extensions will make the argument that this system improves visualization performance really strong. 
+2. I think moving the related work section towards the beginning of the paper might provide some more context and examples of the current state of visualization systems for some readers.
+
+Q4. This paper presents a question in the current strategies of data visualization in that there is a gap between the databases that are providing the underlying data and the visualization interface providing the user interaction. This results in some latencies in visualization performance and constitutes a constraint for the size of data that can be visualized. The authors of the paper propose a system that solves this problem by providing a logical visualization language that can be translated into relational data algebras for querying and optimizing queries from the databases. It then proposes possible applications and extensions such as recommendations and smooth interactions of this system. This paper does a really good job in connecting the language of visualization to the language of databases, and it clearly articulates how these two languages translate with examples and figures. It would be really nice to see performance measures of applying this system in the extensions such as recommendations, which might also show the limitations of such a system as well.
+
+Q5. The specific example I can think about is Observable notebooks, which is an interface that builds from the very basic building block level (specifying each shape on the page). The default visualization package in Observable would be D3. I think it hard to imagine D3 visual specifications as a query plan in the sense that visual encoding is not declarative but manually passed in for some basic calculation. A lot of preprocessing is usually required for the data that D3 cannot do within the language itself. However, I think some of the interaction on Observable such as search, or brushing can be easily translated into a query plan for the pre-built visualization on preprocessed data. 
