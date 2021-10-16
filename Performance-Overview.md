@@ -11,24 +11,14 @@ Use the following template and add your review at the bottom of the page.
 ```
 ## YOUR UNI: YOUR NAME
 
-State the hypothesis, and technical contributions. (1-3 sentences)
+Choose the top 2 database techniques that are most impactful for building human data interfaces.
+For each, specify the metric for "impactfulness", and describe their impact using an example.
 
-State two strong points.  (1 sentence each) 
+The paper surveys a large number of optimization techniques and how they function.   Do they all
+optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
 
-1. a specific technique, experimental design, writing style, etc
-2. a specific technique, experimental design, writing style, etc
-
-State 2 weak points.  (1 sentence each)
-
-1. a specific aspect of the argument, technique, experiment, etc
-1. a specific aspect of the argument, technique, experiment, etc
-
-Detailed review: go into more detail about the ideas, techniques,
-strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
-
-You've now read today's and the task taxonomy papers.  You have also USED many 
-visualizations with different interactions, including Tableau.    
-What characterizes interaction in Human Data Interfaces? (1-3 sentences)
+For a given interface, what information would be needed to choose the appropriate optimization
+techniques to apply?   
 
 ```
 
