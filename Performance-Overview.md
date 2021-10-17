@@ -74,6 +74,7 @@ Each technique has the same overarching goal of optimizing the runtime of large-
 
 For a given interface, what information would be needed to choose the appropriate optimization
 techniques to apply?  
+
 Based on each interface, in order to apply the appropriate optimization techniques one would need to conduct a study as to the user’s intentions, goals and unique dataset when recommending the proper optimization technique. We would want to look at the users intent (according to Munzer et al), as well as the projected query plan and task. For example, knowing the query plan would allow the system to decide whether to recommend ‘deep’ optimization such as MV or indexing (in situations where the user wants to drill deeply into one dataset or subset). On the other hand, if they want to do exploratory data analysis then a ‘wide’ plan might be more effective, in which the system can pre-compute related queries (with for example, query prediction, multi-query optimization and approximate query processing). If the user wants exact results (and is sensitive to specific outliers), then AQP should not be suggested, however if the user is only interested in summary data or wants to ignore outliers anyways, then AQP could be very viable. In short, knowing the user’s task and intent would help greatly in suggesting optimization techniques. 
 
 
