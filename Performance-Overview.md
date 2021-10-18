@@ -201,6 +201,7 @@ For each, specify the metric for "impactfulness", and describe their impact usin
 
 2. Approximate query processing: using statistical samples, such as progressive algorithms, to compute the query result
 * Impact: reduce the inherent errors from a small randomized sample of the data. In real life, basic sampling only goes so far and won't be effective at massive scales such as terabyte and petabyte scales. More sophisticated and statistically aware sampling strategies can help users to extend the current scale of visualization work. 
+* Example: Pangloss: users can direct it to continue processing certain viz in the background and revisit an approximate result later for verification. 
 
 The paper surveys a large number of optimization techniques and how they function.   Do they all
 optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
