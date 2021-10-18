@@ -199,6 +199,8 @@ For each, specify the metric for "impactfulness", and describe their impact usin
 * Impact: the more frequently a view is accessed, the greater performance benefits are provided
 * Example: imMens, which pre-computed data cube-like structures in advance, before a user performs any interactions, enabling fast indexing into the data to identify which tuples are relevant to the current viewport and retrieval of the pre-aggregated results relevant to the viewport with low latency. 
 
+2. Approximate query processing: using statistical samples, such as progressive algorithms, to compute the query result
+
 The paper surveys a large number of optimization techniques and how they function.   Do they all
 optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
 
