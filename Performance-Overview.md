@@ -195,6 +195,10 @@ Q3.
 Choose the top 2 database techniques that are most impactful for building human data interfaces.
 For each, specify the metric for "impactfulness", and describe their impact using an example.
 
+1. Materialized views: a view where DBMS stores it as (e.g.) a new table in the database.
+* Impact: the more frequently a view is accessed, the greater performance benefits are provided
+* Example: imMens, which pre-computed data cube-like structures in advance, before a user performs any interactions, enabling fast indexing into the data to identify which tuples are relevant to the current viewport and retrieval of the pre-aggregated results relevant to the viewport with low latency. 
+
 The paper surveys a large number of optimization techniques and how they function.   Do they all
 optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
 
