@@ -192,8 +192,7 @@ Q3.
 
 ## sc4294: Shelly Cheng
 
-Choose the top 2 database techniques that are most impactful for building human data interfaces.
-For each, specify the metric for "impactfulness", and describe their impact using an example.
+Q1:
 
 1. Materialized views: a view where DBMS stores it as (e.g.) a new table in the database.
 * Impact: the more frequently a view is accessed, the greater performance benefits are provided
@@ -203,10 +202,10 @@ For each, specify the metric for "impactfulness", and describe their impact usin
 * Impact: reduce the inherent errors from a small randomized sample of the data. In real life, basic sampling only goes so far and won't be effective at massive scales such as terabyte and petabyte scales. More sophisticated and statistically aware sampling strategies can help users to extend the current scale of visualization work. 
 * Example: Pangloss: users can direct it to continue processing certain viz in the background and revisit an approximate result later for verification. 
 
-The paper surveys a large number of optimization techniques and how they function.   Do they all
-optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
+Q2:
 
 All the techniques have the same overarching goal: improve the performance, but they focus on different aspects of the interface. Some of the techniques such as materialized views and AQL are what database systems can implement on their own, while other techniques are what users can implement
 
-For a given interface, what information would be needed to choose the appropriate optimization
-techniques to apply?   
+Q3: 
+
+I think the most important information is to identify the common use cases for the interface because all the performance improvements have to be centered around it to achieve the best outcome. Many optimization strategies have tradeoffs between different qualities, and it's essential to prioritize.
