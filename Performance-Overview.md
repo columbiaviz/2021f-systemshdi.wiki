@@ -138,20 +138,29 @@ Knowing how a user is likely to use a visualization interface can influence choo
 **For each, specify the metric for "impactfulness", and describe their impact using an example.**
  
 Technique 1: User Modeling & Query Prediction
+
 Metric for Impactfulness:  Display speed upon user interactions
+
 A few techniques tackle the same metrics, but Battle et al.’s ForeCache uses user input prediction to prefetch data that could respond to a variety of users’ interaction at fast speed. In comparison, Materialized Views require prior user interaction to optimize the display speed, which limits the types of user interactions. 
- 
+
+
 Technique 2: Approximate Query Processing
+
 Metric for Impactfulness: System computation load
+
 Lowering computational load can process data analysis faster, therefore, return results faster. Pangloss, an example using Approximate Query Processing, takes a small sample of the large dataset each time and iteratively renders results over time. For each iteration, the computational load is very low, and the results (although in approximation) start to return only after one iteration is completed. In comparison, Multi-Query Optimization (MQO) & Shared Work is similar in that it consolidates same data or same instruction to off load the system computation, however, for large dataset, the offload efficiency seems lower than Approximate Query Processing in a given period of time. 
  
+
 **The paper surveys a large number of optimization techniques and how they function.   Do they all**
 **optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.**
  
 The techniques tackle different settings of the interface, specifically in terms of different layers from data to visualization. I’m using the user - instruction - system - interaction - user diagram we discussed in class to make the following analysis. 
+
 The three techniques - Approximate Query Processing, Lineage / Provenance Techniques and Indexing Techniques tackle the layer closest to raw data / system. Approximate Query Processing optimizes data selection, which is the earliest layer of data accessing on the interface. Lineage/Provenance Techniques optimizes the structure of raw metadata. 
+
 Materialized Views and User Modeling & Query Prediction are similar in that they both have the system take a step ahead of user instruction. Materialized Views optimizes visual storage and retrieval, which is to bridge the memory usage on the system side with visualization needs. User Modeling & Query Prediction optimizes system response to user input, which focuses on the interaction performance of the interface. 
 Multi-Query Optimization (MQO) & Shared Work optimizes the instruction layer of the interface.
+
 However, all of the techniques have something in common, like the authors point out, that is they all to a varying degree predict users' tasks, targeting specific types of user interactions or tasks. 
  
  
@@ -159,9 +168,13 @@ However, all of the techniques have something in common, like the authors point 
 **techniques to apply?**
  
 All three factors: Data Model, User Task and User Goal could influence the choice of optimization techniques. 
+
 Data Model - whether is a super large dataset, or stream logs, or spatial / temporal data type.
+
 User Task type (how) - whether is repetitive interaction for display (pan, zoom), or a series of interaction following an analysis pattern (select, filter, aggregate). 
+
 User Goal type (why) - to visualize/display, to discover insights, to streamline trends, etc. 
+
 
 
 ## zl2891: Charlotte Li 
