@@ -151,3 +151,16 @@ However, all of the techniques have something in common, that is they all predic
  
 For a given interface, what information would be needed to choose the appropriate optimization
 techniques to apply?   
+
+## zl2891: Charlotte Li 
+
+Q1.
+1. I think data provenance is one of the important techniques for building useful human data interfaces, specifically in the sense of curating interactions and making recommendations based on user behavior. It can also be used to analyze system performances. A specific example that comes to mind is the Lux, where operations in data manipulation are taken into account when visualizing data, which sometimes create a better “hit” in generating visualizations. I imagine that if more data provenance is taken into account than what is considered in Lux, better understanding of user intent and characteristics can be produced and used for prediction and recommendation. 
+2. Another database technique that I think is important is Approximate Query Processing given the metric of scalability of visualization systems because this allows for data sampling that doesn’t require a lot of front end compute power. An example where I think this can be useful is in web-based interaction visualizations or web-based applications such as Observable. While Observable right now puts restrictions on dataset sizes, large datasets can be explored with the method of AQP given that AQP samples accurately represent the data at large. 
+
+Q2. I would argue that most of the optimization techniques that have been employed tackle a similar part of an interface, specifically updates in data in terms of aggregation, or filtering. While I imagine aggregate and filter to be immensely helpful for deriving insights from raw datasets, especially given large datasets, as the author of the paper stated that areas such as encode and interaction types are not as well covered by existing research on database optimization techniques. 
+
+Q3. 
+1. User: users backgrounds are important consideration for choosing optimization techniques because their experience level in visualization and in data structure will inform the iterations of interaction with the data and quantity of data accessed at once (mature users might already know what data attributes they want and might be able to make and read more complex visualizations)
+2. Data type: data type is important for determining the optimization technique as well because some technique such as indexing applies much better for some data (spatial-temporal) than others. If an interface is being built for specific data types then some techniques should be preferred over others 
+3. accuracy/time: these are also important considerations because some interfaces tolerates lagging loading time/lagging performance while it doesn’t accept errors in data (maybe medical/health related information?) Others might accept some errors while requiring quick iteration and loading time (maybe analyzing a large quantity of user data?) These concerns will also cause the choice of optimization techniques to be different. 
