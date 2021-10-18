@@ -130,3 +130,24 @@ Lineage/Provenance techniques create a paper trail of the user queries and store
 They optimize different parts of the interface. Some techniques, such as in Battle et al.’s research, involve predicting and modeling where the user will pan and zoom which allows the system to pre-compute certain views. Others such as MQO target execution plans and impact visualizing multiple visualizations such as in recommendation systems. Using provenance optimizations, the system can potentially optimize for a specific user and their interactions with visualization. 
 
 Knowing how a user is likely to use a visualization interface can influence choosing the right optimization technique. For example, if it’s likely that the user will want to zoom in on a particular region or mark of the data, pre-computing those visualizations can optimize the computational complexity of the task by reducing it to a lookup. If the user is likely to perform many similar operations on the visualization, then implementing an MQO strategy is probably optimal. Guiding or limiting the user to certain types of interactions with the visualization can help with choosing the most appropriate optimization technique which also boils down to knowing how a user will want to interact with the data. 
+
+
+## yt2448: YY Teng
+ 
+2 database techniques that are most impactful for building human data interfaces.
+For each, specify the metric for "impactfulness", and describe their impact using an example.
+ 
+ 
+ 
+The paper surveys a large number of optimization techniques and how they function.   Do they all
+optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
+ 
+The techniques tackle different settings of the interface, specifically in terms of different layers from data to visualization. 
+The three techniques - Approximate Query Processing, Lineage / Provenance Techniques and Indexing Techniques tackle the layer closest to raw data. Approximate Query Processing optimizes data selection, which is the earliest layer of data accessing on the interface. Lineage/Provenance Techniques optimizes the structure of raw metadata. 
+Materialized Views and User Modeling & Query Prediction are similar in that they both have the system take a step ahead of user input. Materialized Views optimizes visual storage and retrieval, which is to bridge the memory usage on the system side with visualization needs. User Modeling & Query Prediction optimizes system response to user input, which focuses on the interaction performance of the interface. 
+Multi-Query Optimization (MQO) & Shared Work optimizes the instruction layer of the interface.
+However, all of the techniques have something in common, that is they all predict users' tasks, targeting a specific type of user input or task. 
+ 
+ 
+For a given interface, what information would be needed to choose the appropriate optimization
+techniques to apply?   
