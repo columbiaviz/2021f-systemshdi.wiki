@@ -117,3 +117,16 @@ Using the methodology of Battle & Scheidegger's survey as a starting point, if w
 
 - What latency expectations does the user have for certain operations? If the user is expecting instant (imperceptible) feedback, we may consider doing large amounts of precomputation stored in materialized views that might otherwise be considered unacceptable.
 - How are the data stored in the database? A heavily normalized dataset requiring many joins might be slower than necessary if the interface only allows the user to perform a small set of queries. On the other hand, if the interface is very general and allows the user to perform arbitrary queries, the normalization will provide flexibility in constructing queries.
+
+## cab2299: Ciaran beckford
+
+Indexing:
+Database indexing utilizes pre-computed data to provide logarithmic lookup times. Indexes use a variety of data structures like data cubes, data tiles, r-trees, and bitmaps to enhance everything from increased processing speeds of temporal/spatial data to faster lookups. The metric for their impactfulness on visualization could be the latency of user interactions. When users interact with data, they will ideally choose an action that has been precomputed and its lookup speed will be quite fast. The paper mentions the Kyrix system which precomputes specific areas of the visualization that the user can zoom in on. 
+
+  
+Lineage/Provenance Techniques:
+Lineage/Provenance techniques create a paper trail of the user queries and store the lineage of these queries in metadata files. They often contain system logs and user interaction logs. These files can be used to anticipate future user queries by analyzing their behaviors. The metric for their impactfulness could be computational speed increases as shown in SMOKE: Fine-grained Lineage at Interactive Speed. The interface system linked to the database system can use provenance techniques to decrease query times through optimization. 
+
+They optimize different parts of the interface. Some techniques, such as in Battle et al.’s research, involve predicting and modeling where the user will pan and zoom which allows the system to pre-compute certain views. Others such as MQO target execution plans and impact visualizing multiple visualizations such as in recommendation systems. Using provenance optimizations, the system can potentially optimize for a specific user and their interactions with visualization. 
+
+Knowing how a user is likely to use a visualization interface can influence choosing the right optimization technique. For example, if it’s likely that the user will want to zoom in on a particular region or mark of the data, pre-computing those visualizations can optimize the computational complexity of the task by reducing it to a lookup. If the user is likely to perform many similar operations on the visualization, then implementing an MQO strategy is probably optimal. Guiding or limiting the user to certain types of interactions with the visualization can help with choosing the most appropriate optimization technique which also boils down to knowing how a user will want to interact with the data. 
