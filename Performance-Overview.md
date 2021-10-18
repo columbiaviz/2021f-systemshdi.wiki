@@ -206,5 +206,7 @@ For each, specify the metric for "impactfulness", and describe their impact usin
 The paper surveys a large number of optimization techniques and how they function.   Do they all
 optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
 
+There're at least two parts those techniques attempting to optimize
+
 For a given interface, what information would be needed to choose the appropriate optimization
 techniques to apply?   
