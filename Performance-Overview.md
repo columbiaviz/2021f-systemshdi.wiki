@@ -156,11 +156,13 @@ However, all of the techniques have something in common, like the authors point 
  
  
 **For a given interface, what information would be needed to choose the appropriate optimization**
-**techniques to apply? **
+**techniques to apply?**
  
-Both Data Model and User Task could influence the choice of optimization techniques. 
+All three factors: Data Model, User Task and User Goal could influence the choice of optimization techniques. 
 Data Model - whether is a super large dataset, or stream logs, or spatial / temporal data type.
 User Task type (how) - whether is repetitive interaction for display (pan, zoom), or a series of interaction following an analysis pattern (select, filter, aggregate). 
+User Goal type (why) - to visualize/display, to discover insights, to streamline trends, etc. 
+
 
 ## zl2891: Charlotte Li 
 
