@@ -164,3 +164,14 @@ Q3.
 1. User: users backgrounds are important consideration for choosing optimization techniques because their experience level in visualization and in data structure will inform the iterations of interaction with the data and quantity of data accessed at once (mature users might already know what data attributes they want and might be able to make and read more complex visualizations)
 2. Data type: data type is important for determining the optimization technique as well because some technique such as indexing applies much better for some data (spatial-temporal) than others. If an interface is being built for specific data types then some techniques should be preferred over others 
 3. accuracy/time: these are also important considerations because some interfaces tolerates lagging loading time/lagging performance while it doesn’t accept errors in data (maybe medical/health related information?) Others might accept some errors while requiring quick iteration and loading time (maybe analyzing a large quantity of user data?) These concerns will also cause the choice of optimization techniques to be different. 
+
+## sc4294: Shelly Cheng
+
+Choose the top 2 database techniques that are most impactful for building human data interfaces.
+For each, specify the metric for "impactfulness", and describe their impact using an example.
+
+The paper surveys a large number of optimization techniques and how they function.   Do they all
+optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
+
+For a given interface, what information would be needed to choose the appropriate optimization
+techniques to apply?   
