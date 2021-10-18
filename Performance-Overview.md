@@ -206,7 +206,7 @@ For each, specify the metric for "impactfulness", and describe their impact usin
 The paper surveys a large number of optimization techniques and how they function.   Do they all
 optimize the same parts of an interface, or do they each tackle different settings?  Elaborate.
 
-There're at least two parts those techniques attempting to optimize
+All the techniques have the same overarching goal: improve the performance, but they focus on different aspects of the interface. Some of the techniques such as materialized views and AQL are what database systems can implement on their own, while other techniques are what users can implement
 
 For a given interface, what information would be needed to choose the appropriate optimization
 techniques to apply?   
