@@ -41,8 +41,6 @@ Ask the following questions while readings
 * [[Voice and Text]]
 * [[Spreadsheet]]
 * [[Comparison ]]
-* [[Extraction]]
-* [[Cleaning]]
 * [[Automation]]
 * [[Debugging ML]]
 * [[Debugging analytics]]
