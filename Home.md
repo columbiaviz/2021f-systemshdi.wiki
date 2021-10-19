@@ -35,7 +35,7 @@ Ask the following questions while readings
 * [[Data models]]
 * [[Interfaces from a Data Perspective]]
 * [[Performance Overview]]
-* [[Approximation & Precomputation]]
+* [[Approximation and Precomputation]]
 * [[Physical design]]
 * [[Touch]]
 * [[Voice and Text]]
