@@ -140,3 +140,16 @@ imMens implements Binned Aggregation which groups data points into different cat
 
 Data cubes are no good for non-expert. As users have to define key measurements for the data cube. This means the interface user should be professional rather than a user who just wants to explore the data set. And another key aspect is the intractability. If the user can interact with the plot, such as hovering a point on a line, a data cube is very useful since we can retrieve the information related to the data point from it. If the final graph is for demonstration purposes only, approximation is good enough.
 
+## sl4922: Su Li
+
+1. Liu et al proposed binned aggregation as a new way to address the scalability issue. In addition, to address the latency when interacting with large dataset,  Liu et al integrated multivariate data tile(projection of data cubes) and parallel processing (because aggregation queries can be executed separately using integer index of the bin). They also implemented using WebGL so the visualization can utilize GPU processing. 
+  
+  Immens address the problem of big dataset through binning instead of data reduction. Common data reduction methods like sampling, filtering may result in missing outliners or not being representative. Binning aggregates data but also preserves the pattern and outliners. In the meantime, since the bin size/interval is not determined by the size of original data, it's not limited by scale.
+
+  Binned aggregation chart in Immens only supports 2 dimensions - bin and color. Additional dimensions have to be trellis plots. Therefore, it does not help if there are more than 2 dimensions to analyze.
+
+  Liu et al mentions that the precomputing all possible data tiles on server can be expensive and thus graceful degradation is important before data tiles are done computing. They proposed possibly using approximate tiles based on sample. Sampling can still take time and is useless computation once the data tiles are ready. Therefore, maybe this work are explore some computation & visualization techniques to compute data tile in an order such that they can use a few tiles to blurry-represent an area/part of the chart.
+
+
+2. Approximation is more suitable for visualizing numeric/continuous data on line charts since data cube is essentially transforming numeric data into categorical data. Approximation can still generate a line similar to the full population, while data cube would need very small bin (expensive) to achieve that. For example, if the task is to visualize weather/temperature change of every hour in the past 7 days, approximation will generate a streamline while data cube might generate lines abruptly going up/down. It would be hard for the viewer to see how the weather change over time.
+Data cubes are is more applicable for geometric data (and the following brushing interaction) than building approximation. For example, using data cube to visualize Covid vaccine distribution. The cube can be built from county level and aggregated initially showing state level and as the brushing happed, the calculation can be done quickly by using the pre-built data cubes. 
