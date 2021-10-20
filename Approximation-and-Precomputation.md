@@ -56,3 +56,39 @@ Q1. For the BlinkDB paper OR the Immens paper
 Q2. Now compare the two papers
 1. I think interfaces that are meant for visualizing high dimensional data are more suited for approximation. An example of this can be imaging data. It works well with approximation because sampling will preserve the dimensionality and also allow better query processing. Approximation also works well with interfaces that are designed to create new types of visualizations/explorations because it does well with approximating novel, ad-hoc and complex queries. 
 2. While data cubes might not do well on high dimensional data, I think data cubes will apply well to interface that have very granular changes in data, (such as stock?or other time-series data) which is hard to capture with sampling. It is also more suitable for a set of more predictable and repeated user behaviors (such as performing similar comparisons on different data), and can have limited expressiveness.  
+
+## kg2949: Kevin Gao
+
+For the BlinkDB paper OR the Immens paper
+
+(Analyzing the ‘Immens’ paper)
+
+* State the technical contributions.
+* Describe its technical strong points: where does it shine?
+* Describe its technical weak points -- when does it not help and why?
+* How could this work be improved/extended?
+
+Technical Contributions: 
+Contributes a novel system for visualizing large-scale data that leverages binned aggregation techniques. 
+
+Strong Points: 
+The strong points of this paper include how it endeavors to show the improvements and benefits of the binning techniques over the main competitor: random sampling. I personally found the most persuasive argument to be the image of BriteKite user check-ins from binning vs BriteKite user check-ins through random sampling. It showed multiple relevant relationships in the data through aggregate binning that random sampling missed. 
+
+Weak Points: 
+I think the biggest weak point in Immens is that Immens is still inherently accessing all data. Its performance improvements are related to being able to effectively multi-thread the database queries by breaking the queried data into smaller data blocks. It gets around needing to access the full dataset by leveraging the ability to break/access adjacent bins when expanding. However, I wonder what would happen if someone were to try very hard to ‘break’ Immens, and say attempt to expand the view from one bin to ‘all bins’ in one action. That seems like it might cause some map-reduce type issues when all bins need to be aggregated.  
+
+How could this work be improved/extended: 
+In extending this work, I would possibly like to see what one could do to when one wants to work with both wide and dense data (that is, data that is too wide for a dense data cube to adequately represent, but at the same time one wants to work at a granularity where a sparse data cube that omits information would would be unacceptable). Would there be an adequate solution for this situation, or is this a matter of trade offs that one needs to inherently accept as part of the working process?
+
+Now compare the two papers
+
+* What interface characteristics make approximation more applicable 
+  than building data cubes (immens)?  ​Construct an example  
+
+I would say an example a dataset where approximation would be more applicable than data cubes would be in an extremely noisy dataset where we are less interested in ‘red herrings’ and non-dominant subliminal patterns in the data and instead want to condition ourselves only on the most significant patterns within the data. One example (vaguely related to a project I worked on in the past) was a situation where we had very noisy data and where there were many features and patterns which were often red herrings and did not offer a meaningful contribution to solving the task that we needed. Instead, a smaller sample of data might serve to heighten the more prevalent clusters and patterns in the data, and as long as the more prevalent patterns are much more frequently to occur than smaller patterns, then one might only want to operate on dominant patterns. (As a sort of parallel, consider an advertising campaign. It’s impossible to market to every small sub-market for a large product, so advertisers will create an advert that appeals to broad patterns and hope that they can capture a larger set of the populace than caring about the smaller, less apparent patterns). 
+
+* What interface characteristics make data cubes more applicable 
+  than building approximation?  ​Construct an example 
+An interface that would make data cubes more applicable than an approximation would be a dataset where there are many subliminal patterns that exist within the data, but might not be captured by normal random sampling techniques. The most clear example would be the BrightKite user check-in data set used as the motivating example for Immens. In this data set, a sampling technique turned out to be inadequate to capture all patterns and relationships that existed within the data, as one could clearly see certain patterns (such as cruise-ship routes and US highways) outlined in the binned analysis of the BrightKite data, but where ignored in the sampled output. If such patterns exist within data and we were to be interested in this data, then a data cube approach would be preferable to a sampling approach. 
+
+
