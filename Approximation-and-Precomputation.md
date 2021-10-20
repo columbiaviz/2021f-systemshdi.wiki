@@ -153,3 +153,23 @@ Data cubes are no good for non-expert. As users have to define key measurements 
 
 2. Approximation is more suitable for visualizing numeric/continuous data on line charts since data cube is essentially transforming numeric data into categorical data. Approximation can still generate a line similar to the full population, while data cube would need very small bin (expensive) to achieve that. For example, if the task is to visualize weather/temperature change of every hour in the past 7 days, approximation will generate a streamline while data cube might generate lines abruptly going up/down. It would be hard for the viewer to see how the weather change over time.
 Data cubes are is more applicable for geometric data (and the following brushing interaction) than building approximation. For example, using data cube to visualize Covid vaccine distribution. The cube can be built from county level and aggregated initially showing state level and as the brushing happed, the calculation can be done quickly by using the pre-built data cubes. 
+
+## awy2108: Alex Yao
+
+Immens paper:
+
+The two main technical contributions of this paper are 1) a formulation of visualization mappings for binned aggregations, and 2) multivariate data tile representation of binned values. 
+
+Strengths:
+* Meshes theory and practical implementation very well. The paper describes theoretical design decisions, but backs it up with concrete implementation considerations such as the data tile storage format which make the overall design convincing.
+* Data tiles and computations are designed with parallelism in mind. This paper takes advantage of the growing prevalence of parallel GPU rendering to optimize performance, making the design future looking.
+
+Weaknesses:
+* The measurements section does not seem to clock the data tile construction time, only the client side visualization time. While the point of the paper is mostly the brushing + interactivity, it would have been nice to see the precomputation metrics.
+* No user parameters mean the technique might not generalize to all computers. There is no sense of a user requesting certain degrees of performance, so the parameters appear to only be optimized for one use case.
+
+This work provides a convincing argument for data tiles as a mechanism for enabling fast binning based visualization interactions. It describes sets of common 1d and 2d binned plots spanning various applications. A possible extension of the work is adding a performance constraint option to the algorithm. This would decide the scale of the tiles based on the user preference for certain response times vs. local cache sizes.
+
+Paper Comparison:
+* Approximation is more applicable than data cubes for general database side queries where latency is important. The underlying approximation computation engine is still a database evaluation engine. The use case is defined as taking in general sets of queries and quickly evaluating results using sampling techniques. However, it does not cache or handle intermediates for sequences of queries. Adjusting one parameter would require re execution within the context, regardless of how similar.
+* Data cubes are more applicable for binning based aggregations rendered on a thin client. The point of data cubes is to enable fast interaction over certain views, as generating the entire cube is both computationally and space intensive. The precomputation benefits interactive applications by minimizing the total computation required during fast user interactions. However, AQP techniques can be used to quickly produce the bin values within the data cube, so the two techniques are not exactly disjoint. This could further speed up server response times to the client.
