@@ -173,3 +173,25 @@ This work provides a convincing argument for data tiles as a mechanism for enabl
 Paper Comparison:
 * Approximation is more applicable than data cubes for general database side queries where latency is important. The underlying approximation computation engine is still a database evaluation engine. The use case is defined as taking in general sets of queries and quickly evaluating results using sampling techniques. However, it does not cache or handle intermediates for sequences of queries. Adjusting one parameter would require re execution within the context, regardless of how similar.
 * Data cubes are more applicable for binning based aggregations rendered on a thin client. The point of data cubes is to enable fast interaction over certain views, as generating the entire cube is both computationally and space intensive. The precomputation benefits interactive applications by minimizing the total computation required during fast user interactions. However, AQP techniques can be used to quickly produce the bin values within the data cube, so the two techniques are not exactly disjoint. This could further speed up server response times to the client.
+
+## jat2164: Jeff Tao 
+
+**Technical contributions**
+
+BlinkDB contributes a novel approximate query processing engine based on stratified samples that can respond to queries that are declared with latency or maximum error constraints. It can process a broader range of queries than prior systems, specifically any query with a predictable (based on the query history) set of columns used in grouping or filtering. To this end, it contributes a method for building and selecting multi-dimensional (grouped by more than one column) samples against the set of known (predictable) query columns, taking into account query column set likelihood and sample storage cost.
+
+**Technical strong points**
+
+BlinkDB is able to efficiently build a set of stratified samples, accounting for query likelihood and storage cost, and is able to select from between these samples at runtime, even when no existing sample covers all of the columns in a query. The application requesting the query is able to specify a latency or error bound, which seems to allow interactive applications to make use of this system in a variety of situations by optimizing for latency in certain interactive use cases where immediate feedback is important or for error when latency is less of a priority.
+
+**Technical weak points**
+
+Sample creation takes a significant amount of time (5-30 minutes), and samples must be re-computed if statistical properties of the underlying data set change. The time to generate samples and infrequent re-computation raises the question of what the possible use case for this system is. It doesn't seem like we would use BlinkDB for analytical workloads in which new data is always incoming. If we're willing to invest that much time in computation of stratified samples, are there more direct types of pre-computation that are more worthwhile and that might return more precise results?
+
+I'm also curious about the statistical bias introduced by overrepresenting groups with small cardinality. The authors describe a scheme in which the relative sample rate for each group is tracked and then results are weighted accordingly. This simple technique works for straightforward aggregation functions. Can it be applied to all types of aggregation?
+
+**Comparing the papers**
+
+BlinkDB's approximation for predictable column query sets allows it to fulfill a wider range of potential queries. As the BlinkDB authors note, many analytical workloads tend to group/filter on a small, well-known set of columns, so the predictable query column set assumption holds up and allows for fulfillment of otherwise arbitrary queries. BlinkDB seems like an appropriate choice for application domains where certain group-by characteristics are important (e.g. geographic regions) but the interface provides open-ended querying configurations for the user to specify.
+
+Data cubes allow for quick retrieval of pre-computed aggregations over multiple dimensions. An ideal use case for a data cube is for a highly interactive visualization, in which the user brushes and zooms over a visualization and low latency is a priority.
