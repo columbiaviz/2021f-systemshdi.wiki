@@ -105,4 +105,33 @@ The data packing was an interesting choice for me. The system packs the data int
 When the interface needs to show many data points (such as in heatmaps) without degrading the performance of the visualization, building data cubes is more applicable. The imMens paper gives the example of the BrightKite user check-ins: the sampled data does show clusters of checkins overlaying the map of the United States but misses out on the intricate details of the dense visualization by imMens. The imMens system has so many data points that the user checkins capture the US highway network and major cities. When the interface doesn’t require more complex or multidimensional visualizations but is still faced with the similar problem of visualizing large amounts of data, it is better to use approximation and sampling. If you want to visualize the average number of tweets by certain age groups, it may not be necessary to aggregate the trillions of tweets when a sample can do the same thing plus or minus a fraction of accuracy. 
 
 
+## hz2653: Hazel Zhu
+
+For the Immens paper:
+
+* State the technical contributions.
+The technical contributions of the imMens paper are two-fold in addressing interactive scalability. Firstly, it introduces precomputation of multivariate data tiles that decomposes data cubes into 3- or 4-dimensional projections for flexible data management. Secondly, it introduces parallelize data processing that uses a dense indexing scheme to simplify parallel query processing. 
+
+* Describe its technical strong points: where does it shine?
+
+It is able to allow real-time brushing of data of more than 1 billion records with a sustained performance of 50 fps. According to the paper, imMens is the first system that allows real-time brushing of data of this size. Aside from the results, the integrated methods of multivariate data tiles and parallel processing eliminate reduces the size of data stored and eliminate redundant computations. 
+
+* Describe its technical weak points -- when does it not help and why?
+
+imMens cannot deal with compound brushing of high dimensional data. Currently, data tiles in imMens are reduced to 3- or 4-dimensional cubes. However, brushing of data that is more than 4 dimensions would require computation of 5-dimensional data tiles, resulting in a large increase in the size of tile. 
+
+* How could this work be improved/extended?
+
+As the paper points out in the section for future work, one possible extension for this work is to provide an interface of visualization construction, such as the drag-and-drop interface in Tableau. This would greatly enhance the non-technical users’ experience in interacting with the system and broaden the target user groups to include those who are not familiar with coding visualization specifications.
+
+
+Now compare the two papers:
+
+* What interface characteristics make approximation more applicable than building data cubes (immens)?  ​Construct an example.
+
+I think approximation is more applicable than building data cubes in the exploratory stage of data visualization, or if the purpose of query does not require a very high level of accuracy. This is because currently data cubes cannot support compound operations on high-dimensional data, yet at the exploratory stage of visualization, when the data analysts are unsure about the relationship among different dimensions of data, it is more convenient to sacrifice some accuracy for fast queries that preserve the dimensionality of data. Scenarios that do not require high accuracy but rather scalability and speed, such as ads update, would also make approximation more applicable because in such cases approximation with sampling would greatly reduce both space cost and computational cost yet still offer a reasonable result. 
+
+* What interface characteristics make data cubes more applicable than building approximation?  ​Construct an example.
+
+Data cubes are more applicable for visualizations of lower dimensionality but requires higher accuracy, and focus more on producing informative, accurate and interactive visualizations rather than generalizing trends for large data. An example would be time-series data that allows users to select data at a specific time. Approximation with sampling would not be able to represent such data accurately. 
 
