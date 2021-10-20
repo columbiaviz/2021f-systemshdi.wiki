@@ -92,3 +92,17 @@ I would say an example a dataset where approximation would be more applicable th
 An interface that would make data cubes more applicable than an approximation would be a dataset where there are many subliminal patterns that exist within the data, but might not be captured by normal random sampling techniques. The most clear example would be the BrightKite user check-in data set used as the motivating example for Immens. In this data set, a sampling technique turned out to be inadequate to capture all patterns and relationships that existed within the data, as one could clearly see certain patterns (such as cruise-ship routes and US highways) outlined in the binned analysis of the BrightKite data, but where ignored in the sampled output. If such patterns exist within data and we were to be interested in this data, then a data cube approach would be preferable to a sampling approach. 
 
 
+## cab2299: Ciaran Beckford
+
+The imMens system attempts to address the issue of scale in data virtualization, particularly that of real-time visualization. Most extant visualization systems fail to recognize this issue and as such the system performance suffers immeasurably. imMens contributes a visualization system that uses multivariate data tiles, WebGL’s parallel computing and GPU access power, and binned aggregation. The system averages 50fps in all of the scenarios tested and is “invariant” to the size of the original dataset. 
+
+The imMens system shines with its data reduction using binned aggregation and data cubes. Instead of a single data cube like in Profiler, it employs the use of multidimensional data cubes which allow the system to reduce the number of records from an original 312.5 million records to only half a million records. In the evaluation of the system, the authors pitted imMens against Profiler and Profiler could not handle more than 10 million original records. 
+ 
+  	The imMens system inherently limits the number of dimensions that can be visualized. It only uses three and four dimensional data cubes as five dimensions becomes too computationally expensive. The paper gives the example of a user wanting to “explore the geographic distribution of checkins across 24 hours in a particular day” and unfortunately this would require a five dimensional data tile. 
+
+	The data packing was an interesting choice for me. The system packs the data into an image format that allows WebGL to take advantage of said format and utilize parallel processing. The authors acknowledge that a different data packing scheme might be more efficient and leave that up for future research. 
+
+	When the interface needs to show many data points (such as in heatmaps) without degrading the performance of the visualization, building data cubes is more applicable. The imMens paper gives the example of the BrightKite user check-ins: the sampled data does show clusters of checkins overlaying the map of the United States but misses out on the intricate details of the dense visualization by imMens. The imMens system has so many data points that the user checkins capture the US highway network and major cities. When the interface doesn’t require more complex or multidimensional visualizations but is still faced with the similar problem of visualizing large amounts of data, it is better to use approximation and sampling. If you want to visualize the average number of tweets by certain age groups, it may not be necessary to aggregate the trillions of tweets when a sample can do the same thing plus or minus a fraction of accuracy. 
+
+
+
