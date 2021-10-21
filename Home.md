@@ -36,6 +36,7 @@ Ask the following questions while readings
 * [[Interfaces from a Data Perspective]]
 * [[Performance Overview]]
 * [[Approximation and Precomputation]]
+* [[Columnar Execution]]
 * [[Physical design]]
 * [[Touch]]
 * [[Voice and Text]]
