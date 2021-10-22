@@ -3,19 +3,19 @@
 
 Use the following template and add your review at the bottom of the page.
 
+As a reminder, you are free (and encourage!) to discuss with classmates. about the readings.
+
 ```
 ## YOUR UNI: YOUR NAME
 
-For the BlinkDB paper OR the Immens paper
+What technical reasons make columnar engines broadly applicable for data interfaces?
 
-* State the technical contributions.
-* Describe its technical strong points: where does it shine?
-* Describe its technical weak points -- when does it not help and why?
-* How could this work be improved/extended?
+Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
+When would late materialization be a net benefit?  A net loss?
 
-Now compare the two papers
+Describe another query property where late materialization may or may not have a benefit?
 
-* What interface characteristics make approximation more applicable 
-  than building data cubes (immens)?  ​Construct an example  
-* What interface characteristics make data cubes more applicable 
-  than building approximation?  ​Construct an example  
+What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
+```
+
+# Reviews
