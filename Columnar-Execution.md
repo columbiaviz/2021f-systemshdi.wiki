@@ -79,3 +79,26 @@ Q3. A general query property that makes late materialization not as optimal is q
 Q4. There are a few assumptions about the database workload that are underlying in the BlinkDB paper and the columnar engines paper. 
 1. One assumption is that most workload with the databases would be read access based since both columnar and BlinkDB optimize read efficiency as well as scalable analytics based on the data read. This then doesn’t completely fit into a workload such that constant data writing and rewriting is needed. 
 2. Another assumption for both BlinkDB and the columnar engines is that the data being operated on would be in tabular format, which is that rows are independent of each other. Moreover, they also assume that operations on data are mostly dependent on a single or a few columns of data among a large database with an increasing number of data attributes.
+
+## sl4922: Su Li
+
+1. Columnar engines can ignore unnecessary data when doing data analytics. It saves time on extracting, decompressing, operating on regular column and operating on sorted column by only looking at the necessary columns. Therefore the data interface can respond faster, especially on table with many columns. 
+
+2. Late materialization is scanning each column and materialize at the very end/when necessary. 
+- Since we are only taking the aggregation (sum) of column a, it is beneficial to not to use/join other attributes in the table. 
+- In the case of compressed data, when the data is compressed, late materialization means less decompression (since it only needs to decompress the related data columns, instead of the full tuple).
+- since late materialization is basically exploiting the benefit of columns before materialization, it can also benefit from scanning through fix-width column b, find the valid fields' virtual ID and use virtual ID to look up data in column a.
+
+
+3. Late materialization does not have a benefit when the query specified "join" since it has to materialize to join on the specified field, then filter.
+```
+SELECT Fruit.price, Farm.location, Map.cordinates
+FROM Fruit
+LEFT JOIN Farm on Farm.id = Fruit.FarmID
+LEFT JOIN Map on Farm.location = Map.location
+WHERE Fruit.name = "orange" or Farm.location = "CA"
+```
+In this case, you have to form tuples to perform 2 left joins, then filtering. You cannot filter before join since you have a "OR" condition and filtering early will remove valid data.
+
+
+4. BlinkDB assumes data columns are stale. Columnar engines also made that assumption since it is expensive to update data in a columnar engine by updating each individual columns. In cases like C-store, update are done through either deletion-then-insertion or enforcing a lock. In MonetDB, update are temporarily stored in update columns. In VectorWise, they have to use Positional Data Tree to handle update. (However, PDT is expensive when inserting and deleting.)
