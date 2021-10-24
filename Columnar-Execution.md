@@ -102,3 +102,24 @@ In this case, you have to form tuples to perform 2 left joins, then filtering. Y
 
 
 4. BlinkDB assumes data columns are stale. Columnar engines also made that assumption since it is expensive to update data in a columnar engine by updating each individual columns. In cases like C-store, update are done through either deletion-then-insertion or enforcing a lock. In MonetDB, update are temporarily stored in update columns. In VectorWise, they have to use Positional Data Tree to handle update. (However, PDT is expensive when inserting and deleting.)
+
+## kg2949: Kevin Gao
+
+What technical reasons make columnar engines broadly applicable for data interfaces?
+
+It’s noted that columnar interfaces have faster access under certain circumstances than traditional row-at-a-time data interfaces. Specifically, it’s noted that for very small data queries (a few values) and for very large data queries (when transfer time becomes greater than seek times), columnar engines tend to outperform row-based engines. Additionally, columnar engines tend to take less work to access most non-mid-sized data queries, since columnar access can read data from a column location instead of locating an entire row and then discarding additional (unused) data. 
+
+Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
+When would late materialization be a net benefit?  A net loss?
+
+Late materialization shows a benefit in situations where the underlying data set in question does not need to be operated upon and contains relatively few columns (and/or is a fixed-width dataset). This enables late materialization to operate on its columns separately, which leverages the optimizations of columnar interfaces. Additionally, late materialization has a benefit when operating on data with relatively small predicates (such as only one where condition), since then the database system needs to only load one column in for analysis, which leverages the speed and optimizations of columnar systems. However on the other hand, if one is operating on very specific queries (with multiple ‘where’ conditions, or if the dataset is variable width, then many of the optimizations in late-materialization are lost as lots of intermediate data states are created which eat away the optimizations of late materialization. 
+
+Describe another query property where late materialization may or may not have a benefit?
+
+Late materialization could also be weaker when pulling the totality of a dataset that is very wide (many columns) but is relatively shallow (few rows). In particular, this could end up being inefficient if there is no predicate on the data, since then there would be many intermediate states that need to be aggregated by the columnar storage system, while a traditional wide (row-based) storage could just read all data at once and immediately output. A more abstract example that might only apply to C-Store, but it feels like a late-materialization plan when one accesses data right after its removed from cache and moved to ROS and attempts to write to it would involve unnecessarily compressing and uncompressing data while a traditional system would be able to avoid extra work. 
+
+
+What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
+One assumption appears to be that both BlinkDB and Columnar engines are optimized for performance for relatively narrow (but long) datasets (few columns but many rows). Additionally, both systems are built under the assumption that the data is of a size that is too large to fit into one driver (and as such, late materialization and columnar access would generally result in lower single-driver utilization as compared to the traditional row-access and discard model, BlinkDB solves this problem by sampling data). Additionally, they’re both built to operate on multithreaded environments, where performance can be gained by increasing bandwidth efficiency. 
+
+
