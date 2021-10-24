@@ -122,4 +122,21 @@ Late materialization could also be weaker when pulling the totality of a dataset
 What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
 One assumption appears to be that both BlinkDB and Columnar engines are optimized for performance for relatively narrow (but long) datasets (few columns but many rows). Additionally, both systems are built under the assumption that the data is of a size that is too large to fit into one driver (and as such, late materialization and columnar access would generally result in lower single-driver utilization as compared to the traditional row-access and discard model, BlinkDB solves this problem by sampling data). Additionally, they’re both built to operate on multithreaded environments, where performance can be gained by increasing bandwidth efficiency. 
 
+## jat2164: Jeff Tao
 
+**What technical reasons make columnar engines broadly applicable for data interfaces?**
+
+In contrast to OLTP workloads, which typically require random access to specific rows and may both read and write rows, OLAP workloads typically access a large number of the rows in a table and perform some aggregation over them, and do not frequently modify data. Columnar engines are preferable for this use case because they can construct read-optimized projections ahead of time, making sorting and aggregation faster, without needing to worry about writes incurring projection maintenance overhead. Furthermore, column engines can leverage the fact that OLAP workloads may have high column dimensionality and typically prefer to retrieve subsets of the columns in a row, making tuple reconstruction efficient compared to fetching full rows.
+
+**Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
+When would late materialization be a net benefit?  A net loss?**
+
+Late materialization trades off materialization of all of the tuples in a table (for a given column set) for materialization of intermediate position lists and performing tuple reconstruction operations via position intersection. If the number of filter columns is high, and selectivity is low, late materialization will not sufficiently decrease the end number of tuples constructed and the overhead of processing position lists will outweigh constructing the full set of tuples in the first place. For this simple query, late materialization is likely to be a net benefit, as the selection will produce a single position list when processing column `b` and perform a single tuple reconstruction on `a`.
+
+**Describe another query property where late materialization may or may not have a benefit?**
+
+As mentioned above, late materialization is a bad trade off when the number of filter columns is high and the query predicate selectivity is low. An example query, assuming that all columns are of integers, might be something like `SELECT sum(d), sum(e), sum(f) where a > 0 AND b > 0 AND c > 0`. For such a query, it might be easier to eagerly materialize the full set of tuples `(a, b, c, d, e, f)` for each row before processing filter predicates.
+
+**What assumptions of the workload in BlinkDB are also leveraged in columnar engines?**
+
+Both techniques perform better when the set of columns to be queried on is known before query run time. BlinkDB is dependent on the predictability of Query Column Sets, producing multiple stratified samples depending on how likely a one or more columns is likely to be queried on. Similarly, to process a query efficiently, a columnar engine must have a corresponding projection.
