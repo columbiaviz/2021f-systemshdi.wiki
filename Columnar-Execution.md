@@ -29,3 +29,34 @@ What assumptions of the workload in BlinkDB are also leveraged in columnar engin
     - The first is the recognition of compressing columns into distinct values, which is applied in C-Store.
     - The second is the stratification for sampling (creating blocks for each distinct values), which is applied with a similar concept in VectorWise.
 
+## yt2448: YY Teng
+ 
+**What technical reasons make columnar engines broadly applicable for data interfaces?**
+ 
+1. Efficiency for transferring data from storage to CPU, by querying only the columnar attributes needed, rather than entire rows with unneeded attributes. 
+
+2. Tables are getting “fat”, which means there are increasingly many attributes, and one query likely only needs a small number of them.
+
+3. To get the data needed for each query, the number of records significantly greater than the number of attributes is more common, especially in analytic applications. 
+ 
+ 
+**Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number. When would late materialization be a net benefit?  A net loss?**
+ 
+Filtering “b” > ? is a net benefit. In C-Store architecture, the same attribute has a group of columns sorted in different orders. Assuming there is a projection of the “b” column sorted by its values from smallest to largest, then it is very inexpensive to pick out the “?” value, and select all the rows greater than “?” value.
+ 
+Select “a” attribute column with Virtual ID matching filtered “b” attribute column is also net benefit.  Doing sum of the selected “a” column values is also net benefit since the operation is done within the “a” column. 
+ 
+A net loss scenario might be if a tuple is being updated in either attributes “a” or “b”. Because the system would need to create pending updates columns for “a” or “b”. The pending updates columns contain all the values of two columns, not just that one tuple being updated. 
+ 
+**Describe another query property where late materialization may or may not have a benefit?**
+
+Arithmetic operations between columns may or may not work well with late materialization depending on the system design, for example ‘SELECT a+b FROM data where b>? ‘.
+ 
+As described in 4.6. If the system takes intermediate materialization to compute the a+b values, the process is a net loss, because the process needs to create an intermediate result column iteratively on every “a” and “b” values. This process defeats the purpose of late materialization.
+However, if the system takes a column grouping approach rather than an intermediate materialization approach, this process can be of net benefit. “a” column and “b” column are joined by grouping the two columns as a column-group, the “a+b” operation is only computed at the end during the late materialization step on one go. 
+ 
+**What assumptions of the workload in BlinkDB are also leveraged in columnar engines?**
+ 
+It assumes the queries identified by the optimizer push to the BLU engine are primarily operations within a single column.  It also assumes the workload for frequency partitioning is benefited from the columnar architecture, because the process requires frequent reorganization of the column data, and compression for multiple pages. The columnar reorganizing and compressing is made efficient by operating within the column on tight for-loops.
+
+
