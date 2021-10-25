@@ -144,9 +144,9 @@ Both techniques perform better when the set of columns to be queried on is known
 ## cc4651 Chuhui Chen 
 Q1.Data interface does not interest in a single record. It aims to process columns in a group of records. 
 
-Q2. it should be a net benefit since the where clause will eliminate unwanted records before the joining of columns and the sum of ‘a’.
+Q2. it should be a net benefit since the where clause will eliminate unwanted records before the materialization and the sum of ‘a’.
 
 Q3. select b from B where b > ? will not benefit from late materialization since the query only interests in one column. Where does the filtering happen does not matter. 
 
-Q4. I don't think predicting queries make sense if columnar engines are not employed. We have everything when executing a query if data is stored in a row-oriented database. 
-
+Q4. They are both suit for analytical purpose which means user interest in particular columns rather than records. In this case, query prediction and 
+C-store make sense. In a row-oriented system,  there is reason to make prediction or store multiple copy because we will have everything after a query is executed.
