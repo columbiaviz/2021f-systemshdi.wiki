@@ -150,3 +150,27 @@ Q3. select b from B where b > ? will not benefit from late materialization since
 
 Q4. They are both suit for analytical purpose which means user interest in particular columns rather than records. In this case, query prediction and 
 C-store make sense. In a row-oriented system,  there is reason to make prediction or store multiple copy because we will have everything after a query is executed.
+
+
+
+## hz2653: Hazel Zhu
+
+What technical reasons make columnar engines broadly applicable for data interfaces?
+
+Columnar engines partition a database into a collection of individual columns and store them separately. They are are broadly applicable for data interfaces because it allows queries that scan or aggregate over only a few columns of a table to access just the columns needed for such queries, saving the cost for reading the extraneous attributes. 
+
+
+Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
+When would late materialization be a net benefit?  A net loss?
+
+For this particular query that only requires access to two columns, late materialization would be a net benefit if the query is sufficiently selective. Specifically, intermediate data generated does not take much space such that the cost saved from constructing row-tuples is outweighed by the additional cost required for the materialization of intermediate data. The scenario above may happen for non-selective queries or for big data, in which case late materialization would become a net loss. 
+
+
+Describe another query property where late materialization may or may not have a benefit?
+
+Another query property where late materialization is not a benefit would be accessing a lot of attributes for a few records.  For example, if the query is to access all the attributes for a single record, the traditional row-oriented database would only need to seek once to access the record which is stored contiguously, while late materialization would require various intermediate data to be generated before being joined together. 
+
+
+What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
+
+One assumption is that the set of columns used by queries are stable over time, as BlinkDB would require such stability to show that the past history is a good predictor for the future workload, while columnar engines would require such stability to decide which columns will be grouped together at loading time for more efficient performance.
