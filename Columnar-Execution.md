@@ -143,7 +143,10 @@ Both techniques perform better when the set of columns to be queried on is known
 
 ## cc4651 Chuhui Chen 
 Q1.Data interface does not interest in a single record. It aims to process columns in a group of records. 
+
 Q2. it should be a net benefit since the where clause will eliminate unwanted records before the sum of ‘a’.
+
 Q3. select b from B where b > ? will not benefit from late materialization since the query only interests in one column. Where does the filtering happen does not matter. 
+
 Q4. I don't think predicting queries make sense if columnar engines are not employed. We have everything when executing a query if data is stored in a row-oriented database. 
 
