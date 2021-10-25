@@ -213,3 +213,15 @@ What assumptions of the workload in BlinkDB are also leveraged in columnar engin
 
 Perhaps the most significant assumption in both these systems is an OLAP workload. The primary optimization factor is fast execution on a (usually) static database. Updates themselves to BlinkDB require recomputation of samples, and in a columnar engine usually extra unoptimized logic is involved (e.g. C-stores second table).  
 
+
+## sc4294: Shelly Cheng
+
+What technical reasons make columnar engines broadly applicable for data interfaces?
+
+Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
+When would late materialization be a net benefit?  A net loss?
+
+Describe another query property where late materialization may or may not have a benefit?
+
+What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
+
