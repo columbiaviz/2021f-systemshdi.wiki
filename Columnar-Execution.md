@@ -193,3 +193,23 @@ Late materialization would be a net benefit in the cases where “b>?” signifi
 Late materialization on a singular column will have high performance as the system can utilize the column cache which has not been “polluted” with data from other irrelevant attributes. 
 
 BlinkDB utilizes QCS (query column sets) which are by definition “stable over time”. Columnar engines are read-heavy and need to provide stable reads. C-Store encodes the data with timestamps to enforce “snapshot isolation”. Then by having the query choose a timestamp other than the most recent update, the system can return the correct and uncorrupted results. 
+
+## awy2108: Alex Yao
+
+What technical reasons make columnar engines broadly applicable for data interfaces?
+
+Columnar engines are applicable to data interfaces for their naturally applicable data format. Oftentimes, data interfaces only view small sets of attributes. Consider simple graphs produced in Python Pandas displaying graphs of certain columns on each axis. The user indexes on certain columns (a projection operator) and sometimes computes aggregate functions at different granularities (group by). A columnar database minimizes the materialization overhead and computation time for retrieving individual columns and applying these aggregates, improving the overall performance of a data interface pipeline.
+
+Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
+When would late materialization be a net benefit?  A net loss?
+
+It appears this query performance will vary by the selectivity of the selection predicate. In the case where a majority of the tuples pass through the filter, late materialization could be beneficial. In this case, the execution engine saves on the storage space for a majority of tuples, can leverage simple compression and encoding schemes for the intermediate bit-vector, and benefits from parallel execution. However, if only a handful of tuples pass the filter, a traditional pull based execution engine could be more performant. For the top level groupby, the next() operation returns only a handful of tuples and can perform the aggregate, removing the need for extra space after a scan. 
+
+Describe another query property where late materialization may or may not have a benefit?
+
+Late materialization might perform interestingly in the context of data level parallelism. We already know it works well for instruction level parallelism (SIMD), but these days modern query execution engines should leverage multiple threads for best performance. If we were to try and implement late materialization in such a system, there are concerns with false sharing and thread synchronization. In a pull based system, we could imagine each thread “owning” the data it operates on. However, in late materialization, multiple threads could be reading the same data and need to write to overlapping areas in BATs. I have not completely thought through the design in both cases, but it is an interesting area not explored by the reading.
+
+What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
+
+Perhaps the most significant assumption in both these systems is an OLAP workload. The primary optimization factor is fast execution on a (usually) static database. Updates themselves to BlinkDB require recomputation of samples, and in a columnar engine usually extra unoptimized logic is involved (e.g. C-stores second table).  
+
