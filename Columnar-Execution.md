@@ -149,8 +149,7 @@ Q2. it should be a net benefit since the where clause will eliminate unwanted re
 Q3. select b from B where b > ? will not benefit from late materialization since the query only interests in one column. Where does the filtering happen does not matter. 
 
 Q4. They are both suit for analytical purpose which means user interest in particular columns rather than records. In this case, query prediction and 
-C-store make sense. In a row-oriented system,  there is reason to make prediction or store multiple copy because we will have everything after a query is executed.
-
+C-store make sense. In a row-oriented system,  there is reason to make prediction or store multiple copy because we will have everything if the query contains aggregation. 
 
 
 ## hz2653: Hazel Zhu
