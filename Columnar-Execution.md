@@ -221,6 +221,9 @@ Q1: Columnar engines allow databases to access just the columns needed to answer
 Q2: Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
 When would late materialization be a net benefit?  A net loss?
 
+Late materialization delays the joining of columns into wider tuples. 
+
+
 Describe another query property where late materialization may or may not have a benefit?
 
 What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
