@@ -220,9 +220,10 @@ Q1: Columnar engines allow databases to access just the columns needed to answer
 
 Q2: Late materialization delays the joining of columns into wider tuples. If the query is selective enough, late materialization will result in a net benefit.
 
-Q3: If a query is conditioned on many attributes, such as `a > ?`, `b > ?`, 'c > ?`. Then late materialization may not have a benefits, because it has to process a large intermediate "position" list. 
+Q3: If a query is conditioned on many attributes, such as `a > ?`, `b > ?`, `c > ?`. Then late materialization may not have a benefits, because it has to process a large intermediate "position" list. 
 
-Q4: What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
+Q4: Data in the database is stable and predictable. Hard to update individual data entry.
+
 
 
 ## by2297: Ben Yang
