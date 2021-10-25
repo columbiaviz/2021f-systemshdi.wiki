@@ -225,3 +225,13 @@ Describe another query property where late materialization may or may not have a
 
 What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
 
+
+## by2297: Ben Yang
+
+Columnar engines are broadly applicable for data interfaces because they allow users to store data by only the columns of the tables, allowing for greater peformance increases on tasks that don't require one to use the entire database. Only a couple of columns need to be selected and loaded, which obviously reduces amount of time taken to create a visualization.
+
+Late materialization is when, during data selection, columns are not immediatly joined together into tuples. If we consider the given query for this question, it is immediatly similar to the SQL query described on page 245 in the reading, where all we have is a singular where clause attached to the query. In this particular scenario, memory bandwidth is not wasted since we do not ship more than the relevant "b" column type to the CPU, making an overall performance increase. Given my understanding of the reading, there is no way such a query could give an overall net loss when using late materialization.
+
+A query with many WHERE clauses would cause late materialization to function poorly. If you had "WHERE b > ?, c > ?, d > ?" etc. for a large amount of variables, then late materialization would try to intersect large amounts of positional intermediate data, which is much more costly the constructing the tuples by themselves.
+
+BlinkDB workloads are assumed to have data columns that are relatively stable and unchanging. This is similar to the assumption in columnar engines that it is very hard to change the data since individual columns must be updated one at a time (the namesake of "columnar").
