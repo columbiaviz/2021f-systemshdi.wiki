@@ -216,7 +216,9 @@ Perhaps the most significant assumption in both these systems is an OLAP workloa
 
 ## sc4294: Shelly Cheng
 
-What technical reasons make columnar engines broadly applicable for data interfaces?
+- What technical reasons make columnar engines broadly applicable for data interfaces?
+
+Columnar engines allow databases to access just the columns needed to answer such queries, improving the performance of running analytic queries that perform scans and aggregates over larger portions of a few columns of a table. 
 
 Consider the query `SELECT sum(a) FROM data WHERE b > ?`, where `?` is some number.
 When would late materialization be a net benefit?  A net loss?
