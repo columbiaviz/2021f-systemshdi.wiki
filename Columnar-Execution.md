@@ -218,10 +218,9 @@ Perhaps the most significant assumption in both these systems is an OLAP workloa
 
 Q1: Columnar engines allow databases to access just the columns needed to answer such queries, improving the performance of running analytic queries that perform scans and aggregates over larger portions of a few columns of a table. 
 
-Q2: Late materialization delays the joining of columns into wider tuples. If the query is selective enough, late materialization will save the time. 
+Q2: Late materialization delays the joining of columns into wider tuples. If the query is selective enough, late materialization will result in a net benefit.
 
-
-Describe another query property where late materialization may or may not have a benefit?
+Q3: Describe another query property where late materialization may or may not have a benefit?
 
 What assumptions of the workload in BlinkDB are also leveraged in columnar engines?
 
