@@ -40,6 +40,7 @@ PVD
 
 ## zl2891: Charlotte Li
 For the autoadmin paper:
+
 Q1.The key technique of the AutoAdmin paper focuses on automatically organizing the physical design of databases based on query workload, and infrastructure monitoring so that the database performs well on tasks over time despite changes in the database. The input of this auto-tuning system would be to query workload and execution feedback from the database and the output of this system would be physical design of databases (if anything needs to be changed to accommodate for changing input). The key algorithmic idea for the paper is to continuously monitor how the database is being used and how well it is behaving and automatically optimize the physical design of the database if the performance surpasses some threshold. 
 Q2. This is relevant to human data interfaces in that the physical design auto-updates partly relies on the type of task a user consistently performs with the database. Thus understanding user behavior and translating such behaviors and goals into database query language let us adopt the automatic tuning targeted for specific tasks and make achieving the task easier and better. 
 Q3. I think there are several reasons why AutoAdmin might not support all of the different types of optimizations we have discussed over the past weeks
@@ -47,6 +48,7 @@ Q3. I think there are several reasons why AutoAdmin might not support all of the
 2. Some optimizations incorporate some uncertainty and error along with the optimization and such uncertainty might be hard to evaluate in comparison to other optimizations for the auto-tuning process.
 3. Trying to incorporate all possible optimizations might drag down the performance of the auto-tuning system specifically with the tuning component in testing and comparing different optimization options.
 
-For the PVD paper.
+For the PVD paper:
+
 Q1. The Physical Visualization Design paper builds on the idea of abstraction of interactive visualization and different techniques for physical data optimization, and provides a pipeline that facilitates the back and forth of visual interaction design and physical data organization that supports certain visual interaction design. 
 Q2. The PVD paper expands the idea of automatic tuning in the AutoAdmin paper and adopts the idea of optimization of physical data based on query workload in automatic tuning and combines it with the visual interaction design workload to produce a system that is used for visual interaction design that is aware of the backend database setup.
