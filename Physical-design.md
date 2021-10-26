@@ -65,3 +65,23 @@ PVD:
 The second paper focuses on a tool called PVD which allows visualization designers to work on both the interface of a visualization and its physical architecture in tandem. PVD accomplishes this by representing interfaces as groups of SQL statements which are then processed by the tool. 
 
 Although the paper is limited in its description of the tool, PVD can intersect with Autoadmin in various ways. For instance, PVD utilizes “the specification of interface design, architectural optimization techniques, constraints of the available resources and expectations of interactivity and responsiveness” as input to the tool. All of these criteria for the input into PVD are mentioned in the Autoadmin paper (as well as this review) as fundamental aspects of Autoadmin research. PVD utilizes the concepts discovered in the Autoadmin paper and builds on them to create a functional tool which streamlines data visualization design.
+
+## hp2565 Haoran Pu
+
+- Q1: there are several techniques combined to achieve the common objective: automating the physical design challenges for relational database.
+    - 1: Search for the optimization scope: this requires the input of typical workloads (a query structure). This techniques consists of scope selection (1: compress similar workload, 2: find possible close-optimal physical structures to at least one workload, 3: merge and reduce physical structure to fit constraints such as storage, and 4: enumerate and truncate exponential search space)
+    - 2: Customize and tune physical design: in this case, the input is the relevant query pattern or data statistics (this can be changed date by date), the output is a physical design of data partition: partition the multidimensional histogram so that each bin has an even distribution inside while number of bins are not too much to break the system
+    - 3: Database execution summary: this technique is required for deciding to kill resource intensive queries or provide an estimate for section 2 optimization. In this case the input the count of executed tasks for each operator and the count of all tasks, and the output is a metric of weighted mean for percentage progression.
+
+- Q2: I believe this paper takes the abstraction of physical design tuning from the database administrator or data visualization designers: it is not necessary for them to know the algorithm in detail, as long as the database provides the essential estimate of the optimized physical structure and corresponding metadata such as estimated execution time, it leaves the possibility to build the optimization in other field (eg. data visualization) based on the summary.
+
+- Q3: This technique takes query (query patterns/query structure summary) as the input. In such a case, it is quite clear that the missing information about user cognition (e.g. PFunk-H) means there will be almost impossible to provide an approximation conditioned on user cognition unless some modified version of autoadmin.
+
+- Q4: Assuming an entire data visualization system is a three-tier system (client which gives visualization plan, database which provides the source data and database physical design optimization, and a middle-tier server to retrieve and cache data from the database and provide an optimized set of data for client visualization), this paper's contribution is to specify the middle-tier system which combines both client visualization plan (visualization + interaction), database optimization plan (such as autoadmin), and network specification (latency) to output an optimized server data physical design.
+
+- Q5: As specified in Q4, I strongly believe this architecture strongly dependent on autoadmin, especially the cost estimation and query estimation for the input of server physical design optimization.
+
+
+
+
+
