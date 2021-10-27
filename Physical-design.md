@@ -204,3 +204,33 @@ From my understanding AutoAdmin does not support all the different types of opti
 The PVD paper presents a system called PVD that allows for data scientists to know the limitations of any given interface design. For example, if a person wants to create an interface involving a dataset of a certain size, with certain client and server memory, then PVD can tell the user the expected response times of the interface as well as give suggestions on how to improve upon the input architecture. Doing this allows for the scientist to iteratively build faster on interfaces that have both user expressiveness and strong performance at the same time. Compared to past data vis products like Polaris (which is pretty good at performance but bad at expressiveness) and Vega-Lite (which is good at expressiveness but bad at performance), PVD attempts to get the best of both worlds.
 
 It seems like PVD is an extension of the Physical Database Design Tuning section of AutoAdmin. The ideas presented in PVD are very similar to giving a user recommendations on how to build a better interface, which is exactly what that section of AutoAdmin is trying to do.
+
+
+## yt2448: YY Teng
+ 
+**For the autoadmin paper:**
+
+**1. Summarize the key technique.  Describe the inputs, the outputs, and the key algorithmic ideas.**
+ 
+Inputs: representative workload - SQL statements 
+Outputs: optimized physical configuration for execution
+Key Algorithm: a what-if search algorithm that samples the database to generate hypothetical structures, and searches both top-down and bottom-up for the most efficient physical configuration. 
+ 
+**2. What is its relevance to human data interfaces?   Can it be directly adopted?**
+ 
+The self-tunning part of the system is almost entirely scaffolded underneath the interface. As described in Figure 1, the user interface side on the left does not directly interact with the tuning process, rather, it only receives the output - the physical design recommendation. It seems it can be directly adopted because of the separation from the frontend interface. The adoption simply requires a defined when trigger to invoke the underlying tunning. 
+ 
+**3. Speculate why Autoadmin doesn't support all of the different types of optimizations that we have read about over the past weeks.**
+ 
+Some of the previously read optimization methods require total materialization of a local set of data, while Autoadmin’s optimizer uses a scattered sampling method to generate hypothetical physical structures. Autoadmin also targets a fixed schema relational data model, rather than schema-last time series data model. The choice of optimizations is defined to focus on the relational data model for scalability, rather than the flexibility of data models themselves. 
+ 
+ 
+**For the PVD paper.**
+ 
+**1. Summarize the technical contributions.(what is main information/representation/technique that it builds on?)**
+ 
+PVD is a co-design tool that bridges the gap between physical tunning and interactive visualization. To achieve this, PVD takes more input parameters that allow user to participate in the optimization process and define visualization via performance settings. The inputs PVD takes are not just query statements, but interface design specifications, optimization techniques, constraints on resources, and expected responsiveness. 
+ 
+**2. Since it is a short paper, it lacks many details.  Speculate on its relationship with Autoadmin.**
+ 
+PVD is built upon Autoadmin in a way that pushes the boundary between visual encoding and physical design. It enables visual specifications along with query specifications as parameters for optimizing performance through physical configurations. It blurs the boundaries between interface display and physical automation. 
