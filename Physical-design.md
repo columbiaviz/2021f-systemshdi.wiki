@@ -116,11 +116,13 @@ PVD seems to be an extension of AutoAdmin. Similar to AutoAdmin, it also models 
 1.1 Autoadmin can be split into two components: database engine tuning advisor(DTA) and self- tuning histogram. DTA takes assigning Databases Workload Storage, Time, Alignment constraints as input and output a physical design recommendation through a pipeline involving Table Group and Column Group pruning, Workload compression,Candidate set generation,Merge and Reduce,Enumeration and a query optimizer. Self-tuning histogram takes a query as input and generates a query plan for execution. Then a histogram is generated for the final result and the cost is estimated for tuning automatically. 
 
 1.2 data interfaces such as Tableau definitely benefit from a  good physical design since the data extract is through query. But I do not agree with direct adaptation of such a model. Column group pruning does not seem reasonable in human data interface because we always need at least two columns for plotting. We need to take this correlation into account.  The weight for input query is also hard to define as it is strongly related to the user.
+
 1.3 The focuses are different. Autoadmin focuses on data representation rather than data analysis. The target is more general therefore certain techniques such as data cube, bin aggregation does not seem applicable to this Autoadmin.
 
 
-2.1 It aims for both high expressiveness and high performance through optimal physical design with least latency corresponding to input workload.
-2.2 PVD’s topology is similar to  Autoadmin.  It takes a query workload, constructs the  recommendations and outputs the best one. 
+2.1 It aims for both high expressiveness and high performance by recommending the best architectures to adopt corresponding to user's desire interactions. 
+
+2.2 PVD’s architecture recommendation system is like data interface version of autoadmin's DTA. It takes a query workload and constraints, constructs the recommendations and outputs the best one through enumeration. 
 
 ## kg2949: Kevin Gao
 
