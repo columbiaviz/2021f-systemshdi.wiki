@@ -82,6 +82,36 @@ Although the paper is limited in its description of the tool, PVD can intersect 
 - Q5: As specified in Q4, I strongly believe this architecture strongly dependent on autoadmin, especially the cost estimation and query estimation for the input of server physical design optimization.
 
 
+## hz2653: Hazel Zhu
+
+For the autoadmin paper:
+
+1. Summarize the key technique.  Describe the inputs, the outputs, and 
+   the key algorithmic ideas.
+
+The AutoAdmin research project has contributed to the area of automating physical design for relational databases, self-tuning histograms and monitoring infrastructure. For automating physical database design, users input databases, representative workload that is defined as a set of SQL DML statements, constraints such as storage, time and alignment, and get the output of physical design recommendations.  The system prunes the search space of physical design, compresses the workload, selects initial candidates for the compressed workload and choose the best candidate through merging, reducing and enumeration. For self-tuning histograms, the system takes the workload of the input query, outputs an execution plan, which is executed, monitored, and optimized for future similar queries. Instead of relying on single column histograms, AutoAdmin uses STGrid, STHoles and ISOMER that represents multi-dimensional structure, so that the cost for multiple selection conditions on different columns can be better estimated. For database infrastructure monitoring, AutoAdmin introduces SQLCM prototype that takes ECA rules as inputs that specify the monitoring tasks, and produces monitoring results for different queries. 
+
+2. What is its relevance to human data interfaces?   Can it be directly adopted?
+
+In order for a human data interface to achieve good performance and provide good user experience, it is crucial that the corresponding physical design allows efficient query execution. Such a system that helps to tune physical design would allow designers to realize their interface design without being hindered by the physical design.
+
+3. Speculate why Autoadmin doesn't support all of the different types of optimizations
+   that we have read about over the past weeks.
+
+In order for a system to support different types of optimizations, the query needs to be valid for different optimizations, and optimization-specific cost models need to be employed to estimate the cost. AutoAdmin doesn’t support all of the different types of optimizations because it takes a standard yet limited set of queries and it can be costly to have different models and search for the best one when doing optimizations.  
+
+
+For the PVD paper.
+
+1. Summarize the technical contributions.
+   (what is main information/representation/technique that it builds on?)
+
+The paper introduces the PVD tool that recommends directly applicable physical design architecture to the user when user enters interface design specifications, optimization techniques, constraints and expectations. With PVD, users are able to build visualization interface while optimizing the system architecture without the need for a separate design process or special expertise in architectural design. 
+
+2. Since it is a short paper, it lacks many details.  Speculate on its relationship with Autoadmin.
+
+PVD seems to be an extension of AutoAdmin. Similar to AutoAdmin, it also models query workload and recommends architecture with it as one of the inputs, yet in the case of PVD it is the view that are being modeled as SQL queries which allows visualization interface design to be linked with architecture optimization. PVD also addresses one of the limitations of AutoAdmin by providing different and customizable optimizations.
+
 
 
 
