@@ -212,8 +212,10 @@ It seems like PVD is an extension of the Physical Database Design Tuning section
 
 **1. Summarize the key technique.  Describe the inputs, the outputs, and the key algorithmic ideas.**
  
-Inputs: representative workload - SQL statements 
+Inputs: representative workload - SQL statements
+
 Outputs: optimized physical configuration for execution
+
 Key Algorithm: a what-if search algorithm that samples the database to generate hypothetical structures, and searches both top-down and bottom-up for the most efficient physical configuration. 
  
 **2. What is its relevance to human data interfaces?   Can it be directly adopted?**
