@@ -151,5 +151,16 @@ For the PVD paper.
 
 (Answer to 2) It seems that both PVD and Autoadmin are ways to optimize the underlying database query for data access tasks (on one hand, PVD wants to optimize database performance for data visualization tasks, Autoadmin wants to optimize it for general database tasks). Both PVD and Autoadmin seem to use the linear optimization approach towards optimizing queries, with the primary difference being that Autoadmin implicitly learns the users intent by reading queries, whereas PVD has the user directly state the intent of their visualization/query. 
 
+## sl4922: Su Li
 
+1.1 Agrawal et al. forms the physical design problem as a search problem and analyzed its challenges(search space too big, balance/constraint between nodes, scale). To improve the search efficiency, Agrawal et al. proposed to use frequent item set, compress workload input, constrained selection to reduce the search space. The input include Metadata, workload, constraint and the output is the recommended physical design. (to ensure the recommendations are accurate, the search problem should be run frequently to ensure it matches with the workload - Agrawal et al. built a tool to monitor the query plans the optimizer generates.) 
+
+1.2 In this case, the human this interface is interacting with is a DBA. While monitoring the workload, it iteratively make suggestions to the DBA. It's improving the physical design by monitoring the interactions users have made.
+
+1.3 The optimization we read has a focus on the previous workload and many optimizations we read previously does not take that into consideration. In addition, some of the optimizations (late materialization) on the layer close to the Visualization user, which doesn't dominate how the database's physical design.
+
+2.1 Lana et al. present a tool aim to support the visualization designers to design the visualization without neglecting the system architecture. The tool takes in a mixture of design(including interactivity and responsiveness), architectural optimization ideas and limitation of available resources, then output expected response time and recommended optimizations.
+
+
+2.2 Both of them are making optimization recommendations based on query. (Autoadmin is based on workload and PVD is based on the queries the visualization/interaction make.) In PVD, interactions is being modeled differently from views(Audoadmin does not differentiate on this and view both of them as workload).
 
