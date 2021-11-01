@@ -1,22 +1,26 @@
 ### Instructions
 
 
+
 ```
 ## YOUR UNI: YOUR NAME
 
+Which paper did you read?
+
 State the hypothesis, and technical contributions. (1-3 sentences)
 
-State two strong points.  (1 sentence each) 
+State the two strongest points.  (1 sentence each) 
 
-1. a specific technique, experimental design, writing style, etc
-2. a specific technique, experimental design, writing style, etc
+1. point 1
+2. point 2
 
-State 2 weak points.  (1 sentence each)
+State the 2 weakest points of the paper.  (1 sentence each)
 
-1. a specific aspect of the argument, technique, experiment, etc
-1. a specific aspect of the argument, technique, experiment, etc
+1. point 1
+2. point 2
 
-Detailed review: go into more detail about the ideas, techniques,
+Detailed Review: describe the problem that this paper tackles, and the extent
+that the paper is successful.   Describe the techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
 
 
