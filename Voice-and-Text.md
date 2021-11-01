@@ -5,8 +5,6 @@
 ```
 ## YOUR UNI: YOUR NAME
 
-Which paper did you read?
-
 Why is this a problem worth solving? (1-3 sentences)
 
 What makes the contributions unique as compared to prior work, 
