@@ -7,22 +7,29 @@
 
 Which paper did you read?
 
-State the hypothesis, and technical contributions. (1-3 sentences)
+Why is this a problem worth solving? (1-3 sentences)
 
-State the two strongest points.  (1 sentence each) 
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
 
-1. point 1
-2. point 2
+What is the strongest point of this paper?  The weakest?
 
-State the 2 weakest points of the paper.  (1 sentence each)
-
-1. point 1
-2. point 2
-
-Detailed Review: describe the problem that this paper tackles, and the extent
-that the paper is successful.   Describe the techniques,
+Detailed review: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
 
+It helps to characterize interfaces by their task, underlying language (if any),
+how the language maps to interactions, and its visual representation.   
+Do so for the reading.
+
+```
+
+
+# Reviews
+
+```
+
+
+# Reviews
 
 
 ```
