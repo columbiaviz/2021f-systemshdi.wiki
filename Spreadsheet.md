@@ -4,12 +4,13 @@
 ```
 ## YOUR UNI: YOUR NAME
 
+
 Why is this a problem worth solving? (1-3 sentences)
 
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
 
-What is the weakest point of this paper? 
+What is the strongest point of this paper?  The weakest?
 
 Detailed review: go into more detail about the ideas, techniques,
 strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
