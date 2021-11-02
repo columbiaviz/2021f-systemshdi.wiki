@@ -84,3 +84,22 @@ Despite the pleasant results, the paper leaves many questions on the table, such
 - Task #3: With the results on hand, voice it via a text-to-speech mechanism.  
 - No visual representation, but rather audio representation in the form of sentence(s) that summaries the query results best for the user given their previous queries and understanding of human-audio interpretation. 
 - Underlying language + mapping: English (speech to text) -> SQL -> English (text to speech)
+
+## cab2299: Ciaran Beckford
+
+Q1: I read the “Data Vocalization with CiceroDB” paper.
+
+Q2: Data vocalization is an attempt towards more inclusive data analytic systems as they allow for blind researchers to listen to the system deliver reports on the data trends which they would not be able to do with the dominant data visualization systems of today. Inclusivity aside, it also targets a different type of data presentation that is both impactful but fleeting. Vocalization systems are becoming more and more popular every year like Siri and Amazon Alexa. 
+
+Q3: Data vocalization is a relatively nascent field, so there are not too many systems that already exist, and the ones that do focus/assume smaller datasets whereas CiceroDB is designed for larger data sets. The paper mentions that although data vocalization research is rather limited, natural language text generation for data has been extensively studied. However, CiceroDB even varies from these systems as it takes into account query processing and not just generation. The lack of prior research certainly makes this problem more difficult. 
+
+Q4: The strongest point of the paper was the query processing and audio generation. The system would sample the audio sentence by sentence and instead of waiting for all of the input to be processed, the system would generate its voiced output while still processing the input in the background. The weakest point of the paper was the description of the user study. It was not very detailed what exactly CiceroDB was being compared against in their Amazon Turk study. 
+
+Q5:
+The CiceroDB is a novel data vocalization system that works on large datasets. Limited prior work in the field has vocal interaction systems that work only on smaller data sets. CiceroDB focuses primarily on the query processing and vocalization aspects of the system. The input is largely abstracted away using Google’s Text-to-Speech or keyboard input to enter the query. The system relies on caching (using the user’s history) and the underlying system to quickly process a sequence of SQL commands. The system instead of separating this processing and voice generation steps into two parts treats it as one problem. They call this a holistic approach to vocalization. Doing this together allows it to both process and generate speech at the same time so that the speech results are ready when they are needed. I found this aspect of the system particularly interesting. The system in evaluating the text fragments that the voiced output may produce, also considers the user and their beliefs. If it thinks something is obvious to the user and not worth talking about, it will have a lower score in its evaluation tree. Nevertheless, it still wants to balance finding new information/trends for the user and not straying too far from the user’s own held beliefs about the dataset. The weakest part of the paper was the evaluative section. The system was evaluated against prior systems in an Amazon Turk study, but not much attention was given to this section in the paper. 
+
+
+Q6: 
+Task: 1) Take in voiced input using Google’s Text-to-Speech or have the user type in the query 2) Sample the query result from system processing or cache 3) Evaluate quality of speech samples and pick which samples to choose 4) produce summary and simple Text-to-Speech results. 
+
+Underlying language: CiceroDB defines its own language for representing its “holistic vocalization” techniques. The language takes in a query, q, a result R(q), a history of previous queries, h, a thresholding speech length, L, and three functions that target the speech search space, user beliefs, and distance. The system using this language minimizes the distance between the initial query result and the user’s belief. This minimization results in the vocalization efforts of the system. 
