@@ -55,3 +55,32 @@ One strong aspect of the paper is the novelty of the approach in addressing the 
 CiceroDB is a database system that is built around the use of vocal output when processing queries. There are a few challenges that are specific to creating a database that is focused solely on the use of vocal outputs. Firstly, the delivery of the vocal outputs is considered gradual, meaning the information is provided throughout the delivery of the vocalized sentence rather than being presented instantaneously as is done through visualizations. Additionally, the use of vocalized outputs means that the user has less control over the query outputs than they would when presented with a visual. This coincides with the final challenge of vocalized query outputs: the output is considered fleeting since the user can miss what the database said, or they have to rely on their memory in order to interpret the result of the query. CiceroDB attempts to reconcile these challenges by providing high-level query results to the users. Doing so should allow the users to commit the results of their queries to memory rather than having to memorize the intricate details of more robust query results. CiceroDB takes advantage of the use of high level query results in order to optimize the performance of the database. The system restricts which data it can process at once depending on the query given by the user. Additionally, the system processes the results while it is returning them; for instance, in a two sentence query result, the second sentence is being processed during the delivery of the first sentence. This approach in particular is said to drastically improve the performance of the database system. 
 
 The overall task of CiceroDB is to provide high level query results to users through an auditory delivery method. The underlying language of the system is SQL, as the vocal inputs of the user are directly translated into SQL queries (alternatively, the user can plainly type in SQL queries to the system). CiceroDB lacks a visual representation; it’s the whole point of the database system. Rather than providing visual representations of the provided queries, CiceroDB provides high level query results through voice.
+
+## cee2130: Carlos Eguiluz Rosas
+
+**Paper:** CiceroDB
+
+**Problem Worth Solving:**
+Visually-impaired data users (e.g. analysts, scientists) cannot discern visual outputs when analyzing data, so the idea of using auditory output as a means of communicating analysis makes the process and field more accessible. At the same time, there’s a consumer shift towards using speech-based interfaces (e.g. Amazon Alexa) that not only answers data-related questions with low latency but also summarize key takeaways in a digestible manner. 
+
+**Unique Contributions & Difficulty:**
+
+Unlike other database systems that support analysis of smaller data sets, CiceroDB supports that of large data sets and summarizes query results within voice descriptions (i.e. sentences) generated in an efficient manner. Regarding the latter, traditional query results are generally fully outputted meaning that the level of detail is high and there is a lot of information to tell. However, given the fact that audio outputs are temporal in nature, fully outputted query results are discouraged. CiceroDB, on the other hand, evaluates the query partially, focusing on the meaningful components to the user so that the voice description is well balanced (i.e. holistically evaluated). The difficulty of the contribution is balancing query output and voice descriptions to assure low-latent, concise, and meaningful insight. 
+
+**Strongest Point:** The “Design Consideration” section is well constructed to inform us about the differences in how users interpret vocal versus visual outputs and why there’s a need for better speech-based interfaces. 
+
+**Weakest Point:** The part about how the system determines the user’s inference as a means of shortening the output is not well explained. (How does it work?)
+
+**Detailed Review:**
+
+The idea of deriving fast, yet natural voice descriptions that involve querying large datasets is valuable not only to the everyday consumer purchasing voice interfaces to answer their everyday questions but also to the research community that aims to make data analysis more accessible while maintaining the complexity of the query. The paper proposes a system that, with the help of their vocalization processing pipeline, can do all that as shown by their preliminary results. As opposed to outputting full query results via voice descriptions, this paper looks at the best way to summarize such results and communicate them best via voice descriptions. By investigating the differences in how users interpret vocal versus visual outputs, the author is able to create a system that’s curated for user accessibility and acceptance. 
+
+Despite the pleasant results, the paper leaves many questions on the table, such as its mechanism for determining the user’s inference and inner workings of the vocalization processing pipeline. Regarding the former, there’s no explanation for how it works which leads me to question how the system determines prior knowledge and context. Regarding the latter, I believe there should be some explanation on how the vocal descriptions were generated, coupled with the query samples, and planned out so that the system can assure low-latent concise vocal descriptions. Overall, I think this paper is pretty interesting and could be improved with more explanations of the points mentioned above. 
+
+
+**Characterization:**
+- Task #1: Translate a voice input into an OLAP-related query using a speech-to-query mechanism so that the system can determine what kind of data to output. 
+- Task #2: Using the query, generate a voice description that contains the query results within a well-written and summarized sentence that gives the system time to process any remaining queries via the vocalization processing pipeline.
+- Task #3: With the results on hand, voice it via a text-to-speech mechanism.  
+- No visual representation, but rather audio representation in the form of sentence(s) that summaries the query results best for the user given their previous queries and understanding of human-audio interpretation. 
+- Underlying language + mapping: English (speech to text) -> SQL -> English (text to speech)
