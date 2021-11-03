@@ -187,10 +187,11 @@ Q1: NL4DV paper
 
 Q2: 
 
-The paper proposed NL4DV, a natural language interface (NLI) for visualization, which has great promises for visual data analysis.
+The paper proposed NL4DV, a natural language interface (NLI) for visualization, which has great promises for visual data analysis. 
 
+Q3:
 
-Why is this a problem worth solving? (1-3 sentences)
+Besides implementing GUI and rendering views, current visualization system developers must also implement an NLP module to interpret queries. Especially for developers without NLP experience, this task is non-trivial, requiring significant time and effort in learning and development. 
 
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
