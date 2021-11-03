@@ -287,3 +287,38 @@ CiceroDB integrates vocalization output with query planning and execution. When 
 **Task, Language, Interaction**
 
 CiceroDB's task is to convey query results to a user, specifically in responding to queries when a user is not able to view visual output on a display. A user either inputs SQL directly or uses an auxiliary voice-to-SQL interface. Ultimately, CiceroDB is operating on a SQL query. The language of the overall system is (history, current query) ⇒ next vocalization. Interaction with the system evolves as the user issues more queries and the session history expands.
+
+
+## yt2448: YY Teng
+ 
+**Data Vocalization with CiceroDB**
+ 
+**Why is this a problem worth solving?**
+1. There are needs in applications, both in enabling blind-accessible data analysis and in voice assistive data query when the user might be preoccupied visually. 
+
+2. Vocalization, compared to visualization, offers a different set of display properties: gradual, fleeting and system control. 
+
+3. Vocalization of large data queries is hard.
+ 
+**What makes the contributions unique as compared to prior work, and why is the problem difficult?**
+
+Compared to prior work, this focus on large query results, optimized processing, and summarized voice output. Vocalization of large queries requires a high level summary rather than display of tuple level information. Based on different use cases, it is hard for the system to automate the level of details, what data to process, how to process them efficiently, and how to summarize for output. 
+ 
+
+**Strong point:** 
+
+Section 3 problem model successfully translates real-world motivations into an abstract but concrete query model. The complex relationship between user assumptions, query, query history, dataset, length limit, and summarized output are well captured and very useful in guiding the system design in the following section. 
+
+
+**Weak point:** 
+
+Details of the 4 sub-components. The paper does not go deep into how the languages of 4 sub-components look and work. I suspect they might be inspired by prior works in NLP, data performance, data recommendation research. If so, the authors should explicitly present what they borrow from prior work, how they are being used and combined, and what are the steps forward.  Some mentions in the Related Works section, but I would like to learn more about the implementation in Section 4 the system overview. 
+ 
+**It helps to characterize interfaces by their task, underlying language (if any), how the language maps to interactions, and its visual representation. Do so for the reading.**
+
+Task: summarize partial dataset on a high level with user exploratory assumptions, in a threshold of processing time and output length. 
+
+Language: SQL + 4 sub-components. The sub-components translate natural language input to queries, select data retrievals, decide processing sequence and granularity, and generate natural language word outputs. The components together create a holistic system process that combines data processing and vocalization. 
+
+Interaction & Representation: Sampler and Generator are the two sub-components responsible for interaction and representation. User’s input keywords decide what data Sampler retrieves from underlying database, and Generator also uses these keywords and query results to assemble voice outputs. System assumes that user exploratory analysis starts from high level aggregation, then gradually makes filter or comparison queries. With this assumption, the Evaluator and Planner can optimize memory buffer and process performance. 
+
