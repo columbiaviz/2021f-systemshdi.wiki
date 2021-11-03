@@ -201,13 +201,12 @@ Weakest point: the system uses data values to infer attribute types, which might
 
 Q5：
 
-The paper points out the difficulties for visualization developers who may not have a strong NLP background and presented NL4DV as the solution. Currenlty, the system doesn't seem to be automatic enough and doesn't support using custom NLP models for attribute and task inference. Hopefully, those will be included in future development of the model.
+The paper points out the difficulties for visualization developers who may not have a strong NLP background and presented NL4DV as the solution. Currenlty, the system doesn't seem to be automatic enough and doesn't support using custom NLP models for attribute and task inference. Hopefully, those will be included in the future development of the model.
 
 Q7：
 
-It helps to characterize interfaces by their task, underlying language (if any),
-how the language maps to interactions, and its visual representation.   
-Do so for the reading.
+NL4DV uses NLP techniques to convert the natural languages to "attributes," “task," and "visualizations."
+
 
 ## awy2108: Alex Yao
 
