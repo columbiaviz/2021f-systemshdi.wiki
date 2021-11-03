@@ -116,3 +116,32 @@ Q3. Weakness. The way authors design the experiment does not demonstrate Ciceron
 Q4. Unfortunately, there is an unsolvable weakness in a vocalization query system like CiceroDB due to the expressiveness of the query. A query may be expressed in countless ways with different word choice, syntactic, etc. As complexity increases, how to capture the semantic from audio becomes a key issue. I believe this is the reason why authors directly execute queries in the experiment rather than vocalize the question. The speech to query part is not well demonstrated. 
 
 Q5. There are 3 tasks CiceroDB aims to perform. 1.take a query as input in text or in speech. 2. Gather query results. 3.vocalize the query result. 
+
+## sl4922: Su Li
+
+1. Data Vocalization with CiceroDB
+
+2. It aims to address the cases where visual output of large data set is either impossible or undesirable while most of the research are focused on visual output. (Blind users, voice assistant, like Alexa)
+
+3. Prior work in Data vocalization focused on extracting information from small dataset and this work focuses on supporting large data set. This problem is difficult due to the nature of vocalization. Vocal output delivery is gradual and the persistency is fleeting, which means that if a the analysis is not summarized, the user will not work efficiently with voice. (Especially given the user's short-term is limited and might not be able to hold all the voice input. Users cannot pause the input to comprehend since the system has the control.) 
+
+
+4. Strong point: The paper did a detailed comparison between visualization/vocalization and followed up with the implications. The comparison helps reader to understand the difference and the implications draws the outline for the design. They work together to show the user the problems, the opportunities.
+Weak point: Length of a speech is a set constant. The length of analysis can vary due to many things, including the data source and the complexity of the result. This length should be dynamic.
+
+5. Continuing with the length of a speech, there are several factors effecting the users' best suitable vocal input length:
+- data source. In some extreme case, a variable can have 5 words count. If the total length is set to 10, then there is very limited space for the information to be passed through.
+- the level of query. A high level summary of 20 words and a detailed stats of a query result of 20 words are not of the same difficulty to memorize/comprehend.
+- user's familiarity of the topic. If a user is less familiar with the topic, the acceptable length might be shorter since it takes the user more effort to comprehend.
+Therefore, similar to the approach Trummer takes with the search space, the length of a speech should be adjusted either based on the above factors or based on user feedback(eg. increase the length if the user does not ask to repeat. decrease the length if the user asked to repeat) 
+
+
+6. Task: many tasks, excluding enjoy, present, produce. (eg. look up information, identify a pattern)
+- Example case:
+  User: How is the weather today? (Task: summarize)
+
+  System: High will be 70 degree and low will be 60 degree.(speech to query->sampler(sql to Postgres)->update evaluator-> planner select-> generator generate voice output.)
+
+  User: Will the weather reach 65 in the morning? (Task: look up information)
+
+  System: It will reach 67 degree in the morning. (speech to query->sampler(read from buffer since this query does not need new data compared to the previous query)->update evaluator-> planner select-> generator generate voice output.)
