@@ -103,3 +103,16 @@ Q6:
 Task: 1) Take in voiced input using Google’s Text-to-Speech or have the user type in the query 2) Sample the query result from system processing or cache 3) Evaluate quality of speech samples and pick which samples to choose 4) produce summary and simple Text-to-Speech results. 
 
 Underlying language: CiceroDB defines its own language for representing its “holistic vocalization” techniques. The language takes in a query, q, a result R(q), a history of previous queries, h, a thresholding speech length, L, and three functions that target the speech search space, user beliefs, and distance. The system using this language minimizes the distance between the initial query result and the user’s belief. This minimization results in the vocalization efforts of the system. 
+## cc4651:Chuhui Chen
+I read the CiceroDB paper.
+
+Q1. This paper provides vocalization as an alternative option other than visualization to increase the expressiveness of query results . This approach is particularly useful for people with vision impairment.
+
+Q2. Compare to prior work, CiceroDB uses a sampling technique that provides an approximate vocalization of the result to increase the efficiency. The difficulty of the issue is to make a compromise between accuracy and latency. It is hard to determine a universal standard of acceptance due to the variety of tasks which users want to perform. 
+
+Q3. Strong point.  The paper states the limitations of vocalization query which legitimize why approximation is good enough. 	
+Q3. Weakness. The way authors design the experiment does not demonstrate Cicerone's performance on processing speech as input. 
+
+Q4. Unfortunately, there is an unsolvable weakness in a vocalization query system like CiceroDB due to the expressiveness of the query. A query may be expressed in countless ways with different word choice, syntactic, etc. As complexity increases, how to capture the semantic from audio becomes a key issue. I believe this is the reason why authors directly execute queries in the experiment rather than vocalize the question. The speech to query part is not well demonstrated. 
+
+Q5. There are 3 tasks CiceroDB aims to perform. 1.take a query as input in text or in speech. 2. Gather query results. 3.vocalize the query result. 
