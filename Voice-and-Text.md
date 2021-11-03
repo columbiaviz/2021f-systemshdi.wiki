@@ -225,3 +225,41 @@ Weakest Point: Scalability. The authors attach their system to a single table of
 The target audience for NL4DV is visualization developers who are not well versed in NLP techniques. NL4DV users can use default NLP modules to generate visualizations of single table data from natural language. For example, a user may ask “Create a plot of acceleration over time” and the module will generate a Vega-lite spec of a scatter plot of the data over time. The system is shown to apply in many different scenarios such as Jupyter notebooks and generating D3 specs. Because the project spans the entire workflow and seeks to be generalizable, it uses fairly simple techniques in each section. The actual NLP modules are not considered state of the art anymore (although admittedly NLP as a field advances extremely quickly), and there is some “hard-coding” in the sense that each visualization task must be explicitly encoded and matched for. One of the major weaknesses is that they specify in the introduction this idea of queries that lack attributes, tasks, and visualizations. For example, someone might ask “visualize rating and budget.” This is not addressed in the actual experiments and it seems the system as of now cannot handle this behavior.
 
 NL4DV does not exactly fit the “task” and “language” mapping because it provides a system for performing all sorts of tasks and languages. It uses English as the visualization language, then presents the necessary NLP techniques required to extract tasks and attributes to create visualizations. It is essentially a translation mechanism from English to Vega-lite.
+
+
+## kg2949: Kevin Gao
+
+Which paper did you read?
+
+Data Vocalization with CiceroDB by Immanuel Tremmer
+
+Why is this a problem worth solving? (1-3 sentences)
+
+There exists a section of the population that is unable to use visual query tools. The example given were those without sight (as in a literally blind person), although other examples could be in situations where there are those with weak sight and those who need to avoid using computer screens (for instance, this writer when he once started bleeding from both eyes after rupturing a number of blood vessels behind his eyes). 
+
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
+
+The unique contribution as stated by the paper is the first contribution of an auditory query system that uses an audio output medium. It’s stated that previous works have not output query results in an auditory format, where they auditory output of CiceroDB is unique. 
+
+What is the strongest point of this paper?  The weakest?
+
+I feel that the strongest point of the paper lies in its relative strength in clearly defining the auditory channel as well as the unique characteristics that an auditory encoding/result needs to follow (noting that since time is an essential feature in all auditory data, then encoding must take advantage of relatively limited human short-term memory. 
+
+On the other hand, I feel that there were some weaknesses in defining how to limit the data to only short-term memory, as well as no mention of Weber’s law for auditory perception, of which there exists some degree of research and may be germane to the task of CiceroDB. Additionally, while it does agree with their stated objective that query results using CiceroDB need to e compact to fit into the auditory response process loop, it seems that the language and functionality of CiceroDB is quite limited. 
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+CiceroDB is an interesting database system in that it’s designed as a database system that operates purely off of auditory loops, using audio for both input and output. The stated use-case (for usage by people who are unable to use traditional visual database systems) is unique compared to everything we’ve seen so far, and I personally found it useful to note some of their observations regarding aspects of the human auditory experience and how it informed their product design. The purely auditory usage loop seems like it could be useful for EDA and basic analysis of data. 
+
+Nitpicking over their stated assumptions a bit however, I would like to contest their assertion that auditory data essentially requires a temporal element and requires short-term memory. Instead of returning results in complete sentences, they ignore other ways that one could encode data within an auditory context, such as by holding a single note and changing its pitch, distortion/gain or variance. While there is still some temporal element (in that the human must hear the noises for a few moments to understand), it should be noted that it should then be possible to convert real datasets into a sort of auditory soundscape. This seems possible, since according to Weber’s law humans can perceive changes and patterns in data if the stimuli is edited proportionally to the amount of current stimuli (Harrison et al, Ressink et al). In that way, one could possible visualize a line chart by variations in pitch, a bit like a legato guitar solo or a violin performance. This may sound ridiculous to the sighted among us, but given the different sensory ecosystem of the visually challenged, it stands to reason that one might be able to expand CiceroDB or such visual data into the auditory realm. 
+
+It helps to characterize interfaces by their task, underlying language (if any),
+how the language maps to interactions, and its visual representation.   
+Do so for the reading.
+
+The task for this interface seems to be located firmly within the ‘discover’ task in the Munzer typology, or possibly ‘enjoy’ (never mind my personal complaints about how ‘enjoy’ is just a catch-all for things that don’t fit into other components of the Munzer typology). The amount of exploration possible however is a bit constrained by the limited expressiveness of CiceroDB. The underlying language is a subset of SQL expressions that CiceroDB supports, converting human language (presumably English) into a series of SQL queries to result summary data on the underlying dataset. There exists some NLP system that follows Monte-Carlo tree search based on auditory input, that converts spoken word input into SQL statements, which is then processed by CiceroDB and summary (spoken word) output is returned. Since CiceroDB is purely auditory, there is no ‘visual’ representation, although auditory representation show relatively simple query structure, such as ‘there is a 20% increase in the annual income in area X’, or ‘the average mid-career salary is 50k’. 
+
+
+
