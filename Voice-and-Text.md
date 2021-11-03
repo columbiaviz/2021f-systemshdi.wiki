@@ -179,3 +179,27 @@ Areas of Improvement: aside from the aforementioned weakest point about the user
 It helps to characterize interfaces by their task, underlying language (if any), how the language maps to interactions, and its visual representation.   Do so for the reading.
 
 The task of CiceroDB is to first convert natural language voice input into SQL queries, and then generate high-level summary of query results in the form of voice output. 
+
+
+## sc4294: Shelly Cheng
+
+Q1: NL4DV paper
+
+Q2: 
+
+The paper proposed NL4DV, a natural language interface (NLI) for visualization, which has great promises for visual data analysis.
+
+
+Why is this a problem worth solving? (1-3 sentences)
+
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
+
+What is the strongest point of this paper?  The weakest?
+
+Detailed review: go into more detail about the ideas, techniques,
+strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+
+It helps to characterize interfaces by their task, underlying language (if any),
+how the language maps to interactions, and its visual representation.   
+Do so for the reading.
