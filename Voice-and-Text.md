@@ -195,7 +195,7 @@ Besides implementing GUI and rendering views, current visualization system devel
 
 Q4: 
 
-Strongest point: 
+Strongest point: the paper presented a new NLI system for visualization. The system itself is the largest contribution to the field.
 
 Weakest point: the system uses data values to infer attribute types, which might result in errors and requires developers to use other helper functions to overwrite the error. 
 
