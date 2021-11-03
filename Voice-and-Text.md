@@ -264,4 +264,30 @@ Do so for the reading.
 The task for this interface seems to be located firmly within the ‘discover’ task in the Munzer typology, or possibly ‘enjoy’ (never mind my personal complaints about how ‘enjoy’ is just a catch-all for things that don’t fit into other components of the Munzer typology). The amount of exploration possible however is a bit constrained by the limited expressiveness of CiceroDB. The underlying language is a subset of SQL expressions that CiceroDB supports, converting human language (presumably English) into a series of SQL queries to result summary data on the underlying dataset. There exists some NLP system that follows Monte-Carlo tree search based on auditory input, that converts spoken word input into SQL statements, which is then processed by CiceroDB and summary (spoken word) output is returned. Since CiceroDB is purely auditory, there is no ‘visual’ representation, although auditory representation show relatively simple query structure, such as ‘there is a 20% increase in the annual income in area X’, or ‘the average mid-career salary is 50k’. 
 
 
+## jat2164: Jeff Tao
 
+**Paper**: CiceroDB
+
+**Problem Worthiness**
+
+It is not always possible for a user to interface with visual output, either because the user is visually impaired or is in a situation in which they are not looking at a screen. However, alternatives to visual output are under-studied in the database literature, especially in the case of large datasets and large query results.
+
+**Contributions & Problem Difficulty**
+
+Prior work on non-visual query output assumes that the result set is small enough to be read out tuple-at-a-time in its entirety. However, this paper is focusing on the use case of vocalized output for queries over large data sets that may have large result sets. Due to the low rate of information transfer via vocalization, and the way that users interpret vocalizations (have to listen to and process every word, limited working memory), vocal output must focus on high-level features. CiceroDB's main contribution is its recognition that the low rate of output (on the order of multiple seconds per fact read aloud) and focus on high-level details gives opportunities for optimizations that would not otherwise be possible. By integrating tightly with the query planner, CiceroDB is able to avoid doing work that will not contribute to the final high-level summary, while computing operations in a pipelined fashion to minimize initial response latency and avoid gaps between sentences.
+
+**Strong and Weak Points**
+
+The strongest point of this paper is its identification of the peculiarities of voice output. This is a design framework that can generalize beyond the scope of the CiceroDB system and apply more broadly to any voice output system. Furthermore, CiceroDB motivates the need to integrate vocalization output with query planning and execution due to the unique restrictions on detail and latency that vocalized output imposes.
+
+The weakest point of this paper is the user model. CiceroDB relies on a user model as a core component of its distance function when searching the space of possible vocalizations. Without a correct model of the user, CiceroDB may produce outputs that are confusing to the user. The system does not have any provision for feedback from the user. Instead, the user model makes assumptions about what the user can infer from the preceding output and what the user is likely to infer when told a certain fact. A natural behavior when having an analytical conversation with someone is to say "wait, can you explain that again?"
+
+**Detailed Review**
+
+CiceroDB models vocalized query output as a search problem, taking into account the current query, query & result history of the current session, length of candidate vocalized outputs, and a model of a user's current belief about the results. Its goal is to find a next vocalization that best minimizes the distance between the user's belief and the true result while staying under a configured vocalization length threshold.
+
+CiceroDB integrates vocalization output with query planning and execution. When processing the results for a query, the query planner avoids generating fine details that will not be vocalized. Furthermore, the query engine pipelines output, processing results for the next sentence while the current sentence is still being spoken, to avoid gaps between sentences while avoiding a long initial response latency from pre-generating the full results before responding.
+
+**Task, Language, Interaction**
+
+CiceroDB's task is to convey query results to a user, specifically in responding to queries when a user is not able to view visual output on a display. A user either inputs SQL directly or uses an auxiliary voice-to-SQL interface. Ultimately, CiceroDB is operating on a SQL query. The language of the overall system is (history, current query) ⇒ next vocalization. Interaction with the system evolves as the user issues more queries and the session history expands.
