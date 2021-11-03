@@ -201,10 +201,7 @@ Weakest point: the system uses data values to infer attribute types, which might
 
 Q5：
 
-Overall, I think the system doesn't sound smart enough. As the paper suggests, NL4DV targets visualization developers who may not have a strong NLP background, and doesn't support using custom NLP models for attribute and task inference. 
-
-Detailed review: go into more detail about the ideas, techniques,
-strengths, weaknesses, and areas of improvement. (1-2 paragraphs) 
+The paper points out the difficulties for visualization developers who may not have a strong NLP background and presented NL4DV as the solution. Currenlty, the system doesn't seem to be automatic enough and doesn't support using custom NLP models for attribute and task inference. Hopefully, those will be included in future development of the model.
 
 Q7：
 
