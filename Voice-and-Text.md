@@ -191,7 +191,11 @@ The paper proposed NL4DV, a natural language interface (NLI) for visualization, 
 
 Q3:
 
-Besides implementing GUI and rendering views, current visualization system developers must also implement an NLP module to interpret queries. Especially for developers without NLP experience, this task is non-trivial, requiring significant time and effort in learning and development. 
+Besides implementing GUI and rendering views, current visualization system developers must also implement an NLP module to interpret queries. Especially for developers without NLP experience, this task is non-trivial, requiring significant time and effort in learning and development.
+
+Q4: 
+
+ 
 
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
