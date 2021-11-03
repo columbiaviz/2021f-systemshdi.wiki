@@ -145,3 +145,32 @@ Therefore, similar to the approach Trummer takes with the search space, the leng
   User: Will the weather reach 65 in the morning? (Task: look up information)
 
   System: It will reach 67 degree in the morning. (speech to query->sampler(read from buffer since this query does not need new data compared to the previous query)->update evaluator-> planner select-> generator generate voice output.)
+
+
+## hz2653: Hazel Zhu
+
+Paper: CiceroDB
+
+Why is this a problem worth solving? (1-3 sentences)
+
+This is a problem worth solving because data visualization are exclusive for sighted users, while unsighted users are not able to access the data presented in visualizations. Therefore, looking into the area of data vocalization increases the accessibility of data. Additionally, even for sighted users, having the option to have queries being vocalized can help them explore data from large dataset as data vocalization produces high level descriptions of the query results.
+
+What makes the contributions unique as compared to prior work, and why is the problem difficult?
+
+The contributions of CiceroDB are unique because:
+1. It targets at analyzing large datasets;
+2. It supports holistic vocalization by having specialized processing strategies for voice answering;
+while prior work on data vocalization is either limited by the amount of data they can process or the type of data they can process (time-series data).
+
+The problem is difficult because data vocalization is very different from data visualization: voice output is fleeting and is revealed gradually, and people’s short term memory is limited. Therefore, it is important to have a constraint on the length of the voice output to ensure that the output can be perceived by the users in an effective way. However, selecting the most valuable information to present can be difficult. 
+
+Strongest point: the paper presents its design considerations clearly.  It highlights the distinctions between voice output and visual output, and presents design implications that stem from the unique characteristics of voice output. This lays the assumptions and their justifications for the later part of the paper, making the readers well-informed.
+
+Weakest point: the user study involved in this research can be implemented with more details - having AMT workers prefer one vocalization method may not necessarily indicate that this method is able to represent query results in a more effective way. 
+
+Areas of Improvement: aside from the aforementioned weakest point about the user study,  I feel that this paper could have gone into more technical details about how each of its component in the pipeline is constructed. For example, how the generator generates candidate speech fragments and how evaluator makes the update, etc. Currently, the paper only presents a high-level overview of the pipeline, which is hard for readers to evaluate whether it is indeed trustworthy. 
+
+
+It helps to characterize interfaces by their task, underlying language (if any), how the language maps to interactions, and its visual representation.   Do so for the reading.
+
+The task of CiceroDB is to first convert natural language voice input into SQL queries, and then generate high-level summary of query results in the form of voice output. 
