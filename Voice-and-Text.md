@@ -209,3 +209,19 @@ Q7：
 It helps to characterize interfaces by their task, underlying language (if any),
 how the language maps to interactions, and its visual representation.   
 Do so for the reading.
+
+## awy2108: Alex Yao
+
+Paper: NL4DV
+
+The fundamental problem addressed by this paper is using natural language to generate visualizations. We discussed many different visualization specification languages in the past, such as VisQL and Vega-lite. However, many people are accustomed to asking questions about data in English and the process of learning a visualization language takes extensive effort. This paper allows users to ask visualization queries in plain English and generate appropriate visualizations.
+
+NL4DV can be seen as a generalization of previous projects which focused specifically on one type of visualization or one type of language input. DataTone is one example of an NLI visualization system that specifically determines ambiguity within NLP queries to create interaction widgets. Another example is Eviza, a project by Tableau to provide natural language commands to Tableau. NL4DV noticed that all these systems use the same workflow: analyze the data for keywords -> analyze NLP queries -> match tags to visualization specifications. As such, they construct a system which can support many different NLI systems including DataTone.
+
+Strongest Point: The generalizability is very nice, although not the authors admit it is not fully developed. It should be possible to switch out NLP modules so more advanced users can provide more modern NLP techniques and plug in different visualization specs. They provide a very nice example of their system applied in a Jupyter Notebook.
+
+Weakest Point: Scalability. The authors attach their system to a single table of relatively small size, since the NLP module needs to index every single unique data word as a potential “tag” from natural language. Additionally, it only supports single table interactions. Data may be split across multiple tables in a relational system that need to be joined. 
+
+The target audience for NL4DV is visualization developers who are not well versed in NLP techniques. NL4DV users can use default NLP modules to generate visualizations of single table data from natural language. For example, a user may ask “Create a plot of acceleration over time” and the module will generate a Vega-lite spec of a scatter plot of the data over time. The system is shown to apply in many different scenarios such as Jupyter notebooks and generating D3 specs. Because the project spans the entire workflow and seeks to be generalizable, it uses fairly simple techniques in each section. The actual NLP modules are not considered state of the art anymore (although admittedly NLP as a field advances extremely quickly), and there is some “hard-coding” in the sense that each visualization task must be explicitly encoded and matched for. One of the major weaknesses is that they specify in the introduction this idea of queries that lack attributes, tasks, and visualizations. For example, someone might ask “visualize rating and budget.” This is not addressed in the actual experiments and it seems the system as of now cannot handle this behavior.
+
+NL4DV does not exactly fit the “task” and “language” mapping because it provides a system for performing all sorts of tasks and languages. It uses English as the visualization language, then presents the necessary NLP techniques required to extract tasks and attributes to create visualizations. It is essentially a translation mechanism from English to Vega-lite.
