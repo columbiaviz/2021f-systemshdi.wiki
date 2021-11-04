@@ -11,9 +11,11 @@ and why is the problem difficult?
 
 What is the strongest point of this paper?  The weakest?
 
-What are the strengths of spreadsheet interfaces and what
-expressiveness _should_ spreadsheet interfaces have that
-they currently do not?
+What are unique characteristics of spreadsheet modalities?
+(consider them in general, beyond the specific paper)
+
+How could they be exemplified or improved upon further?
+
 ```
 
 
