@@ -54,3 +54,20 @@ Q3. The strongest  point of this paper is the specific almost tutorial-like expl
 Q4.I think an unique characteristic of spreadsheet modality that other visualizations rarely have is the complete display of individual data points with all of the information such data points might contain. Such a display in turn allows calculation such as aggregation and filtering to be done on the data very easily and visibly (I think this is the reason why Excel is popular too). This feature might be lacking in a lot of other visualization modality which emphasize the use of shapes. 
 
 Q5. As mentioned in other comments, spreadsheet modality takes up screen space linearly proportional to the size of the data due to its display of all possible data points and their relevant information on the screen. I think an interesting approach to solve this problem would be sampling data points while the final calculation is being built and being able to hide or expand data points. 
+
+
+## hp2565 Haoran Pu
+
+- Data inquiry directly based on database manipulation is challenging for domain experts who have few coding skills. Given domain experts are mostly dealing with spreadsheet-like data structures (view/excel), a data interface where users can retrieve and analyze data based on consecutive manipulation of the spreadsheet interface. Given programmer is still a minor proportion compared with domain experts, this is worth solving in the sense to make the database available to wilder audiences.
+
+- The inherent problem is the expressiveness of the spreadsheet: direct data manipulation and viewing the corresponding result requires the language have at least the expressiveness of SQL query language, while spreadsheet seems to have lower expressiveness (for any spreadsheet result, we can have a SQL query to describe it) and all prior research can only show partial completeness. And this challenge shows the distinctiveness of this paper: it's the first one that shows a spreadsheet is expressive enough to model any SQL query.
+
+- I like the detailed mention of the technical detail on the product and how a user can complete an arbitrary SQL query by the workflow of the interface. From a technical standpoint, it's sufficient to show why such implementation can demonstrate the completeness of the spreadsheet to SQL language. Weak point: unlike visual where there is an abstract language to describe the mechanism behind the product Polaris, this one does not have, which leaves the challenge on why such a solution actually solves the completeness problem, what's the pipeline process, and how to improve it in an abstract way.
+
+- There are at least 3 characteristics:
+    - it uses hierarchical layers of nested columns for the dense representation of the data, compared with the flattened structure in most SQL views.
+    - If we posit this product into a succinct-visual spectrum (similar to GUI vs terminal), I would say this one has rich visual representation to lower the bar of entry but the manipulation is not efficient.
+    - Limited space: the resolution of the screen is only at a certain level where any data display beyond the resolution can be truncated for efficiency optimization.
+
+
+- The consecutive operations of the spreadsheet solve the query problems in some sense via divide and conquer, but it doesn't address the problem that sometimes the query is just not long but tricky to get the correct result. Although this problem is challenging to solve, we still have some primitive ideas: providing the intermediate query where the domain expert can ask database specialists to fix the tricky query part.
