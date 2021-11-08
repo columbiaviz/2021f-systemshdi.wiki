@@ -210,10 +210,12 @@ The following two suggestions are based on what bothered me when I tried learnin
 
 ## sc4294: Shelly Cheng
 
-What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+Q1: This paper provides a spreadsheet-like solution to directly manipulate nested relationship results. It allows users to query specification through direct manipulation of results, and the ability to view and modify any part of the current query without departing from direct manipulation interface, and SQL-like expressiveness. 
 
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
+
+Q2:
 
 What is the strongest point of this paper?  The weakest?
 
