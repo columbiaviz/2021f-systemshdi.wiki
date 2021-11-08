@@ -224,3 +224,40 @@ Weakest: There're only 28 users who participated in the user resereach, which is
 Q4: Spreadsheet uses table format, which is one of the most common ways to store data in daily life. It's very intuitive for users to use and manage the data. Most people have to learn it in elementary or secondary schools.
 
 Q5: More visualization features other than a bar chart. It will also be nice to have some card views for multicolumn form since the whole screen might only be able to fit one record.
+
+
+## yt2448: YY Teng
+ 
+**What is this paper solving and to what extent is this a problem worth solving?**
+ 
+This paper solves the direct manipulation problem bridging SQL query and data outputs. The problem is worth solving because complex queries are difficult to construct and modify in SQL without direct data feedback from the system; and the users are forced to think in SQL logic gymnastics when they are really interested in data. A system that supports direct manipulation would collapse the gap between SQL and data, maintain the expressiveness of SQL but enable control and feedback directly from data. 
+ 
+**What makes the contributions unique as compared to prior work, and why is the problem difficult?**
+
+Simply put, prior works have not yet satisfied all three direct manipulation requirements the authors put forward (1)query specification (2)view and modify (3)SQL expressiveness.
+First, it is difficult because it needs to find the suitable interface format. Traditionally data output is visualized in either form or diagram format, with relational databases displayed side by side. The separation between input and output is not suitable to support direct manipulation. The authors innovated with nested table spreadsheet format. 
+Second, although algebraic interface is expressive, it is difficult to modify previous operations in algebraic direct manipulation. The previous steps are usually lost or locked in place. 
+Third, some existing interfaces support some direct manipulation operations but not all, calculations and binary operations must be configured using SQL scripts. I would argue for the last point, Sieuferd only partially filled the gap, because the formula in spreadsheet is arguably not very direct in interaction, a half-way separate interface, and it does not support all the operations. 
+ 
+**Strong points:** First, The related work section did a great job demonstrating the gaps between prior works, and reasoned for the design decisions the authors made to fill the gaps. More details of this is described in my answer to the previous question. Second, section 3, interface design and user interaction design are very clearly illustrated, the figures are very helpful and detailed to demo the interface system.
+ 
+**Weak points:** Although it might not be the main focus of the work, the paper does not sufficiently present underlying system architecture. It does not talk about how/when data is accessed and retrieved, scalability issues, and performance issues. The system seems to be successful to support single user, complex query in small-medium databases; but beyond this use case, there are more questions to be asked.
+ 
+ 
+**What are unique characteristics of spreadsheet modalities? (consider them in general, beyond the specific paper)**
+ 
+1. Visualization = physical data. There is no line between data viz and physical data, I/O feedback loop is in one format. This is the key reason for a suitable format to support direct manipulation. 
+
+2. spreadsheets are expressive in data operations, allowing filter, annotation, sort, aggregation decisions made while viewing the data.
+
+3. Spreadsheets can be expressive in showing data relations, specifically in the case of nested columnar attributes. However, if tables are not nested but planar joined, the relations can be easily lost.  
+
+4. [related to point 3] Spreadsheets are not good at showing fat tables. If too many columnar attributes are included and not well organized, it is difficult to understand the potential interesting query opportunities in them. 
+
+5. [related to point 1] Spreadsheets are not expressive in showing data summary and overall trends. Unlike data visualization, spreadsheets display raw values (sometimes simple bar charts), therefore, all the values are treated in equal visual encodings. It is difficult to visualize trends beyond sorting. 
+ 
+**How could they be exemplified or improved upon beyond what you have seen/experienced so far?**
+ 
+The interface currently auto joins the tables in a database using equijoin. On the left hand menu, users can click on the + next to each table names and understand the relational connections between tables, how they are nested and joined. The nested tables are also expressed once users create perspectives with the table to explore. However, advanced users may wish to have more control over how tables are joined. For example, some queries may require theta joins or joins between attributes that are not conventional but specific to the task. Although auto joins are very fast and easy, there is a tradeoff between common use cases performance and advanced user control.
+
+
