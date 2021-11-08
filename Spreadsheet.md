@@ -215,7 +215,7 @@ Q1: This paper provides a spreadsheet-like solution to directly manipulate neste
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
 
-Q2: It is the first visual query system to meet all three alternative requirements in a single design. General spreadsheet lack basic database functionality such as joins and views, but is very usable and versatile.
+Q2: It is the first visual query system to meet all three alternative requirements in a single design. General spreadsheet lack basic database functionality such as joins and views, but is very usable and versatile. Bakle and Karger's work specifically wants the system to statify R1, R2, and R3, while many of the prior work only focuses on one or two aspects.
 
 
 What is the strongest point of this paper?  The weakest?
