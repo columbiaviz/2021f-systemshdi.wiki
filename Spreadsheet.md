@@ -223,6 +223,4 @@ Weakest: There're only 28 users who participated in the user resereach, which is
 
 Q4: Spreadsheet uses table format, which is one of the most common ways to store data in daily life. It's very intuitive for users to use and manage the data. Most people have to learn it in elementary or secondary schools.
 
-Q5: 
-How could they be exemplified or improved upon beyond what you
-have seen/experienced so far?
+Q5: More visualization features other than a bar chart. It will also be nice to have some card views for multicolumn form since the whole screen might only be able to fit one record.
