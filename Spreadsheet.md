@@ -94,3 +94,28 @@ The strongest point of the paper is the system overview, specifically the part w
 Compared to others, spreadsheets allow users to exert an extreme amount of control over individual data points and rows. In most other types of visualizations, the information is graphically encoded, which makes it hard to zoom in in terms of granularity. With spreadsheets, this is much easier to handle since we can reduce information load by simply removing and filtering for columns easily. Furthermore, manipulating data in spreadsheets compared to other types of SQL interfaces is much easier to do and requires no knowledge of SQL - just the basic ability to click a mouse and know some mathematical formulas.
 
 Approximate Query Sampling could also be used in spreadsheet modalities. When using Ultorg in particular, adding more information to a specific data point also blew up each individual row in the spreadsheet to the point where even the second row couldn't be seen in the perspective. Perhaps filters could be automatically recommended or constructed based on past queries, combining the ideas from the papers that we read about for visualization recommendation. AQP would then help with reducing this information load even futher.
+
+
+## hz2653: Hazel Zhu
+
+What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+
+This paper is trying to solve the problem that it is difficult for non-technical users to interact with database systems.  It is a problem worth solving because there is a large group of non-technical users who need an alternative way besides learning SQL that allows them to express complicated queries that manipulate data. Even for technical users, a system that allows them to directly manipulate data and view intermediate results of complicated queries would also help them debug their queries. 
+
+What makes the contributions unique as compared to prior work, and why is the problem difficult?
+
+The contribution of this paper is unique because the system introduced is the first to achieve SQL-like expressiveness from within a direct manipulation interface. This problem is difficult because even though direct manipulation interface such as Excel have allowed simple queries such as basic selection and filtering, it is difficult to express arbitrary combinations of joins, calculations and aggregations. 
+
+
+What is the strongest point of this paper?  The weakest?
+
+The strongest point of this paper is that it gives a very thorough examination of its query model that explains in detail how different queries are represented by the system. What I find particularly interesting is that for aggregation functions, the relation in which the calculated field is defined determines the level at which aggregate values are grouped, and such a representation allows SQL-level expressiveness of calculations. At the same time, its syntactical similarity to spreadsheet formulas allows non-technical users who are familiar with Excel to perform such calculations easily. The weakest point of the paper is that, although serving the non-technical users is one of the major motivations for the system, there is no user study targeting specifically at this group. For the formative user study that they conducted, only a limited number of users participated, and only around half of them are non-technical users who don’t know SQL. 
+
+
+What are unique characteristics of spreadsheet modalities? (consider them in general, beyond the specific paper)
+
+Spreadsheet modalities present data in a tabular format and allow users to view clearly how their manipulations, such as filtering, aggregation and sorting, transform data. For each step of calculation, an intermediate result can be viewed, and complicated queries can be broken down into simpler steps.
+
+How could they be exemplified or improved upon beyond what you have seen/experienced so far?
+
+I think it would be beneficial to incorporate simple visualization functionalities into the spreadsheet interface, just as how Excel supports creating simple charts from different columns. This would allow users to explore the relationship between different dimensions more easily, since sometimes s record can take up quite some space on the screen and it is difficult to see the relationship across different records. 
