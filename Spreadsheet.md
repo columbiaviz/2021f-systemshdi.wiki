@@ -215,15 +215,14 @@ Q1: This paper provides a spreadsheet-like solution to directly manipulate neste
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
 
-Q2: It is the first visual query system to meet all three alternative requirements in a single design. General spreadsheet lack basic database functionality such as joins and views, but is very usable and versatile. Bakle and Karger's work specifically wants the system to statify R1, R2, and R3, while many of the prior work only focuses on one or two aspects.
+Q2: It is the first visual query system to meet all three alternative requirements in a single design. General spreadsheets lack basic database functionality such as joins and views but are very usable and versatile. Bakle and Karger's work specifically wants the system to satisfy R1, R2, and R3, while many of the prior work only focus on one or two aspects.
 
-Q3: Strongest: he paper provides a very thorough analysis on how to use this systems. It also have very clear categorization of prior work and demonstrates why this paper is very unique compared to other work. 
+Q3: Strongest: the paper provides a very thorough analysis on how to use this system. It also has a very clear categorization of prior work and demonstrates why this paper is very unique compared to other work. 
 
 Weakest: There're only 28 users who participated in the user resereach, which is a small number in my opinion, especially the paper is designing a new interface/software.
 
+Q4: Spreadsheet uses table format, which is one of the most common ways to store data in daily life. It's very intuitive for users to use and manage the data. Most people have to learn it in elementary or secondary schools.
 
-What are unique characteristics of spreadsheet modalities?
-(consider them in general, beyond the specific paper)
-
+Q5: 
 How could they be exemplified or improved upon beyond what you
 have seen/experienced so far?
