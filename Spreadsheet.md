@@ -206,3 +206,19 @@ I don’t think there is a need for improvement. The current spreadsheet is good
 The following two suggestions are based on what bothered me when I tried learning the system (feeling bothered is fine but there is a way to minimize it) and would like to see in the future (up to team and roadmap):
 - Better educational content on how the joining can be shortcut-ed and fully expressed via the fields table and join-by button, and how it’s somewhat possible to move fields within the tightly nested structure of the table (e.g. move to root)
 - Visualizations other than a bar chart that can be visualized within a single view. If no other visualizations can be made, then finding some way for users to get “creative” with bar charts would be interesting (e.g. make them stacked, color code them if some field(s) fails conditional, etc).
+
+
+## sc4294: Shelly Cheng
+
+What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
+
+What is the strongest point of this paper?  The weakest?
+
+What are unique characteristics of spreadsheet modalities?
+(consider them in general, beyond the specific paper)
+
+How could they be exemplified or improved upon beyond what you
+have seen/experienced so far?
