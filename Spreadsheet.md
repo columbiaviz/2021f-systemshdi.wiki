@@ -215,7 +215,8 @@ Q1: This paper provides a spreadsheet-like solution to directly manipulate neste
 What makes the contributions unique as compared to prior work, 
 and why is the problem difficult?
 
-Q2:
+Q2: It is the first visual query system to meet all three alternative requirements in a single design. General spreadsheet lack basic database functionality such as joins and views, but is very usable and versatile.
+
 
 What is the strongest point of this paper?  The weakest?
 
