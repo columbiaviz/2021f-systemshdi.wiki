@@ -11,12 +11,12 @@ and why is the problem difficult?
 
 What is the strongest point of this paper?  The weakest?
 
-Stepping back, what are unique characteristics of touch modalities?
-(e.g., when are they appropriate?  what users? what tasks? what context?)
+What are unique characteristics of spreadsheet modalities?
+(consider them in general, beyond the specific paper)
 
-How could they be exemplified or improved upon beyond this paper and what
-you have seen in touch interfaces so far?
+How could they be exemplified or improved upon beyond what you
+have seen/experienced so far?
+
 ```
-
 
 # Reviews
