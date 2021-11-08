@@ -217,14 +217,10 @@ and why is the problem difficult?
 
 Q2: It is the first visual query system to meet all three alternative requirements in a single design. General spreadsheet lack basic database functionality such as joins and views, but is very usable and versatile. Bakle and Karger's work specifically wants the system to statify R1, R2, and R3, while many of the prior work only focuses on one or two aspects.
 
-Q3: T
+Q3: Strongest: he paper provides a very thorough analysis on how to use this systems. It also have very clear categorization of prior work and demonstrates why this paper is very unique compared to other work. 
 
-Strongest: he paper provides a very thorough analysis on how to use this systems. It also have very clear categorization of prior work and demonstrates why this paper is very unique compared to other work. 
+Weakest: There're only 28 users who participated in the user resereach, which is a small number in my opinion, especially the paper is designing a new interface/software.
 
-Weakest: 
-
-
-What is the strongest point of this paper?  The weakest?
 
 What are unique characteristics of spreadsheet modalities?
 (consider them in general, beyond the specific paper)
