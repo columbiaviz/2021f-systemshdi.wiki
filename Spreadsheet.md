@@ -158,3 +158,22 @@ With spreadsheets you can (usually) directly edit the data, annotate the data wi
 
 The paper touches upon this in the last sentence, but you cannot currently edit the underlying data which is the ultimate goal of direct manipulation. This is one of the main qualities of using a spreadsheet, so this improvement (if possible to implement) would greatly align the system with them. 
 
+## jat2164: Jeff Tao
+
+**Problem**
+
+Query system usability is a long-standing problem: either users must know how to write SQL, or a custom form-based interface must be developed for every unique database schema. The authors seek an interface that would allow non-expert users to query relationships between tables.
+
+**Significance**
+
+This problem is probably long-standing due to the wide range of choices in possible designs for query building interfaces. The crucial insight that the authors make is that if the query structure is encoded in the result, then the result interface can be directly manipulated to change the query, enabling the user to perform an iterative process of query refinement, viewing intermediate results along the way. Concretely, the results are encoded in a nested table layout, where the nested table headers exactly model the nested query structure. The authors also choose to focus on a spreadsheet model, observing that the spreadsheet form-factor is very popular and usable by non-expert users. 
+
+**Strong & weak points**
+
+The nested table and spreadsheet design is inspired, and the user remarks in the first part of the evaluation reflect that. Personally, having used Ultorg, I find myself a believer in the system as well. Sieuferd takes an act of programming that is usually quite difficult (composing joins and group-bys in a normalized database schema to author complex queries) and makes it very easy. The direct manipulation interface encourages confident exploration.
+
+The weakest part of the paper in my opinion is the mapping from the spreadsheet interface to SQL queries. I felt that the Query Model section did not convey a precise definition of how SQL queries are formulated from the user's actions.
+
+**Spreadsheet uniqueness**
+
+One of the most unique aspects of spreadsheets has been observed in the Javascript component framework community recently. Spreadsheets are *reactive* programming interfaces, meaning that they provide immediate feedback by recalculating dependent cells in the spreadsheet when a dependency cell changes. Reactive programming has become a hot topic in user interfaces recently because reactive component frameworks (React, Vue, Svelte, etc.) all leverage this idea to make developing highly stateful, interactive interfaces dramatically easier.
