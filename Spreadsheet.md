@@ -145,4 +145,16 @@ have seen/experienced so far?
 
 Specific to SIEUFRED (and noted with my A3 prompt), there are certain queries that one can make that still break the ‘use later results earlier in the query’ requirement R2 as stated in Bakke’s paper, and fixing that would be great. Overall, I think that while spreadsheet modalities in general do have a lot of impact, I think many more ‘pure’ data-spreadsheet systems could do with adding more intuitive controls that exist within Pandas and Excel, such as the ability to do time-lags and direct lag operations on the data. By limiting the user to only same-row and summary operations on columns, the user loses a lot of expressiveness and restricts the range of operations and insights the user can get from the interface. 
 
+## cab2299: Ciaran Beckford
+
+Q1: There is a gap between interfacing database systems with its user. Databases often require programmatic knowledge of a data manipulation language like SQL which makes it difficult for non-technical users to query the system, so they must rely on tailormade interfaces that can be “restrictive”. The popularity of Excel amongst analysts and others in the business world demonstrates the power of spreadsheets and this paper tries to close this gap through their spreadsheet data interface model.  
+
+Q2: The paper’s SIEUFERD system combines three rules plus nested result visualization into one system. Rule one states that queries are specified through direct manipulation, rule two requires a mapping between the query result and query representation, and query three enforces SQL-like expressiveness. Much of the prior work has systems that combine one, two, or three of these criteria, but this system combines all four. For example, visualization systems like Tableau cannot display nested results in its visualization. Being able to display nested results allows the system to display one-to-many relationships, something with which Tableau and Gneiss suffer. Thus, SIUFERD satisfying all three rules with nested results claims to be the “first to achieve SQL-like expressiveness from within a direct manipulation interface based on an overlaid query/result representation”. 
+
+
+The strongest point of this paper was explaining the three rules and how SIEUFERD seeks to pass each rule. The weakest point of this paper was the related works section. I would have liked to see more of how SIEUFERD situates itself with other data visualization systems that use spreadsheets as their query representation. The paper briefly mentions Object Spreads but it is unclear if this is the only dataviz system that utilizes spreadsheets. 
+
+With spreadsheets you can (usually) directly edit the data, annotate the data with highlighting, bolding, italicize, etc; filter and sort columns; perform aggregation functions like SUM or AVG over a column; generate some visualizations like bar charts; employ the use of lookup functions. 
+
+The paper touches upon this in the last sentence, but you cannot currently edit the underlying data which is the ultimate goal of direct manipulation. This is one of the main qualities of using a spreadsheet, so this improvement (if possible to implement) would greatly align the system with them. 
 
