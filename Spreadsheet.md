@@ -119,3 +119,30 @@ Spreadsheet modalities present data in a tabular format and allow users to view 
 How could they be exemplified or improved upon beyond what you have seen/experienced so far?
 
 I think it would be beneficial to incorporate simple visualization functionalities into the spreadsheet interface, just as how Excel supports creating simple charts from different columns. This would allow users to explore the relationship between different dimensions more easily, since sometimes s record can take up quite some space on the screen and it is difficult to see the relationship across different records. 
+
+## kg2949: Kevin Gao
+
+What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+
+The broader task that SIEUFRED attempts to solve is to make effective database query systems more accessible to the average user. Specifically, they point out that the typical state of the art method at the time of writing (and still is today) involves writing database queries (normally SQL) in a programmatic manner. This method has a steep learning curve and restricts more complex queries only to the more initiated. SIEUFRED attempts to democratize the query-construction barrier by creating a visual database-query system, where users use a spreadsheet like interface to complete database queries. 
+
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
+
+Bakke et al. refer to several categories of prior work and draw their differences as follows. Firstly, he mentions visual text based queries, which the difference is that SIEUFRED is not a text based system. Additionally, systems that base themselves on a flat table of primitive results cannot handle nested queries, a modality that SIEUFRED is capable of handling. Algebraic systems do not account for associativity, however SIEUFRED does. Direct manipulation queries are not expressive enough, however SIEUFRED is more expressive and can cover all queries in SQL92. Finally, he notes that other overlay systems are not expressive enough, and that SIEUFRED is the first system to achieve arbitrary expressive enough based on query-result representation. This is a difficult goal to achieve because one gap between requirements R1 and R2 is not always clear, in that R1 is the results of a query and R2 allows for manipulation of the query by the results of a query. 
+
+What is the strongest point of this paper?  The weakest?
+
+I think the strongest point of the paper is both the expression of the business need (a requirement for users to have easy access database query systems for the layman and not centralized to only specialized database architects), as well as its effective conveyance of the success of SIEUFRED in allowing analysts to effectively create queries and visualizations. I found particularly convincing the user who said that ‘in two hours I was as familiar with SIEUFRED as I was with SQL after hundreds of hours’. This may be colored by the fact that I did get to work with Ultorg, the descendant of SIEUFRED, but also got to experience the much cleaner interface. I think the weakest part of the paper however, is that there wasn’t much delineation between the status quo (using ‘export to Excel’) on a more traditional business intelligence platform or building a more efficient ‘export to Excel’ function, instead of building an entirely new database query system. Additionally (and this is my experience with Ultorg/SIEUFRED), I noticed that Ultorg/Sieufred do not appear to have any inbuilt functionality for shifting columns (doing time shifts for instance). While this may not work because of the invariant that each column reflects a column in a database table, it does limit the amount of functionality that can be used through SIEUFRED and other spreadsheet database systems, since I was unable to set up time lags to perform an ARIMA model (for instance, when I tried to build such a model for Part 2 of A3, I was unable to do so because AirTable did not support lagging columns). 
+
+What are unique characteristics of spreadsheet modalities?
+(consider them in general, beyond the specific paper)
+
+I think one of the most important characteristics of a spreadsheet modality is that it allows for data queries/interaction while being able to get instant feedback from the data, as well as a very low interface/data barrier compared to more traditional language-based query methodologies (in which the query-data feedback loop is often divorced by a lack of insight into the data at the time of writing). Additionally, I think that spreadsheet modalities have the benefit of being able to act more intuitively and operate directly on data and see how said results would impact the data (especially with respect to formulae), which are not normally achievable in normal query systems. 
+
+How could they be exemplified or improved upon beyond what you
+have seen/experienced so far?
+
+Specific to SIEUFRED (and noted with my A3 prompt), there are certain queries that one can make that still break the ‘use later results earlier in the query’ requirement R2 as stated in Bakke’s paper, and fixing that would be great. Overall, I think that while spreadsheet modalities in general do have a lot of impact, I think many more ‘pure’ data-spreadsheet systems could do with adding more intuitive controls that exist within Pandas and Excel, such as the ability to do time-lags and direct lag operations on the data. By limiting the user to only same-row and summary operations on columns, the user loses a lot of expressiveness and restricts the range of operations and insights the user can get from the interface. 
+
+
