@@ -11,7 +11,7 @@ and why is the problem difficult?
 
 What is the strongest point of this paper?  The weakest?
 
-What are unique characteristics of spreadsheet modalities?
+What are unique characteristics of touch modalities?
 (consider them in general, beyond the specific paper)
 
 How could they be exemplified or improved upon beyond what you
