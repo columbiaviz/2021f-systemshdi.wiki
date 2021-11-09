@@ -30,3 +30,18 @@ I think the strongest portion of the paper are the possible benefits of the gest
 Like with spreadsheet modalities, I think giving the user direct manipulation of the data is a unique characteristic of a touch-based modality when compared to all possible options. As I mentioned earlier, I think touch-based modalities also lend themselves to data exploration since users can quite literally access data with the tap of their finger. 
 
 One aspect which can be improved upon is the use of gestures as the primary mode of interaction with touch-based interfaces. As I mentioned earlier, I think that having all of the functionality in a touch-based database interface be restricted purely to gestures would harm the user experience and interfere with the benefits of touch-based modalities if the gestures were unintuitive or complicated to perform. To fix this problem, I think that designers should focus on which elements of traditional modalities for database interactions would translate well to a touch-based interface without having to resort to a purely gesture-based interface. For instance, the gesture system used for the update operation described in the paper frankly seems like a nightmare. Rather than the update gesture, it would be preferable to have the user simply touch a cell / the data in question in the database and update it via an on-screen keyboard.
+
+## sl4922: Su Li
+
+1. This paper proposed a query interface to support gesture input. The problem is worth solving since the  number of devices that uses gestures as input (some are exclusively) is increasing every year and therefore, which brings a need for natural user interaction with data. 
+
+2. The current gestural user interfaces are domain-specific with pre-defined mappings between gesture and action per application. However, is it impossible to predefine this mapping in the case of ad-hoc, open-domain querying since there is infinite actions. If the query type were to be selected by the user first, followed by the parameters, it will go against the idea of direct manipulability. Such ^ approach also assumes the user is familiar with the data and query.
+
+3. Strong: The example walkthrough is really detailed and clear. It connects the ideas Nandi et al. mentioned in the previous paragraphs together and explains the case well. The walkthrough also helps the reader to comprehend the terms and ideas Nandi et al. mentioned. Weak: The usability and learnability of "JOIN" on VQB and GQ are very close while the Discoverability between them are off by a lot. It would be helpful if Nandi et al. briefly explains it or have a simple screenshot of VQB to help the reader to understand.
+
+4. Interaction is continuous. Therefore, either the users expect to see the intermediate result or the interface will merge the tokenized input and requires users to explicitly hit a "submit" button.(not from the paper)
+- typing/handwriting on the touchpad is an extremely expensive operation, therefore, 
+	- can't create/update data
+	- filter can only be made with exact values/ values that are available
+
+5. Many current gestures overload with the original "Zoom in/out" gesture. The ability to zoom in and out is important in visualization as well. The gesture query system should take the existing system-wide queries into consideration.
