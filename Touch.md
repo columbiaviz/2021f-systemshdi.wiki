@@ -193,10 +193,9 @@ I don't actually feel that gestures are discoverable. In the case of phones, it 
 
 Q1: The paper presents a novel query specification system that allows the user to query databases using a series of gestures instead of traditional console-oriented SQL interfaces. The Next-generation computing devices ushered us into a new age of natural user interaction with data, and this research paper reimagines what it will look like for databases.
 
-Q2: 
+Q2: A lot of prior work is based on keyboard or mouse-driven interaction, and therefore, unsuitable for gestures, while this paper focuses on gestures.
 
-What makes the contributions unique as compared to prior work, 
-and why is the problem difficult?
+Q3: 
 
 What is the strongest point of this paper?  The weakest?
 
