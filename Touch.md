@@ -90,3 +90,28 @@ have seen/experienced so far?
 
 I think the first test/survey they could consider would be to engage in a query task which reflects a larger average file size than the 15mb that they tested on. As I noted before, touch-based modalities are subject to unique expectations in both constrained memory and speed, characteristics of which Nandi et al have not adequately addressed in their performance tests. Building a system/query algebra that is able to perform well for larger datasets under constrained memory conditions would go a long way towards proving the efficiency and usability of their proposed system. 
 
+## Hazel Zhu: hz2653
+
+What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+
+The paper is solving the problem that while gesture has become a prevalent mode of interaction, users cannot use gesture to interact with databases. This problem is worth solving because gestural user interfaces have grown very popular, with various devices supporting such interfaces. Developing ways to interact with databases gesturally would allow users to interact with databases more conveniently and lower the bar of entry to data analysis. 
+
+What makes the contributions unique as compared to prior work, and why is the problem difficult?
+
+The contributions are unique because while different query interfaces have been developed and researched, they are limited to keyboard or mouse-driven interactions. The system introduced by this paper not focuses on a gestural interface that is able to effectively aid the users in articulating their intended queries. This problem is difficult because there is a wide range of possible actions on databases, and it can be difficult to analyze and guide the intended query of the user based on the gesture. 
+
+
+What is the strongest point of this paper?  The weakest?
+
+The strongest point of this paper is that the authors explain the models clearly. Although they have a number of technical terms such as query specifications, query intent and query context that can be potentially confusing, they give a clear definition for each term and the example walkthrough in section 2 also provides context for readers to enhance their understanding. The weakest point of this paper is that the authors can go into more detail in justifying their choices of the gesture vocabularies. Although the authors provide an example walkthrough for JOIN in section 3.3, it would be more solid if they can provide some justifications on the other vocabularies. 
+
+What are unique characteristics of touch modalities? (consider them in general, beyond the specific paper)
+
+- Touch modality requires immediate and direct feedback. If the systems takes a long time before returning any result, there will be a clear discontinuity between user’s gesture and the feedback which will affect the users’ experience.
+- Touch modality is more casual. When a user issues a command using gestures, the user does not necessarily have a goal in mind, but may simply be exploring the interface.
+
+How could they be exemplified or improved upon beyond what you have seen/experienced so far?
+
+As one of the goals of using gesture as an interface is to facilitate more more casual and convenient interaction, I think it would be good to incorporate other modalities such as voice into the interface, so that users’ experience similar to their experience with other mobile devices can be simulated, making the interaction smoother. 
+
+
