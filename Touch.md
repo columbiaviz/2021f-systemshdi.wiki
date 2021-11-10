@@ -163,3 +163,27 @@ In my mind, the three most demanding parts about touch modality systems are 1) i
 - There are many ways to perform a gesture, so the method of interacting can be personalized to fit the user’s preferred method of gesturing
 
 **Improvements and Exemplifications:** I know that this isn’t an HCI paper and that discussion qualitative reviews seem out of scope, but I would be curious to know how users felt about using touch and whether they felt comfortable querying with gestures as opposed to texting them. Apart from that, I would’ve liked to have read about limitations they’ve observed with gesturing and pairing gestures with visual output. There doesn’t seem to be a section addressing them. 
+
+## jat2164: Jeff Tao
+
+**Problem**
+
+The authors note the proliferation of devices with touch and motion-based inputs (phones, tablets, body tracking systems), but that, at the time of writing, database interfaces are restricted to mouse and keyboard. Furthermore, gesture-based interfaces present unique challenges due to the need for direct manipulation interfaces with continuous feedback despite the large search space of possible actions that needs to be narrowed as the user executes a gesture.
+
+**Contribution**
+
+The authors model and solve gestural input as a classification problem. Doing so allows to solve the general problem of recognizing user intent from gestures without coupling the solution to a particular mapping of gestures to commands. 
+
+**Strong & weak points**
+
+In addition to their solution to the gesture classification system, the authors present GestureQuery, a gesture-based query system on relational databases. This helps to motivate how their gesture recognition system is useful and makes the design space of gestural query systems more concrete. I especially like the section on design considerations for joins, as it gives insight into how to approach interaction design for conceptually complex actions.
+
+A weak point is the behavioral evaluation in terms of completion time. It doesn't seem to me that touch inputs ought to be strictly better than traditional interfaces, and this raises some doubts about using completion time as a metric with which to compare querying interfaces.
+
+**Unique characteristics of touch**
+
+One major difference between touch vs. mouse/keyboard is the significantly lower degree of pointing precision, due to the higher ratio of pointer size to screen size (finger to phone vs. mouse cursor to widescreen monitor). Furthermore, whereas a mouse features pointing and clicking as independently controllable inputs, touch inputs necessarily link pointing and clicking as touching.
+
+**Improvements**
+
+I don't actually feel that gestures are discoverable. In the case of phones, it is highly dependent upon the design conventions of the operating system: gestures that are common in iOS are not necessarily compatible with Android apps. Apple attempted to push 3D touch for years before giving up on it due to lack of discoverability. I'm curious about what else can be done for touch input to enable higher degrees of expression in touch-based interfaces.
