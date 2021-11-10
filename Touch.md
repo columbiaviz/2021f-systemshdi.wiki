@@ -45,3 +45,19 @@ One aspect which can be improved upon is the use of gestures as the primary mode
 	- filter can only be made with exact values/ values that are available
 
 5. Many current gestures overload with the original "Zoom in/out" gesture. The ability to zoom in and out is important in visualization as well. The gesture query system should take the existing system-wide queries into consideration.
+
+
+## hp2565 Haoran Pu
+
+ - given the bloom of mobile devices, there is a shift of interest in data interaction from keyboard input interfaces into gesture-based input interfaces. Given a relational database, interaction is one of the key problems in data interaction, the paper is trying to design an interface of relational database query via touch screen.
+
+ - The uniqueness of this paper is that most prior papers were mostly focused on keyboard base interaction, which makes this paper inherently unique as the first one discussing this issue. And for this topic, one obvious challenge is the fact that gesture manipulation is a feedback-based interaction where users provide gestures, which generates intermediate output to provide the assistance for the next gesture. This is drastically different from the query-result schema with no intermediate support.
+
+ - My strong point is actually the content of the paper itself: the gestures they proposed are indeed seemed natural, as someone who has used touch devices for more than 10 years, and it is quite refreshing that, at the beginning of mobile device(2013), the paper proposed a mature and natural set of gestures to process the relational operations. However, I personally believe the paper still kind of skips one challenging problem: complex relational queries which has multiple intermediates states (subqueries). As an interface can only display the query once at a time (based on their mention in the experiment), I am quite unsure if they addressed this challenge.
+
+ - I believe there are at least three aspects
+    - Low information density but intuitive. Using a string is much more informational efficient to represent a table than using an actual rectangle to represent a table. On the other hand, the strong contextual information (such as position, grouping) makes the interaction more intuitive.
+    - Human-errors: it is inevitable that users make wrong gestures(as we all do for the cell phone), which means there shall be some natural and effective measures on error correction or error prevention.
+    - Low information capacity: the touch-screen can only be certain large or otherwise the screen is impractical to human's hand, compared with much larger displays. In addition to the first point, touch-based interaction requires more attention for succinct information display.
+
+- I still believe why they refer to gesture-based interaction, it's at least large enough to display a few tablets with reasonable resoluation such as iPad. Given the proliferation of small touch screen devices such as cell phones, I am quite interested to see how the gesture-based query method behaves under such strong constraint.
