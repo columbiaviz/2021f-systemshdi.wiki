@@ -191,6 +191,8 @@ I don't actually feel that gestures are discoverable. In the case of phones, it 
 
 ## sc4294: Shelly Cheng
 
+Q1: The paper presents a novel query specification system that allows the user to query databases using a series of gestures instead of traditional console-oriented SQL interfaces.
+
 What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
 
 What makes the contributions unique as compared to prior work, 
