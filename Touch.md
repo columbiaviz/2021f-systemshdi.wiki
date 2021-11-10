@@ -123,10 +123,9 @@ Q2. This system is unique compared to prior work in that, when constructing gest
 Q3. I think the strongest point of this paper is demonstrating the design decisions with JOIN as an example. This example answers my question about how the mappings from gestures to queries are chosen to construct the language. One possible weak point of the touch modality is that it is hard to apply it to very large and complex databases with many attributes, especially with operations such as JOINS. 
 
 Q4. Some unique characteristics of touch modalities include 
-Overall, touch is continuous both in time and space. Unlike discrete keyboard inputs, touch can vary on a continuous scale in both time (how long you press), space (where you press, how heavy etc). 
-Due to the last characteristic, touch modality has an infinite search space in that there are too many possibilities in the way a user can produce a gesture on the screen
-Touch modality provides very literal direct manipulation interaction while combined with particular feedback patterns from the interface. Specifically in that users are interacting with their fingers instead of through a tool that applies the interaction.
- What are unique characteristics of touch modalities?
+1. Overall, touch is continuous both in time and space. Unlike discrete keyboard inputs, touch can vary on a continuous scale in both time (how long you press), space (where you press, how heavy etc). 
+2. Due to the last characteristic, touch modality has an infinite search space in that there are too many possibilities in the way a user can produce a gesture on the screen
+3. Touch modality provides very literal direct manipulation interaction while combined with particular feedback patterns from the interface. Specifically in that users are interacting with their fingers instead of through a tool that applies the interaction.
 
 Q5. Similar to spreadsheet, touch might be restricted in terms of presenting/giving feedback on large datasets because of limited screen real estate. It is also restricted in the sense that it needs to provide intuitive touch patterns which might not be the same for everyone.
 
