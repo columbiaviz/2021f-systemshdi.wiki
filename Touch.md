@@ -61,3 +61,32 @@ One aspect which can be improved upon is the use of gestures as the primary mode
     - Low information capacity: the touch-screen can only be certain large or otherwise the screen is impractical to human's hand, compared with much larger displays. In addition to the first point, touch-based interaction requires more attention for succinct information display.
 
 - I still believe when they refer to gesture-based interaction, the device is at least large enough to display a few tablets with reasonable resolution such as iPad. Given the proliferation of small touch screen devices such as cell phones, I am quite interested to see how the gesture-based query method behaves under such strong constraints.
+
+## kg2949: Kevin Gao
+
+What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+
+This paper proposes a system for users to make database queries through touch and gestures. This is relevant because of the recent adoption and increase in the prevalence of touch-based modalities on the market and how humans interact with them (read: increase in the usage of tablets and other such touch-based devices). This problem is possibly worth solving if more companies were to change their work structures to enable touch-based modalities for professional development (coding and database work using touch based systems), but as tablets are normally either used in industrial contexts, for customer interaction and for entertainment. So if something like ‘ipad-DB’ becomes more common, I could see this being useful but in the present term I’m not sure how useful such a tool is other than for Munzer’s ‘entertainment’ purposes. 
+
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
+
+The unique aspect of touch-based modality (as described in this paper) and their unique contribution is that their touch-based query system is the first one to build a full query ecosystem instead of translating touch-based queries into separate SQL queries. This problem is difficult because instead of performing a direct mapping, designers of this system need to build a new query/relational algebra that map and account for database algebra instead of simply providing a wrapper over extant database query systems. 
+
+What is the strongest point of this paper?  The weakest?
+
+The strongest point of the paper (and main thrust of the paper) is to create a new database query system that is built on touch and gesture-based modalities as an alternative to the current mouse-and-keyboard and text-based interfaces currently used for database queries. In their envisioned world where touch-based interfaces become the dominant human-computer interface, then such a system would likely be very useful. 
+
+I think this paper has two major flaws however. The first flaw is arguably a question regarding current market dynamics. As it stands, keyboard and mouse is still the dominant form of human-computer interaction in the business environment. While such a touch interface might be usable, this makes the assumption that companies are changing their business intelligence and business-creation interfaces to use such touch-based interfaces, instead of the current Excel-and-Powerpoint platform. As it stands, most touch-based systems are either customer facing (imagine ordering from the Kiosk at a McDonalds), or else are used for entertainment purposes. Touch-based modalities have yet to infiltrate the business environment to the degree of which this product would have use beyond Munzer’s ‘enjoy’ task. 
+Additionally, this paper doesn’t seem to may much attention to what is arguably the biggest drawback to touch-based modalities as we see them today: poor processing power and runtime. I would like to draw attention to the issue in that their performance testing only used a larger dataset that contained only 15MB of data, an amount of which many business and typical datasets would easily exceed. In fact, even with their example query (‘find all albums by Black Sabbath’), I’m pretty sure that unless they heavily restricted the original table (for example, to only contain doomer-sludge metal bands from Britain before 1980), even querying a database of all album-artist pairs would exceed the 15mb of their larger test size. Such a small dataset would also not address the dual issue faced by mobile developers in which they both need to design for rapid interaction (since touch-based feedback needs to typically happen quickly) and the generally memory-constrained environment that tablets and mobile devices operate in. Both issues were not adequately stressed-tested or accounted for in this paper, and stand as among the largest issues towards adoption as I see it. 
+
+What are unique characteristics of touch modalities?
+(consider them in general, beyond the specific paper)
+
+With touch modalities as the authors describe, I think that the most unique characteristic (aside from the lack of precise definition and lingua franca defined by the traditional mouse and keyboard interface) is the mix of both expected speed and limited computing resources. This creates a unique situation in which applications need to be hyper efficient since they need to work with weaker processors than are normally found on PCs, while extracting higher and faster average performance (the idea of a computer ‘freezing’ now being relatively accepted in parlance, while a tablet ‘freezing’ is considered highly unusual). 
+
+How could they be exemplified or improved upon beyond what you
+have seen/experienced so far?
+
+I think the first test/survey they could consider would be to engage in a query task which reflects a larger average file size than the 15mb that they tested on. As I noted before, touch-based modalities are subject to unique expectations in both constrained memory and speed, characteristics of which Nandi et al have not adequately addressed in their performance tests. Building a system/query algebra that is able to perform well for larger datasets under constrained memory conditions would go a long way towards proving the efficiency and usability of their proposed system. 
+
