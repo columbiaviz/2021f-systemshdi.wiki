@@ -196,11 +196,11 @@ Q1: The paper presents a novel query specification system that allows the user t
 Q2: A lot of prior work is based on keyboards or mouse-driven interaction, and therefore, unsuitable for gestures, while this paper focuses on gestural querying. One of the largest challenges is that the space for possible actions in the database is large: 1) the action depends on the
 underlying database query language, 2) the schema of the database, and 3) the data contained in it. Therefore, the DB systems need to "effectively aid the user in articulating the intended query using gestures.”
 
-Q3: Strongest point: the research articulates clearly the motivations for building gestural query systems and present a workable solution.
+Q3: Strongest point: the research articulates clearly the motivations for building gestural query systems and presents a workable solution.
 
 Q4: I feel touch modalities can be more causal/exploratory compared to keyboard typing. 
 
-Q5: How could they be exemplified or improved upon beyond what you have seen/experienced so far?
+Q5: The gestures the paper uses for joins seem to be very hard to understand for users. I hope the paper to have easier/more intuitive ways for users to do joins
 
 
 ## yt2448: YY Teng
