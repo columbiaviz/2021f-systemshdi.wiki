@@ -198,13 +198,10 @@ underlying database query language, 2) the schema of the database, and 3) the da
 
 Q3: Strongest point: the research articulates clearly the motivations for building gestural query systems and present a workable solution.
 
-What is the strongest point of this paper?  The weakest?
+Q4: I feel touch modalities can be more causal/exploratory compared to keyboard typing. 
 
-What are unique characteristics of touch modalities?
-(consider them in general, beyond the specific paper)
+Q5: How could they be exemplified or improved upon beyond what you have seen/experienced so far?
 
-How could they be exemplified or improved upon beyond what you
-have seen/experienced so far?
 
 ## yt2448: YY Teng
  
