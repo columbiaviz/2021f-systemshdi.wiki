@@ -140,3 +140,26 @@ Compared to papers of this type, I would say the evaluation section tests a good
 In my mind, the three most demanding parts about touch modality systems are 1) interactive response times, 2) gesture intuitiveness, and 3) completeness. First, most components need to run in interactive time to be useful in a gesture setting. Many users have low attention span when using mobile apps and expect actions to reflect near instantly. The paper acknowledges this as future work to increase interactivity for scaling to larger datasets. For gesture intuitiveness, users are generally accustomed to certain swipe and drag actions, and they may directly try to apply them to a new interface. It is difficult to inundate the user with many new interactions, so it is best to make use of consistent and intuitive actions. Lastly, most touch interfaces allow the user to interact with the entire visible screen. Since the visible area may be smaller, the interface must hide information within dropdowns and buttons. It is always a consideration to pack a complete set of tools into the interface.
 
  One potential improvement is combining the speech modality with this interface. Many applications offer a speech interface, where a user can input search commands or interact with different components of the interface. It could be easier to use speech to remove some of the overhead required with similar gestures. For example, filters which may be similar to sorts with the left swipe gesture could be disambiguated with a speech option which clarifies whether to filter or sort. 
+
+## cee2130: Carlos Eguiluz Rosas
+
+**Problem Solving:** Recognizing that most database querying systems require textual input to perform queries, the authors speculate the practicality and favorability of touch-based input for querying databases. This problem is worth solving since current research has begun investigating the use of other modalities for performing database querying (e.g. using one’s voice as input for querying a system). In addition, the touch-based modality is seen as a viable alternative given the rise of tablets (and other touch-based devices) and the general shift to no-code mechanisms of performing complex queries. 
+
+
+**Unique Contribution and Difficulty of Problem:** The paper presents the following contributions
+- Introduces the problem of gestural query specification. Given the rise of gesture-oriented interfaces, there needs to be a general concept or definition for a problem that will be present in all interfaces unless resolved.
+- Proposes querying framework for specifying relational queries using a series of gestures. As the authors mention, this framework is not easy to construct since they have to consider how best to map gestures to querying operations, and the usability of such gestures given the limitations of gestures and complexity of queries. In this paper, the authors are list gestures for a set of common operations but acknowledge that there are more and better ways of using the gestures that users would be able to learn.
+- Presents a gestural query specification system that provides feedback during the query process and is significantly more usable than existing querying methods. Given the previous two contributions, the culmination is a challenge, particularly the usability side.
+
+**Strongest Point:** Not a point but an entire section where the authors overview the features of an ideal gestural query language that leverages a combination of algebraic, algorithmic, and design-based solutions. This breakdown asserts that the language must be flexible enough to perform the operations needed by the users while preserving its expressibility and method of deconstructing complex queries in a formulaic way.  
+
+**Weakest Point:** (Minor) It wasn’t clear to me whether this would be an experiment conducted in 2D or 3D space given the definition of "gesture". Only when I read the experiment did I realize that this project used a tablet for capturing gestures. The lexicon use of "gestures", from my understanding, refers to hand movements in 3D space, therefore my impression was different. 
+
+**Unique Characteristics:**
+- 1 or more objects can be touched at (approximately) the same time using one or both hands in a continuous sequence
+- Interacting spatially in an environment that can shift size (if needed); more intractable that voice
+- Humans know how to physically map concepts based on prior experience (e.g. using the mouse to click/drag) so using touch as shown in this paper is practical
+- Visual output is a given unless you’re experimenting with visually impaired users
+- There are many ways to perform a gesture, so the method of interacting can be personalized to fit the user’s preferred method of gesturing
+
+**Improvements and Exemplifications:** I know that this isn’t an HCI paper and that discussion qualitative reviews seem out of scope, but I would be curious to know how users felt about using touch and whether they felt comfortable querying with gestures as opposed to texting them. Apart from that, I would’ve liked to have read about limitations they’ve observed with gesturing and pairing gestures with visual output. There doesn’t seem to be a section addressing them. 
