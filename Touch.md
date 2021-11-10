@@ -196,7 +196,7 @@ Q1: The paper presents a novel query specification system that allows the user t
 Q2: A lot of prior work is based on keyboards or mouse-driven interaction, and therefore, unsuitable for gestures, while this paper focuses on gestural querying. One of the largest challenges is that the space for possible actions in the database is large: 1) the action depends on the
 underlying database query language, 2) the schema of the database, and 3) the data contained in it. Therefore, the DB systems need to "effectively aid the user in articulating the intended query using gestures.”
 
-Q3: 
+Q3: Strongest point: the research articulates clearly the motivations for building gestural query systems and present a workable solution.
 
 What is the strongest point of this paper?  The weakest?
 
