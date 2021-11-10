@@ -187,3 +187,19 @@ One major difference between touch vs. mouse/keyboard is the significantly lower
 **Improvements**
 
 I don't actually feel that gestures are discoverable. In the case of phones, it is highly dependent upon the design conventions of the operating system: gestures that are common in iOS are not necessarily compatible with Android apps. Apple attempted to push 3D touch for years before giving up on it due to lack of discoverability. I'm curious about what else can be done for touch input to enable higher degrees of expression in touch-based interfaces.
+
+
+## sc4294: Shelly Cheng
+
+What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+
+What makes the contributions unique as compared to prior work, 
+and why is the problem difficult?
+
+What is the strongest point of this paper?  The weakest?
+
+What are unique characteristics of touch modalities?
+(consider them in general, beyond the specific paper)
+
+How could they be exemplified or improved upon beyond what you
+have seen/experienced so far?
