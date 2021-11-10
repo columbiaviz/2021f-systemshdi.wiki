@@ -114,4 +114,19 @@ How could they be exemplified or improved upon beyond what you have seen/experie
 
 As one of the goals of using gesture as an interface is to facilitate more more casual and convenient interaction, I think it would be good to incorporate other modalities such as voice into the interface, so that users’ experience similar to their experience with other mobile devices can be simulated, making the interaction smoother. 
 
+## zl2891: Charlotte Li
+
+Q1. This paper proposes a gestural language and a system implementation of the language for directly interacting with databases in light of the increasing popularity of hardwares that allows user interaction mainly through touch. It is a problem worth solving since touch is a rising new modality in user interaction and prior systems mostly directly map isolated queries to gestures instead of taking into consideration query algebra, data and schemas. 
+
+Q2. This system is unique compared to prior work in that, when constructing gestural queries and translating them into database queries, the language takes into account all contexts in the database (such as data, query algebra, and schema of the database). Hence this system is better at accounting for overall usability and effectiveness. This problem is difficult because the interaction is fluid in contrast to discrete keyboard interactions, and direct manipulation interfaces require constant feedback for each action. Additionally, having infinitely many possible ways of producing a gesture might overwhelm first time users of the system.
+
+Q3. I think the strongest point of this paper is demonstrating the design decisions with JOIN as an example. This example answers my question about how the mappings from gestures to queries are chosen to construct the language. One possible weak point of the touch modality is that it is hard to apply it to very large and complex databases with many attributes, especially with operations such as JOINS. 
+
+Q4. Some unique characteristics of touch modalities include 
+Overall, touch is continuous both in time and space. Unlike discrete keyboard inputs, touch can vary on a continuous scale in both time (how long you press), space (where you press, how heavy etc). 
+Due to the last characteristic, touch modality has an infinite search space in that there are too many possibilities in the way a user can produce a gesture on the screen
+Touch modality provides very literal direct manipulation interaction while combined with particular feedback patterns from the interface. Specifically in that users are interacting with their fingers instead of through a tool that applies the interaction.
+ What are unique characteristics of touch modalities?
+
+Q5. Similar to spreadsheet, touch might be restricted in terms of presenting/giving feedback on large datasets because of limited screen real estate. It is also restricted in the sense that it needs to provide intuitive touch patterns which might not be the same for everyone.
 
