@@ -1,22 +1,21 @@
 ### Instructions
 
+Today's reviews will focus on applying concepts from the reading.
 
 ```
 ## YOUR UNI: YOUR NAME
 
-What is this paper solving and to what extent is this a problem worth solving? (1-3 sentences)
+This survey presents the design space for visual event/sequence-data analytics.
+Ponder and discuss ONE of the following
 
-What makes the contributions unique as compared to prior work, 
-and why is the problem difficult?
-
-What is the strongest point of this paper?  The weakest?
-
-What are unique characteristics of event modalities?
-(consider them in general, beyond the specific paper)
-
-How could they be exemplified or improved upon beyond what you
-have seen/experienced so far?
-
+1. Pick one design point in the space (1+ "values" along each dimension) and describe
+   a task that it is well-suited for.  Be as realistic as you can (who is the user,
+   what is their motivation, what is the data exactly, how is it generated, 
+   how does the design point help, etc).  Skimming one of the references in the paper
+   can help.
+2. Pick an event-data problem from the real world and identify 
+   a design point that is applicable to the problem.  Describe the problem,
+   and how the design point applies.
 ```
 
 # Reviews
