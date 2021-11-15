@@ -47,4 +47,4 @@ There are certain characters we can capitalize to develop a visual analytic mode
 2) Financial data often influenced by unpredictable factor such as human psychology. To make more accurate prediction, sequence modeling seems more sensible.
 3) As mentioned in 1, we are dealing with temporal data, timeline-based visualization is only viable option.
 4) scaling and emphasizing are two important interactions. Data may be very large because the time unit may be in millisecond. Allow user zoom in for more detail inspection is crucial. When those analysts try to persuade the manager who actually make the decision on actual investment, they should be highlight the key pattern they found.
-5) prediction and recommendation is the visual task we want to perform. Our final goal is to make prediction on future price change.
+5) prediction and recommendation is the visual task we want to perform because we want to predict future price change in order to make a profit.
