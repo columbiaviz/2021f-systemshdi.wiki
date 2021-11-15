@@ -115,7 +115,7 @@ One design point in the space I can think of is how to analyze time-series data 
 * Users: DevOps team in other businesses
 * Data: millions of megabytes of machine-level data generated
 * Generations: during daily tech operations
-* The design point 
+* The design point helps understand the different stages in completing this task. Initially, those time-series data have to be indexed for users to understand those tasks, and the task is to identify logs related to different tasks and sequence them according.
 
 
 
