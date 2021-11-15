@@ -115,7 +115,11 @@ Ponder and discuss ONE of the following
    can help.
 
 
-One design point in the space I can think of is how to analyze and visualize time-series data and logs. Many commercial software companies such as Splunk and Datadog build their business model around this painpoint. 
+One design point in the space I can think of is how to analyze and visualize time-series data and logs. Many commercial software companies such as Splunk and Datadog build their business model around this pain point. 
+* Users: DevOps team in other businesses
+* Data: millions of megabytes of machine-level data generated
+* Generations: during daily tech operations
+* The design point 
 
 
 
