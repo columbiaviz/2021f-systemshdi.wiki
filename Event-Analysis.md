@@ -117,3 +117,16 @@ Ponder and discuss ONE of the following
    a design point that is applicable to the problem.  Describe the problem,
    and how the design point applies.
 
+## by2297: Ben Yang
+
+An important task for fiction writers that could be helped with data visualization is creating a compelling plot for a given section of their story. It is useful to create timelines to organize one's thoughts around what exactly happened to what characters and maintain track of various subplots in the story. Creating timelines also allows users to build a good understanding of the causality between different events and create compelling motivations for characters. Students can also benefit from timelines to quickly learn about any given section of the story. The data is usually acquired through manual input from the author (though it can be automated using natural language processing tasks).
+
+Timelines are usually presented at the sequence level for the data scale dimension, though maintaining some level of zooming is also important for usability. For example, a writer may want to zoom in on the events for a specific chapter from the timeline perspective or zoom out to see the timelines for multiple characters in their story.
+
+Pattern-discovery is the most likely technique to be used in the second dimension in the paper for writers. In the particular case of maintaining coherent subplot structure with events as nodes, being able to discover coherent patterns of events for different characters is useful.
+
+In terms of the visual representation dimensions, the task of organizing fictional events does not make sense for chart-based  matrix-based visualizations (unless the matrix itself had a dimension relating to time, with the other dimensions relating to characters, though at that point you'd be better of using a timeline anyway). Sankey-based visualizations could work, since you can represent characters as nodes, and events as edges, if you're considering your story from a more character-focused perspective. Lastly, timelines are obviously appropriate for this type of task.
+
+For dimension 4, interaction technique, editing is the most important, with aggregation and scaling, alignment, emphasis and filter/query, and segmentation being the relative order of importance for the rest of the design points in decreasing order. Writing and worldbuilding requires a lot of editing and is the most useful functionality for that writers are seeking when looking for planning resources. Aggregation are scaling are close neighbors of editing - these can be used to merge interesting concepts from two different events happening at the same point in time to different characters, and either merging the space or spreading the events apart. Alignment, filter/query, and emphasis are used as good reminder tools for writers to make sure important story beats are remembered. Segmentation doesn't really make sense for this task, since timelines are always continuous.
+
+
