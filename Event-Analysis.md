@@ -41,10 +41,10 @@ The design point I would pick for this task is (sequence collection, sequence in
 5. Lastly predictions and recommendations are the final task of the visualization because the ultimate goal is to predict possible transmissions given the current interactions and diagnosis. 
 
 ## cc4651: Chuhui Chen
-One most common task investor do is to gather historical data to predict future value or explain financial phenomenal. For instance, financial anlysist still use daily trading records for recent years to realize new factor that help them predicting future stock price or volatility.
+One most common task investor do is to gather historical data to predict future value or explain financial phenomenal. For instance, financial anlysist still use daily trading records to develop new factor that help them predicting future stock price or volatility.
 There are certain characters we can capitalize for our design. 
-1) The data is always temporal but only recent data is useful. That makes subsequence is the most suitable for our task. We don't need trading information from the 80's to predict next weeks market. Sequence collection may also be useful if we need cross section data. 
-2) Financial data often influenced by unpredictable factor such as human psychology. To make more accurate prediction, sequence modeling seems more sensible.
+1) The data is always a segment of temporal. We don't need trading information from the 80's to predict next weeks market. That makes subsequence is the most suitable for our task.  Sequence collection may also be useful if we need cross sectional data. 
+2) Financial data often influenced by unpredictable factor such as human psychology. To make more accurate prediction, we have to take those uncertainty into account which makes sequence modeling seems more sensible.
 3) As mentioned in 1, we are dealing with temporal data, timeline-based visualization is only viable option.
 4) scaling and emphasizing are two important interactions. Data may be very large because the time unit may be in millisecond. Allow user zoom in for more detail inspection is crucial. When those analysts try to persuade the manager who actually make the decision on actual investment, they should be highlight the key pattern they found.
 5) prediction and recommendation is the visual task we want to perform because we want to predict future price change in order to make a profit.
