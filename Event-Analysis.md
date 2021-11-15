@@ -158,7 +158,7 @@ Interaction Technique: Filter / Query - After sequence collection of large quant
  
 Analysis Task: Summarization - With the data grouped as sequence collection, the data are still enormous to visualize. As mentioned above, aggregate and timeline-based scalable visual representation help to access a summarized view of the data, which in turn helps to support pattern discovery. Above design dimensions together participate in the analysis task of summarization. 
 
-##cab2299 : Ciaran Beckford
+## cab2299 : Ciaran Beckford
 
 Task: Analyzing a user’s Fantasy Football actions.
 User: Fantasy Football player.
