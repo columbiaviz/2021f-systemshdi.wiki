@@ -113,9 +113,11 @@ Ponder and discuss ONE of the following
    what is their motivation, what is the data exactly, how is it generated, 
    how does the design point help, etc).  Skimming one of the references in the paper
    can help.
-2. Pick an event-data problem from the real world and identify 
-   a design point that is applicable to the problem.  Describe the problem,
-   and how the design point applies.
+
+
+One design point in the space I can think of is how to analyze and visualize time-series data and logs. Many commercial software companies such as Splunk and Datadog build their business model around this painpoint. 
+
+
 
 ## by2297: Ben Yang
 
