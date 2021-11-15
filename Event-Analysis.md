@@ -48,3 +48,20 @@ There are certain characters we can capitalize for our design.
 3) As mentioned in 1, we are dealing with temporal data, timeline-based visualization is only viable option.
 4) scaling and emphasizing are two important interactions. Data may be very large because the time unit may be in millisecond. Allow user zoom in for more detail inspection is crucial. When those analysts try to persuade the manager who actually make the decision on actual investment, they should be highlight the key pattern they found.
 5) prediction and recommendation is the visual task we want to perform because we want to predict future price change in order to make a profit.
+
+## jat2164: Jeff Tao
+
+When investigating a live-site incident as an on-call engineer (OCE), your main goal is to restore availability as soon as possible. To do so, you typically first need to determine what the problem is, the scope of the problem, and the probable root cause.
+
+1. Is this problem affecting just one server, one database group, or a whole region?
+2. Is it affecting all of the users in those deployment tiers, or only some of them? Is there some common characteristic between the affected users?
+3. Was this alert raised by passive (real user) monitoring, or active (synthetic) probes?
+4. Was it caused by a build rollout? A feature flag change? A customer migration?
+
+This is one of the primary reasons for continuously collecting production error logs, feature flag change logs, and performance metrics, all of which take the form of time series event data. Furthermore, the OCE is typically under high pressure to restore availability, so we can't expect them to pull textual logs from production machines and analyze them one-by-one. As such, the site reliability teams build visualization dashboards that allow on call engineers to quickly assess problem scope and cause.
+
+To this end, we typically use Chart-based visualizations, as they answer questions that an OCE cares about right now, such as how many servers/database groups are affected, and how quickly the alert-triggering metric grew over time. The slope of the chart over time may give a clue about what kind of change to the system precipitated an incident: a sharp increase in error rates indicates a feature flag change, whereas a steadier increase may be deployment-related. We are typically looking at the granularity of individual events. Due to the sheer scale of the number of events collected, performing analysis on sequences is typically difficult.
+
+Filtering is the most vital interaction, and the OCE will typically spend the first few minutes of an incident slicing recent availability data along deployment boundary lines (machines, database groups, datacenters, regions) and user groups (consumer vs. enterprise, affected tenants). If only one company is affected, maybe their IT department made a change. Being able to query the log collection system with these kinds of questions on-demand is essential to determining problem scope. To this end, the logging system typically performs continuous pre-aggregation: nobody can afford to wait 30 minutes for a multi-terabyte log scatter/gather operation when thousands of customers are affected.
+
+In terms of Visual Analysis tasks, we typically must settle for Summarization. Metric and event summaries are easy for the SRE teams to write dashboards for, since the dimensions, relevant aggregation types (usually count and 99th percentile), and groupings are known a priori. An interface that helped automate the process of Causality Analysis would be a big help, since the OCE could look at what the system thinks is the root cause without having to investigate manually, but as far as I'm aware there aren't currently any production systems that offer this.
