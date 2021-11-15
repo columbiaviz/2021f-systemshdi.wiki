@@ -139,4 +139,22 @@ Problem: In the realm of video games, discrimination and harassment of all kinds
 - Sequence Collection: Given the fact the the bad gamers may have committed the same act in other rounds/games where their event was under or not reported, analyzing the entire collection would provide GDD with an overview of the heinous activity.
 - Pattern Discovery: If it happens that the bad gamers specifically targets one or multiple subsets of the player population (e.g. female gamers), then this discovery can help GDD prevent the bad gamers from putting them in the same game/chat-lobby. 
 - Sequence Inference: In order to enact the punishment, GDD must concluding that the bad player is indeed a true-menace to the gaming community based on their historical activity and give them a score for the amount of time in which they will not be allowed to rejoin the game.
-- Sequence Modeling: Given bad gamer A, GDD could use their data to build a model for preventing and punishing bad gamers B, C, D etc. 
+- Sequence Modeling: Given bad gamer A, GDD could use their data to build a model for preventing and punishing bad gamers B, C, D etc.
+
+
+## yt2448: YY Teng
+
+Response to Prompt 1. 
+
+In order to evaluate how well the different functionalities in a software product meet user needs, quantitative user researchers usually need to analyse how users behave when using the software, and to gain insights from the collective user logs over time. The user is a quantitative user researcher working for a company which develops software applications, for example Instagram app by Meta. Their motivation is to understand how users are using the current software products, and to understand which functionalities in the software meet or do not meet user needs. The data is usage logs from billions of users since the product launch or over a set period of time, collected by the company and anonymized for internal analysis. The data is generated from billions of users clicking on the software app’s User Interface when they access different functionalities, so the data is clickstream data. The task is to summarize all users’ log data over time, discover patterns or anomalies.  
+ 
+Data Scale: Sequence Collection - Because the data comes from multiple billions of users and from their use of different functionalities over a variety of use cases and times, sequence collection helps create groups of individual sequences, by functionalities, or use cases, or user population, or time of the day, etc. The grouped sequence collection can help visually summarize the data and reveal patterns. 
+ 
+Analysis Technique: Pattern Discovery - After the billions of user logs are grouped for the purpose of analyzing a particular functionality, pattern discovery mines for frequent patterns to uncover common subsequences in the sequence collection. The pattern may discover that users are clicking through the same functionality in the evenings using a different sequence than they do in the mornings.
+ 
+Visual Representation: Timeline-based - Visualizing data summaries on a timeline can aid pattern discovery on the temporal sequence. The timeline scale can be granular or aggregated, in order to reveal patterns in singular use cases or over a product season of the year/ or years.
+ 
+Interaction Technique: Filter / Query - After sequence collection of large quantities of data, filter is helpful to narrow down or zoom in a certain group of sequences, or a particular time period to conduct pattern discovery.  Aggregate -  Due to the billions of users, multiple functionalities and use cases, aggregate is helpful to merge sequences using a similar metric in order to visualize them on a scalable timeline representation. 
+ 
+Analysis Task: Summarization - With the data grouped as sequence collection, the data are still enormous to visualize. As mentioned above, aggregate and timeline-based scalable visual representation help to access a summarized view of the data, which in turn helps to support pattern discovery. Above design dimensions together participate in the analysis task of summarization. 
+ 
