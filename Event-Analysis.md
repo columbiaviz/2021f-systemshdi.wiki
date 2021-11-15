@@ -42,7 +42,7 @@ The design point I would pick for this task is (sequence collection, sequence in
 
 ## cc4651: Chuhui Chen
 One most common task investor do is to gather historical data to predict future value or explain financial phenomenal. For instance, financial anlysist still use daily trading records for recent years to realize new factor that help them predicting future stock price or volatility.
-There are certain characters we can capitalize to develop a visual analytic model for financial industry. 
+There are certain characters we can capitalize for our design. 
 1) The data is always temporal but only recent data is useful. That makes subsequence is the most suitable for our task. We don't need trading information from the 80's to predict next weeks market. Sequence collection may also be useful if we need cross section data. 
 2) Financial data often influenced by unpredictable factor such as human psychology. To make more accurate prediction, sequence modeling seems more sensible.
 3) As mentioned in 1, we are dealing with temporal data, timeline-based visualization is only viable option.
