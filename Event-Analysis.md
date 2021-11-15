@@ -157,4 +157,21 @@ Visual Representation: Timeline-based - Visualizing data summaries on a timeline
 Interaction Technique: Filter / Query - After sequence collection of large quantities of data, filter is helpful to narrow down or zoom in a certain group of sequences, or a particular time period to conduct pattern discovery.  Aggregate -  Due to the billions of users, multiple functionalities and use cases, aggregate is helpful to merge sequences using a similar metric in order to visualize them on a scalable timeline representation. 
  
 Analysis Task: Summarization - With the data grouped as sequence collection, the data are still enormous to visualize. As mentioned above, aggregate and timeline-based scalable visual representation help to access a summarized view of the data, which in turn helps to support pattern discovery. Above design dimensions together participate in the analysis task of summarization. 
+
+##cab2299 : Ciaran Beckford
+
+Task: Analyzing a user’s Fantasy Football actions.
+User: Fantasy Football player.
+Motivation: Fantasy Football is a zero-sum game with winners and losers. The actions taken by a user can impact who is crowned the winner at the end of the NFL season. The season starts with an initial draft of players that the user adds to their roster. However, as the season progresses, the user may want to switch, add, drop, and trade players based on their performances. Event-based data analytics can help analyze and summarize the actions of the league at the end of the season.
+Data Generation: Every action that the user takes is logged on the app that the user uses for their Fantasy Football season. Some of these actions are even public to the rest of the competing users such as player adds, drops, and trade requests. 
+Dimension 1 — Data Scales: This design space can help the users look back at the season and track the actions took by everyone in the league — especially helpful for understanding the actions that the winner took and the actions that the last placed user took.
+
+Event: The actions that the user can perform. The user can: request a trade, submit waiver claim for a player, add player to their roster, drop player from their roster, add player to Injury Reserve, move player from bench to active lineup, move player from active lineup to the bench.
+
+Subsequence: The subsequence of events could be the actions taken by the user from the beginning of the Fantasy Football week (Tuesday) to the start of the first game (Thursday).
+
+Sequence: The subsequence of events could be all of the actions taken by the user from the beginning of the Fantasy Football week (Tuesday) to the end of the Fantasy Football week (Monday). 
+
+Sequence Collection: The collection of sequences could be the total history of events from every week of Fantasy Football.
+
  
