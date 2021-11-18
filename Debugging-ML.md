@@ -10,7 +10,11 @@ The goal of this review is to assess the area in terms of
    (Tamara's typology may not be sufficient in this case,
     so simply describe the tasks)
 2. What are the different approaches to "interpreting ML"?
-3. Compare the approaches with the tasks.  
+3. Following our model of human data interfaces, propose a 
+   design to aid ML interpretation.  (recall that our
+   model is oriented around, task, language, interaction, 
+   representation, data model)
+  
 
 ```
 
