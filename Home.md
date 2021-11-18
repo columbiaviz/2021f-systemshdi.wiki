@@ -43,7 +43,6 @@ Ask the following questions while readings
 * [[Touch]]
 * [[Event Analysis]]
 * [[Extraction]]
-* [[Comparison ]]
 * [[Debugging ML]]
 * [[Debugging analytics]]
 * [[Graph Analytics]]
