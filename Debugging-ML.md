@@ -114,7 +114,7 @@ I think the most important task of ML interpretation is to provide a level of tr
 
 2. What are the different approaches to "interpreting ML"?
 
-
+Three main approaches mentioned in Rudin's paper is to 1) logical model, 2) scoring system, and 3) domain-specific knowledges
 
 
 3. Following our model of human data interfaces, propose a 
