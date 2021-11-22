@@ -116,3 +116,14 @@ The goal of this review is to assess the area in terms of
    design to aid ML interpretation.  (recall that our
    model is oriented around, task, language, interaction, 
    representation, data model)
+
+## jat2164: Jeff Tao
+
+1. The high-level task in interpreting ML is for the human to understand *why* a particular output is predicted by a model for a given input in human terms. *What* information is necessary to achieve this understanding varies by model type and domain.
+2. The two approaches, broadly, are post-hoc explanation of black-box models, and the production of inherently interpretable models.
+
+   Explanation models are ML models distinct from the actual predictive model that produce output that explains the real model. Crucially, explanation models merely agree with the real model: they do not directly explain them. One type of explanation for the domain of image processing is *saliency maps*, which give some visual feedback on what parts of an input image most affected the output result. Another is counterfactual explanation, which describes what small changes could be made to the input to produce a different result.
+
+   The three types of interpretable models discussed by Rudin are models using logical conditions (if-then), linear modeling (scoring), and case-based reasoning (for domain-specific notions of "reasons").
+
+3. I'll focus on the narrower case of an interface for better understanding the decisions from logical condition models, assuming we already have a trained model and want to better understand its decisions. The language of this system is exactly the input to the model. If examining a single case, the user should be able to adjust the input via direct manipulation. If examining inputs in aggregate, the user should be shown some visualization of each dimension in the input set. Since a decision tree can be encoded as a flowchart, a useful visualization to aid in understanding the decision would be to highlight the paths taken by the input. On an input set, we could encode greater/fewer inputs mapping to a given path as color, giving a heatmap of how inputs flow through the decision tree. As the user varies the single/multiple inputs, the visualization should update accordingly. My hypothesis is that allowing a user to directly manipulate the model input and view the resulting decision path will allow them to develop an intuition of how inputs map to outputs.
