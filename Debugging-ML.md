@@ -64,3 +64,10 @@ The task of ML interpretation is to decode the process of machine’s decision m
 3. Following our model of human data interfaces, propose a design to aid ML interpretation.  (recall that our model is oriented around, task, language, interaction, representation, data model)
 
 The task of ML interpretation is to understand how machines make decisions based on the data input. In order to understand the meaning behind machines’ decisions, such meaning can be represented with visualizations that highlights the most important features in the embeddings and the hidden layers, and interactive visualizations that highlights how such important features are generated from one layer to another. A semantic dictionary, as introduced by Olah et al., would also be very helpful in mapping abstract vectors to actual features, so that the users can understand the representations more clearly. 
+
+## cc4651 Chuhui Chen
+P1. As neural network models getting popularity nowadays, its hard to tell why a ML model made its decision. Instead giving user a trained model for solely usage sake, explaining model's reason become key for future improvement and debugging. 
+
+P2. 1. We can make a model that doesn't contain "black box". We already have model such as decision tree where we can find logic path from the beginning state to the final state. 
+    2. We can also let model outputs the scoring system it used. Through this score system, we can try to understand ML's logic.
+P3. For this interface, it must state what domains of task it supports. The interpretability is defined only when the domain is defined. Once user define the domain, interface should provide architecture of the ML model. It shall allow user to click on component of the architecture and see the visualization of component. By visualization, I meant a history of training with corresponding result. We can bin epochs together to make visualization clearer. User should be able to click on a bin of epochs and view the final result like "mixed4a" in "The Building Blocks of Interpretability".
