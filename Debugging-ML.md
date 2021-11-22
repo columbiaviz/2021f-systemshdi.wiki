@@ -153,3 +153,20 @@ One model design to aid interpretation would be an attachment of a visualization
 * Dimensionality reduction - Techniques like t-SNE and PCA, useful for visualizing generic vectorized data, are also used to reduce the complexity of images generated in semantic dictionaries and saliency maps.
 Interpretations from Rudin are models which naturally encode human understandable content as part of their structure. This could be CV models which actually determine similarity to an existing set of birds, or a generated logical output in the form of if-else statements which a user can go through and execute.
 3. Not sure on the actual feasibility of this, but an interesting visualization system could be a recommendation engine to reconcile the first article’s idea of “explanations” with the second paper’s ideas of “interpretations.” A vis system could take as input a trained deep neural network, set of example inputs, and a specification on the explanation grammar defined by the first article (layers, atoms, content, presentation). It could then try and modify the structure of the neural network to adhere to the explanation grammar so that the output presentation is generated as a byproduct of model execution.
+
+## cee2130: Carlos Eguiluz Rosas
+
+
+1. Suppose I have a model M designed for some domain that outputs some score/classification S based on XYZ attributes from data. The task of ML interpretation are as follows:
+    - Best translate the value of S into a human readable form for the person in the domain such that they are able to understand its implications in the greater scheme of things. 
+    - Outline the procedures/decisions made by the system at either a fine or high level such that M’s abstraction is better understood by the users impacted by the system. 
+    - (Less important) Determine if the subsetted XYZ attributes that optimizes M are the only ones that optimizes / produce such result 
+
+2. The different approaches are listed as follows:
+    - Outlining the mode’s abstractions such as the model’s layer(s) and possible pathways/decisions taken by the neuron
+    - Creating a another model to explain (not necessarily interpret) the original black box model
+    - Modeling with logical conditionals, which consists of statements with logical conditionals
+    - Linear Modeling via Scoring Systems
+    - Defining interpretability for specific domains and creating methods accordingly
+
+3. Since some models can work best for certain problems, regardless of domain, a possible interface for this scenario would be one that is able to visualize the model’s procedures (e.g. the user can understand how the data flows, what procedures it takes, and what attributes it choose to hone in), add/import domain knowledge for more alignment between the system’s and the user’s domain knowledge, and output readable results that leads the user to no confusion or misinterpretation (e.g. a short objective summary based on its findings and/or imported knowledge). 
