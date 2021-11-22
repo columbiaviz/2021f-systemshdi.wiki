@@ -48,3 +48,19 @@ The primary purpose of machine learning interpretability is to disambiguate the 
 As shown in the papers, there are many different ways in which we can increase the interpretability of machine learning models. As mentioned in the work of Olah et al., one method of interpreting machine learning is to extract meaning from the hidden layers of the machine learning model. When finding the relationships between aspects of the input data, a machine learning model can find subtle patterns that were not explicit to the developer when creating the model. As such, it is important to be able to interpret the processes of the hidden layers such that we can understand these subtleties. Another method of interpretability is to create a scoring system in which the model's output can be assessed on a standardized set of metrics. In natural language processing, BLEU scores are used to evaluate the efficacy of machine-translated texts (texts are that are translated from one language to another using machine learning). Implementing a scoring method such as BLEU, we can understand whether or not a machine is meeting a standardized set of metrics.
 
 In order to reach the goal of increasing the interpretability of a machine learning model, we can design an aid that allows the user to visualize the model’s abilities throughout its training and testing process in order to learn more about what the machine learning model is doing. Utilizing a language like Python which supports a variety of machine learning libraries like SciKit Learn and Pytorch, the aid can graph the outputs of a model’s hidden layers throughout the learning process. Doing this, the aid will provide a user with a visual representation of the model’s ability to learn over time.   
+
+## hz2653 Hazel Zhu
+
+1. What is/are the most important tasks(s) of ML interpretation?  (Tamara's typology may not be sufficient in this case, so simply describe the tasks)
+
+The task of ML interpretation is to decode the process of machine’s decision making and make it transparent, so as to evaluate the correctness of the model and reduce misuse of ML. 
+
+2. What are the different approaches to "interpreting ML"?
+
+- Modeling using logical conditions: the model by which machine makes predictions based on conditions and a list of rules containing statements involving “and”, “or”, “if-then”, etc. 
+- Linear modelling: this model takes the form of a scoring system with integer coefficients. Machine makes predictions based on the scores (assigned by means such as rounding the coefficients of logistic regressions) and the thresholds. 
+- Case-based reasoning: Such methods are domain specific. For example,  for computer vision tasks, the model might extract features of the input and learns similarity between parts of images, so that it is able to make predictions based on parts of images of the test data being similar to thee labelled training data. 
+
+3. Following our model of human data interfaces, propose a design to aid ML interpretation.  (recall that our model is oriented around, task, language, interaction, representation, data model)
+
+The task of ML interpretation is to understand how machines make decisions based on the data input. In order to understand the meaning behind machines’ decisions, such meaning can be represented with visualizations that highlights the most important features in the embeddings and the hidden layers, and interactive visualizations that highlights how such important features are generated from one layer to another. A semantic dictionary, as introduced by Olah et al., would also be very helpful in mapping abstract vectors to actual features, so that the users can understand the representations more clearly. 
