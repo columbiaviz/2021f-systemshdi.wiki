@@ -72,3 +72,27 @@ P2. 1. We can make a model that doesn't contain "black box". We already have mod
     2. We can also let model outputs the scoring system it used. Through this score system, we can try to understand ML's logic.
 
 P3. For this interface, it must state what domains of task it supports. The interpretability is defined only when the domain is defined. Once user define the domain, interface should provide architecture of the ML model. It shall allow user to click on component of the architecture and see the visualization of component. By visualization, I meant a history of training with corresponding result. We can bin epochs together to make visualization clearer. User should be able to click on a bin of epochs and view the final result like "mixed4a" in "The Building Blocks of Interpretability".
+
+## kg2949: Kevin Gao
+
+The goal of this review is to assess the area in terms of
+
+1. What is/are the most important tasks(s) of ML interpretation?  
+   (Tamara's typology may not be sufficient in this case,
+    so simply describe the tasks)
+
+I would say that in ML interpretation, the most important task is ‘understanding’, which, broadly speaking when one applies Munzer’s typology, would probably fall under the category of ‘discover’. The main tasks as covered by Rudin appear to be related to justifying the outputs made by ML algorithms (specifically, understanding how these decisions were made), and on a higher level, what impacts and implications does this machine and its decision calculus have on its outputs and real-life impacts?
+
+2. What are the different approaches to "interpreting ML"?
+
+Broadly speaking, Rudin proposes two approaches to ‘interpreting’ ML, the first of which is to build simple models with explanations already built into them (ones which moreorless follow simple linear-combination models). Alternatively, Rudin acknowledges the existence of post-hoc models that take pre-trained ML models and attempt to explanations and feature-importances for various extant ML models (and makes the argument that most if not all post-hoc explanatory models are insufficient for offering acceptable explanation for black-box ML models). There’s various post-hoc models that weren’t covered, but some extant models include SHAP plots, ICE plots, and perturbation testing. 
+
+3. Following our model of human data interfaces, propose a 
+   design to aid ML interpretation.  (recall that our
+   model is oriented around, task, language, interaction, 
+   representation, data model)
+
+I think the most important goal in ML interpretation is understanding ‘which features are most important’, and extrapolating from that, ‘how do features interact when generating an output’. In order to do so, I think the interface should take a trained ML model (and thus, also be able at least by index, to offer channels into each model feature). On a baseline level, I think a bar-chart would show how important each feature is relative to each other (we assume there is a ‘black box’ that can oracle out the relative importance of each feature), as well as ways to highlight/select two features and see how important they are relative to each other (perhaps through color coding or a correlation/importance function). Additionally, it might be worth noting or seeing visualization or results that are possible without the input variables or their result when subject to perturbation testing, which is the outputs when the columns are perturbed to contain nothing but nonsense data. 
+
+ 
+
