@@ -113,6 +113,10 @@ The goal of this review is to assess the area in terms of
 I think the most important task of ML interpretation is to provide a level of transparency to the public on how algorithms come up with the conclusion, especially in high-stakes decision making, it's essential to ensure fairness and social justice.
 
 2. What are the different approaches to "interpreting ML"?
+
+
+
+
 3. Following our model of human data interfaces, propose a 
    design to aid ML interpretation.  (recall that our
    model is oriented around, task, language, interaction, 
