@@ -108,19 +108,11 @@ I think the most important goal in ML interpretation is understanding ‘which f
 
 The goal of this review is to assess the area in terms of
 
-1. What is/are the most important tasks(s) of ML interpretation? (Tamara's typology may not be sufficient in this case, so simply describe the tasks)
+1. I think the most important task of ML interpretation is to provide a level of transparency to the public on how algorithms come up with the conclusion, especially in high-stakes decision making, it's essential to ensure fairness and social justice.
 
-I think the most important task of ML interpretation is to provide a level of transparency to the public on how algorithms come up with the conclusion, especially in high-stakes decision making, it's essential to ensure fairness and social justice.
+2. Three main approaches mentioned in Rudin's paper is to 1) logical model, 2) scoring system, and 3) domain-specific knowledges
 
-2. What are the different approaches to "interpreting ML"?
-
-Three main approaches mentioned in Rudin's paper is to 1) logical model, 2) scoring system, and 3) domain-specific knowledges
-
-
-3. Following our model of human data interfaces, propose a 
-   design to aid ML interpretation.  (recall that our
-   model is oriented around, task, language, interaction, 
-   representation, data model)
+3. One of the main tasks is for users to be able to reproduce or predict the results if we control the input. Therefore, an area to aid ML algorithms is to help users understand how the models map the features (i.e. input) to the result (i.e. output)
 
 ## jat2164: Jeff Tao
 
