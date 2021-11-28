@@ -48,3 +48,26 @@ Thoroughness: The explanation should provide all the necessary context and infor
 Comprehensibility: The delivery of the explanation should match the user’s ability to understand it. For instance, technical details should be left out of explanations given to novice users; additionally, it might be helpful to give comparisons to concepts they would be familiar with to aid in understanding. 
 
 Because the “goodness” of an explanation can be measured through the aforementioned characteristics (along with others), there is not a singular “goodness” measure. In reality, the “goodness” of an explanation is a balance between the three aforementioned characteristics, and there is not a specific threshold that needs to be met in order to be considered good. The balance of the three characteristics changes on a case-by-case basis. 
+
+## kg2949: Kevin Gao
+
+1. Contrast the problems of interpreting ML and query explanations.
+
+With interpreting ML, the goal is to understand which features are most important to each model, and to construct a human-interpretable explanation for how the result was produced from the model. On the other hand, query explanations appear to be meant to show interesting features or outliers/explanations for abnormal results or patterns seen in the raw data (before being fed into a ML/data algorithm). So Interpreting ML could be seen as a ‘post-hoc’ analysis of potential outliers (and finding explanations), whereas query explanations are a preprocessing stage to help filter out features/data entries that might end up having unexpected effects on the output (trained) data models. 
+
+2. Describe how query explanation techniques would affect human data interfaces.
+   Consider our model of HDI (language, interaction, visual representation, etc)
+
+The most immediate feature/impact that query explanation techniques might help would be to help the data user see what features exist within their data, what the spikes are and to assist the user in finding features (and abnormalities) in their data before use. For example, it might be interesting for the user (before building or running any ML algorithms) to see where the percentiles of their data exists, and in what features possibly abnormal patterns are seen- this could save the user a lot of time in debugging and fixing training data. I could imagine this from a user (visualization) perspective in which features of data might be displayed in a graph/scatterplot and features above a certain threshold might be highlighted (as a sort of warning, ‘is this data really expected or the result of an abnormality?). From a language perspective, I could see a system where the user could select a r-value or standard deviation measure beyond which data would be marked as an outlier, or else other ways for the user to denote data as outliers (above a certain threshold, or an adaptive threshold?). The user could then be told which are the values above a certain threshold (or above a given value), with the automatic option of excluding or pruning the data subject to the outlier designation.  
+
+
+3. The readings define "goodness" measures for explanations.   Step back
+   and assess what characteristics should constitute a good explanation.
+   Is there a single goodness measure?
+
+I think there isn’t a true single ‘goodness’ measure for characterizing a good explanation, since for each use case the definition of ‘goodness’ might change. I am imagining a situation where for instance, we might care deeply about outlier detection (for example, we might not want obvious outliers in an algorithm that relies heavily on the mean), whereas on the other hand, in a different algorithm or situation, one might not care as much about outliers but wants to look at overall trends (for example, where the median is more heavily used). I think that the characteristics that constitute a ‘good’ explanation might be dependent more on each individual use case, but should overall have the quality that they are relevant to the user and can offer insight for the data/business case that they are using query explanation for. I think overall however, a ‘goodness’ measure should still offer an explanation for the data and how it ended up the way that it is, so whether that is by pointing out outliers or through less aggressive pruning for percentiles or trends in data, it should still have a way to tell the user how much each feature or what parts of each feature might have the most influence on the output. 
+
+
+
+
+
