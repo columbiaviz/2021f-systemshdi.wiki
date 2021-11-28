@@ -33,3 +33,18 @@
 
 - 3.2 Here the definition is based on the influence (change if the datum is not in the dataset) where I believe there can be other measurements such as the cluster which has the most aggregation measurements. However, please note that this measurement is similar to K-means and hard to optimize.
 
+## sc4917 : Samuel Coburn
+
+The main difference between the problems of interpreting machine learning and query interpretation is what exactly is being explained. In machine learning, the model in question is trained using pre-processed data in order to solve a task. The disambiguation lies within the hidden layers of the model, where the mathematical transformations that reveal information within the provided data occur. In query interpretation, the disambiguation lies within the results of the data itself, rather than the specifics of a process like in machine learning. For example, the paper revolves around a system used to describe the existence of outliers in a dataset.
+
+In order to support query interpretations, human data interfaces would need to add specific interaction methods and visual representations. After performing a query, the interface would have to display some sort of query interpretation to the user (whether that is highlighting specific outliers, trends within the result, or otherwise). The user should be able to interact with said query explanations in such a manner that they can actually gain valuable insight into their query results through their interactions with the interface. For instance, the user could aggregate data with similar explanation tags (like outliers or trends).
+
+The “goodness” of an explanation lies within its ability to accurately provide the relevant information necessary to gain insight into a specific ambiguity. Some of the characteristics that can help measure the “goodness” of an explanation are:
+
+Succinctness: The explanation should be clear and concise in its delivery. The individual receiving the explanation should be able to follow the explanation, and should, ideally, be able to remember it.
+
+Thoroughness: The explanation should provide all the necessary context and information necessary to accurately answer the given question at hand. Thoroughness goes hand-in-hand with succinctness, as it is not feasible to provide all possible information on a subject to the individual requesting an explanation. 
+
+Comprehensibility: The delivery of the explanation should match the user’s ability to understand it. For instance, technical details should be left out of explanations given to novice users; additionally, it might be helpful to give comparisons to concepts they would be familiar with to aid in understanding. 
+
+Because the “goodness” of an explanation can be measured through the aforementioned characteristics (along with others), there is not a singular “goodness” measure. In reality, the “goodness” of an explanation is a balance between the three aforementioned characteristics, and there is not a specific threshold that needs to be met in order to be considered good. The balance of the three characteristics changes on a case-by-case basis. 
