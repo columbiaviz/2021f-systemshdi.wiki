@@ -80,8 +80,10 @@ I think there isn’t a true single ‘goodness’ measure for characterizing a 
 
 The main task of interpreting ML is to understand what features of the data have been used in the "black box" to train the model and help users to better understand the mechanism. However, the main task of query explanations is to help users to understand how some specific data impact the aggregation results.
 
-2. Describe how query explanation techniques would affect human data interfaces.
-   Consider our model of HDI (language, interaction, visual representation, etc)
+2. Describe how query explanation techniques would affect human data interfaces. Consider our model of HDI (language, interaction, visual representation, etc)
+
+The tableau's demo of the explaining data feature uses visual representation and interaction. Users interact with ML ranked dimensions on outlier data and use the interface to select or deselect certain types in a specific dimension to explore the data. In the case of Tableau, the feature is built on top of its existing language, VizQL.
+
 
 3. The readings define "goodness" measures for explanations.   Step back
    and assess what characteristics should constitute a good explanation.
