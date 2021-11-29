@@ -78,6 +78,8 @@ I think there isn’t a true single ‘goodness’ measure for characterizing a 
 
 1. Contrast the problems of interpreting ML and query explanations.
 
+The main task of interpreting ML is to understand what features of the data have been used in the "black box" to train the model and help users to better understand the mechanism. However, the main task of query explanations is to help users to understand how some specific data impact the aggregation results.
+
 2. Describe how query explanation techniques would affect human data interfaces.
    Consider our model of HDI (language, interaction, visual representation, etc)
 
