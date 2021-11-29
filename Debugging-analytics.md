@@ -85,6 +85,4 @@ The main task of interpreting ML is to understand what features of the data have
 The tableau's demo of the explaining data feature uses visual representation and interaction. Users interact with ML ranked dimensions on outlier data and use the interface to select or deselect certain types in a specific dimension to explore the data. In the case of Tableau, the feature is built on top of its existing language, VizQL, so no additional language is needed. However, I can also imagine that researchers create a new language to easier explore aggregated query results.
 
 
-3. The readings define "goodness" measures for explanations.   Step back
-   and assess what characteristics should constitute a good explanation.
-   Is there a single goodness measure?
+3. The readings define "goodness" measures for explanations. Step back and assess what characteristics should constitute a good explanation. Is there a single goodness measure?
