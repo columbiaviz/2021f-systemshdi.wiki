@@ -87,5 +87,4 @@ The tableau's demo of the explaining data feature uses visual representation and
 
 3. The readings define "goodness" measures for explanations. Step back and assess what characteristics should constitute a good explanation. Is there a single goodness measure?
 
-If I have to have a single measure for goodness, I will think that how flexible the system is for users to achieve his or her tasks. It could be trends, outlier detections, data removal, etc. The explanations have to be insightful to be good, and versatile enough for various types of use cases. 
-
+If I have to have a single measure for goodness, I will think that how flexible the system is for users to achieve his or her tasks. It could be trends, outlier detections, data removal, etc. The explanations have to be insightful to be good, versatile enough for various types of use cases, and of course, easy to use.
