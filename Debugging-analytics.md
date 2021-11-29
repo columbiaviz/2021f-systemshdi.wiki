@@ -72,3 +72,15 @@ I think there isn’t a true single ‘goodness’ measure for characterizing a 
 1. In both cases, we lack the knowledge between the input and outputs. In ML, we know the input and output but we don't know the logic of the mythology/scoring system those "black box" models used to compute the output. In aggregated query, we know the output and input but we have don't know the exact inputs used to generate the intermediate query that is used to compute the output. 
 2. When dealing with tasks such as discover and present, being able to explain the appearance of outlier is crucial. When users trying to find a general pattern, the appearance of the outlier should be reasonably justified. Otherwise, it will become a weakness in the statement that undermines the credibility for both users and users' conclusion. Another interesting interaction directly related to query explanation techniques is the "zoom in" function. This function often used to put more attention on the outlier, combine the query explanation with the zoom in interaction seems reasonable to me.
 3. I believe a good explanation should address the causality rather than correlation backed by real world fact. However, such real world knowledge are often missing in the system, for example physics laws that explain the outliers in the temperature reading example in the paper are not available for the system. Given this limitation, we may have multiple goodness measure to address the correlation. 
+
+
+## sc4294: Shelly Cheng
+
+1. Contrast the problems of interpreting ML and query explanations.
+
+2. Describe how query explanation techniques would affect human data interfaces.
+   Consider our model of HDI (language, interaction, visual representation, etc)
+
+3. The readings define "goodness" measures for explanations.   Step back
+   and assess what characteristics should constitute a good explanation.
+   Is there a single goodness measure?
