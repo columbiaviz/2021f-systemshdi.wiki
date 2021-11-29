@@ -160,15 +160,22 @@ An explanation should use a combination of natural language and data visualizati
 
 ## yt2448: YY Teng
 **1. Contrast the problems of interpreting ML and query explanations.**
+
 ML takes input data and processes it with comlex “black-box” algorithms. The problem of interpreting ML using interpretable models to represent the data processing transformation. Interpreting ML is kind of like interpreting data processing language. 
+
 Query takes input data, per user specification, the input data gets transformed into less granular form by selecting or aggregating. In other words, the original data model was compressed or simplified through this transformation. In order to understand some granular correlationship in the data analysis, some granular data needs to be backtraced to add the details back. Explaining query is about finding the appropriate granular relationship in the data model. Query explanation is constructing a model to capture the input data model. 
  
 **2. Describe how query explanation techniques would affect human data interfaces. Consider our model of HDI (language, interaction, visual representation, etc)**
+
 Data Model - relational data model. The focus is on ranking the influence of the attributes within an entity, rather than the relations between entities. 
+
 Language - input dataset and a user defined the outlier data point. The language recursively evaluates other attributes, adding them into predicates if they have an influence on the outlier data. 
-Interaction - users interact with the query output by specifying which aggregated data points are considered as outliers or hold outs. The user specification of outliers in turn becomes input points for query explanation.                     
+
+Interaction - users interact with the query output by specifying which aggregated data points are considered as outliers or hold outs. The user specification of outliers in turn becomes input points for query explanation.
+                     
 Visual representation - The interface displays original tuples and partitions of the tuples that are outputted by the algorithm as predicates that influences the outlier data points. 
  
  
 **3. The readings define "goodness" measures for explanations.   Step back and assess what characteristics should constitute a good explanation. Is there a single goodness measure?**
+
 In the Scorpion paper, goodness is defined by the completeness of influence. The explanation is good if the system can find the complete combinations of influential predicates that caused the outliner in the output data. There is no single goodness measure. Some might argue that finding all the causal factors is unnecessary and too much info, instead,  the most influential single input tuple is more important than a complete combination of tuples. The definition of “goodness” depends on user goals. 
