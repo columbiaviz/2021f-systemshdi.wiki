@@ -127,3 +127,17 @@ A good explanation, like with a good hypothesis, should fit to and explain all o
   - (If applicable) Visually comprehensive such that the figures used to supplement the text are effective at communicating either the contrast between the subsetted data and remaining data, or its origin
 
 Regarding if there is a single goodness measure, I would say no simply because the acceptability and the understanding of an explanation, which both impact the goodness, varies depending on the user. If a domain expert and a non-domain expert were tasked with understanding the origin of an outlier, I would imagine one requiring more information than the other to believe that the cause of such an outlier happened because of XYZ reason. 
+
+## hz2653: Hazel Zhu
+
+1. Contrast the problems of interpreting ML and query explanations.
+
+Interpreting ML focuses on explaining the process of machine learning: for example, how are hidden layers related to different features and how do machines make inferences based on the available datasets. Interpreting query explanations focus on revealing and explaining anomalies in the original dataset. 
+
+2. Describe how query explanation techniques would affect human data interfaces. Consider our model of HDI (language, interaction, visual representation, etc)
+
+Query explanation techniques would help users understand the features of their raw data. Although I don’t think that would affect the language of visualization, I do feel that it is able to change how users interact with data. For example, if users visualize the data with an underlying aggregate query and identify the outliers in the visualization, the query explanation technique would enable to users to trace backwards to find the unaggregated tuples that result in the outlier. Users can possibly interact with the visualization by simply clicking on the the outlier on the visualization, and the unaggregated tuples that are related to the outlier can be shown. Users can then choose how they want to deal with these tuples, possibly cleaning them up before further tasks or investigate deeper into them to understand sources of errors. 
+
+3. The readings define "goodness" measures for explanations.  Step back and assess what characteristics should constitute a good explanation. Is there a single goodness measure?
+
+I don’t think there is a single goodness measure because that would depend on the users’ specific task and the type of user that the explanation is interacting with. For example, a non-technical user might consider an explanation to be good if it is easy to understand, while an experienced technical user might consider an explanation to be good if it’s informative. However, I do think there are some universal good measures. For example, the explanations should not be ambiguous and should avoid extraneousness. 
