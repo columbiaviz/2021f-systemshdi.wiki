@@ -88,3 +88,19 @@ The tableau's demo of the explaining data feature uses visual representation and
 3. The readings define "goodness" measures for explanations. Step back and assess what characteristics should constitute a good explanation. Is there a single goodness measure?
 
 If I have to have a single measure for goodness, I will think that how flexible the system is for users to achieve his or her tasks. It could be trends, outlier detections, data removal, etc. The explanations have to be insightful to be good, versatile enough for various types of use cases, and of course, easy to use.
+
+## sl4922: Su Li
+
+1. Contrast the problems of interpreting ML and query explanations.
+
+Both interpreting ML and query explanations are trying to understand how does a subset of the input data contribute to the overall result. The difference is that ML debugging focus on overall features while query explanations looks for outliners and their effects on the query result. (scorpion looks for influential predicates)
+
+2. Describe how query explanation techniques would affect human data interfaces. Consider our model of HDI (language, interaction, visual representation, etc)
+
+   The implementation varies. To implement it in the existing visualization tools like tableau(Explain Data), the visual representation wouldn't change much. Instead, the query explanation should be triggered as an interaction. (Eg. user clicking on an outliner in the visualization). The language will depends on the underlying algorithm that used and the language used to implement the algorithm. To implement it as a tool itself(like scorpion), the language will still varies. However, the interaction will be the user specify sql like queries as the input(including error vector and hold-out result as well).
+
+
+3. The readings define "goodness" measures for explanations.   Step back and assess what characteristics should constitute a good explanation. Is there a single goodness measure?
+
+   - Wu et al. defines a good explanation as a predicate that when applied to the input data set, will cause the outliers to look normal, while having minimal effect on the points that the user indicates are normal. In this case, we are looking at explanation for outliners. depending on the use case(task), the explanation users are seeking could be different: why is the sales going up after a certain date and why is the aggregate result above a certain threshold. These questions cannot be answered by only looking at outliners.
+   - A good explanation needs good data to support. Many outliners/trend/patterns cannot be explained because there is not enough data(amount of data as well as amounts of attributes). The ability to determine whether the data is good enough to explain the result is important as well.
